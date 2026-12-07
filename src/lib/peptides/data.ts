@@ -233,6 +233,34 @@ export const PEPTIDES: PeptideEntry[] = [
     goals: ["longevity"],
   },
   {
+    id: "ipamorelin",
+    canonicalName: "Ipamorelin",
+    synonyms: [
+      "NNC 26-0161",
+      "NNC26-0161",
+      "Aib-His-D-2-Nal-D-Phe-Lys-NH2",
+    ],
+    category: "longevity",
+    fdaStatus: "research_only",
+    fdaIndication: null,
+    goals: ["longevity", "healing"],
+  },
+  {
+    id: "cjc-1295",
+    canonicalName: "CJC-1295",
+    synonyms: [
+      "CJC1295",
+      "DAC-GRF",
+      "DAC:GRF",
+      "Modified GRF 1-29",
+      "Mod GRF 1-29",
+    ],
+    category: "longevity",
+    fdaStatus: "research_only",
+    fdaIndication: null,
+    goals: ["longevity", "healing"],
+  },
+  {
     id: "ss-31",
     canonicalName: "SS-31",
     synonyms: [

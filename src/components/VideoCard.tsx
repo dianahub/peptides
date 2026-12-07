@@ -48,12 +48,31 @@ function parseEmbed(url: string): EmbedInfo | null {
   return null;
 }
 
-export function VideoCard({ video }: { video: VideoEntry }) {
+export function VideoCard({
+  video,
+  variant = "light",
+}: {
+  video: VideoEntry;
+  variant?: "light" | "dark";
+}) {
   const info = parseEmbed(video.url);
   const [loaded, setLoaded] = useState(false);
+  const isDark = variant === "dark";
+
+  const cardClass = isDark
+    ? "rounded-[20px] border overflow-hidden transition-all hover:-translate-y-0.5 hover:border-white/20"
+    : "bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow";
+  const cardStyle = isDark
+    ? {
+        background: "rgba(255,255,255,0.05)",
+        borderColor: "rgba(255,255,255,0.12)",
+        backdropFilter: "blur(14px)",
+        WebkitBackdropFilter: "blur(14px)",
+      }
+    : undefined;
 
   return (
-    <article className="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+    <article className={cardClass} style={cardStyle}>
       {info ? (
         <div className="aspect-video relative bg-stone-900">
           {loaded ? (
@@ -109,8 +128,12 @@ export function VideoCard({ video }: { video: VideoEntry }) {
         </div>
       )}
       <div className="p-4">
-        <h3 className="font-semibold text-stone-800 mb-1">{video.title}</h3>
-        <p className="text-sm text-stone-600">{video.description}</p>
+        <h3 className={isDark ? "font-semibold text-white mb-1" : "font-semibold text-stone-800 mb-1"}>
+          {video.title}
+        </h3>
+        <p className={isDark ? "text-sm text-[#CFCBE5]" : "text-sm text-stone-600"}>
+          {video.description}
+        </p>
       </div>
     </article>
   );
