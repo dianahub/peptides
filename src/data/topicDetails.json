@@ -110,7 +110,21 @@
   },
   "GLP-3 (retatrutide)": {
     "subtitle": "Triple GLP-1/GIP/Glucagon Receptor Agonist",
-    "summary": "Retatrutide is an investigational triagonist peptide studied for simultaneous activity at GLP-1, GIP, and glucagon receptors. It is one of the most closely watched compounds in current metabolic research, with Phase 2 trial results published in the New England Journal of Medicine in 2023.",
+    "leadHeading": "What GLP-3 (retatrutide) is designed to support",
+    "summary": "GLP-3 (retatrutide) is an investigational triple-receptor agonist being studied for simultaneous activity at the GLP-1, GIP, and glucagon receptors. It is one of the most closely watched compounds in current metabolic research, with Phase 2 trial results published in the New England Journal of Medicine in 2023.",
+    "additionalParagraphs": [
+      "In clinical trials it has produced weight-loss results that approach those of some bariatric surgeries, with broader effects on blood sugar, liver fat, lipids, and joint pain."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefits": [
+      "Surgical-level weight loss: clinical trials showed participants lost up to 28.7–30% of their body weight over 68–80 weeks, approaching the results of some bariatric surgeries",
+      "Increased fat burning: glucagon receptor activation increases resting energy expenditure, helping the body burn more calories and stored fat even at rest",
+      "Blood sugar control and remission: trials show a significant reduction in HbA1c (up to ~2%), with up to 40% of type 2 diabetes patients achieving normal blood sugar levels",
+      "Reduced \"food noise\": GIP and GLP-1 receptor activation significantly suppresses appetite and controls persistent cravings",
+      "Liver fat reduction: early research indicates it can reduce harmful liver fat by up to 81–86%, making it a research candidate for non-alcoholic fatty liver disease",
+      "Cardiometabolic improvements: improves lipid profiles (such as lowering triglycerides) and helps reduce blood pressure",
+      "Joint pain relief: TRIUMPH-4 trial data showed major improvements in knee osteoarthritis pain, with significant reductions in joint pain and restored physical function"
+    ],
     "researchAreas": [
       {
         "area": "Triple Receptor Agonism Research",
@@ -401,7 +415,21 @@
   },
   "MOTS-c": {
     "subtitle": "Mitochondria-Derived Peptide",
-    "summary": "MOTS-c is a 16-amino acid peptide encoded within the mitochondrial genome (12S rRNA gene). It is one of a class of mitochondria-derived peptides (MDPs) recognized for its signaling roles that extend well beyond the mitochondria, traveling to the cytosol, plasma, and nucleus.",
+    "leadHeading": "What MOTS-c is designed to support",
+    "summary": "MOTS-c (Mitochondrial Open Reading Frame of the 12S rRNA type-C) is a 16-amino-acid peptide encoded by mitochondrial DNA. It acts as a \"metabolic master switch\" and exercise mimetic — activating the AMPK pathway (the same pathway triggered by intense exercise) to improve how cells produce, store, and use energy.",
+    "additionalParagraphs": [
+      "Endogenous MOTS-c levels naturally decline with age and rise with exercise, which is why it is studied in the context of metabolic resilience, athletic performance, and longevity."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefits": [
+      "Reverses insulin resistance: significantly enhances glucose uptake into skeletal muscle cells, helping lower blood sugar levels and restoring the body's natural response to insulin",
+      "Accelerates fat loss: promotes metabolic flexibility, helping the body switch to burning stored fat for fuel; particularly effective at shrinking deep visceral and abdominal fat",
+      "Boosts endurance and athletic performance: optimizes cellular respiration and spares glycogen during exercise, increasing cardiovascular fitness (VO₂max), improving stamina, and delaying physical fatigue",
+      "Stimulates mitochondrial biogenesis: triggers the creation of new, healthy mitochondria, effectively rebooting older or damaged tissue at the cellular level",
+      "Reduces systemic inflammation: suppresses pro-inflammatory cytokines while increasing anti-inflammatory signals, protecting the vascular system and organs from chronic oxidative stress",
+      "Promotes longevity and anti-aging: activates cellular stress response elements (FoxO, NRF2) that mirror the longevity-promoting effects of caloric restriction",
+      "Protects bone mass: animal models show MOTS-c promotes bone-forming cells (osteoblasts) and inhibits bone-destroying cells (osteoclasts), a research candidate for age-related bone loss"
+    ],
     "researchAreas": [
       {
         "area": "AMPK Metabolic Signaling",
@@ -470,7 +498,23 @@
   },
   "Kisspeptin": {
     "subtitle": "Hypothalamic GnRH Regulator",
-    "summary": "Kisspeptin is a naturally occurring neuropeptide encoded by the KISS1 gene. It is recognized as the central upstream regulator of the hypothalamic-pituitary-gonadal (HPG) axis, providing the primary signal for GnRH (gonadotropin-releasing hormone) release. Its discovery transformed understanding of reproductive hormone signaling.",
+    "leadHeading": "What Kisspeptin is designed to support",
+    "summary": "Kisspeptin is a naturally occurring neuropeptide encoded by the KISS1 gene and the central upstream regulator of the hypothalamic-pituitary-gonadal (HPG) axis, providing the primary signal for GnRH (gonadotropin-releasing hormone) release. Rather than replacing hormones directly, it prompts the body to produce its own.",
+    "additionalParagraphs": [
+      "This upstream signaling is why kisspeptin is studied for natural testosterone optimization in men, fertility and sexual desire in women, and endocrine resilience during intense training."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefits": [
+      "Natural testosterone optimization: works upstream to prompt the body to produce its own hormones; clinical trials show significant increases in LH and pulse frequency, boosting natural testosterone levels",
+      "Preserved fertility and testicular function: by stimulating natural pathways, kisspeptin deters testicular atrophy and preserves sperm count",
+      "Enhanced libido and mood in men: acts on brain regions controlling emotion and sexual desire (amygdala, frontal gyrus); research has shown increased penile rigidity and improved self-monitoring linked to more positive mood",
+      "Supports fertility in women by restoring hormone secretion and LH pulsatility",
+      "Increases sexual desire and arousal in women, and increases attraction-related brain processing",
+      "Reduces negative self-judgment and sexual aversion",
+      "Facilitates post-training recovery by helping keep the endocrine system from becoming suppressed during periods of intense training",
+      "Combats overtraining syndrome: counters the adverse effects of stress on the endocrine system, which may help mitigate overtraining-related fatigue and muscle loss",
+      "Supports fat loss and energy: emerging evidence shows kisspeptin signaling influences energy expenditure, metabolism, and body weight"
+    ],
     "researchAreas": [
       {
         "area": "GnRH Pulse Regulation",
@@ -536,7 +580,21 @@
   },
   "NAD+": {
     "subtitle": "Cellular Metabolism Coenzyme",
-    "summary": "Nicotinamide adenine dinucleotide (NAD+) is a coenzyme present in all living cells and central to hundreds of enzymatic reactions. Research interest has surged due to its observed decline with aging and its role in longevity-associated signaling pathways. NAD+ precursors such as NMN (nicotinamide mononucleotide) and NR (nicotinamide riboside) are actively studied.",
+    "leadHeading": "What NAD+ is designed to support",
+    "summary": "NAD+ (Nicotinamide Adenine Dinucleotide) is a vital coenzyme found in every cell of the body, serving as a cornerstone for cellular energy production and DNA repair. Natural NAD+ levels decline sharply with age, which is why optimizing it is studied as a \"cellular fuel injection\" that may help restore youthful function across multiple organ systems.",
+    "additionalParagraphs": [
+      "Research interest in NAD+ has surged alongside its precursors NMN (nicotinamide mononucleotide) and NR (nicotinamide riboside), which are actively studied for their effects on longevity-associated signaling pathways."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefits": [
+      "Drastically boosts cellular energy: NAD+ is the essential vehicle that converts food into ATP (cellular energy currency) within the mitochondria, significantly reducing chronic fatigue",
+      "Activates longevity genes (sirtuins): serves as the mandatory fuel for sirtuins — specifically SIRT1 and SIRT3 — proteins that regulate cellular aging, turn off inflammatory genes, and promote metabolic health",
+      "Accelerates DNA repair: activates PARP1 proteins, which detect and repair damaged DNA strands caused by radiation, environmental toxins, and normal metabolic stress",
+      "Enhances cognitive function and clarity: protects brain cells from oxidative stress and supports neuroplasticity, improving mental focus, memory recall, and executive function",
+      "Combats systemic inflammation: helps downregulate the body's master inflammatory pathways (NF-κB), reducing the chronic, low-grade \"inflammaging\" that drives age-related disease",
+      "Improves metabolic efficiency: enhances insulin sensitivity, optimizes the metabolism of fats and carbohydrates, and helps prevent age-related weight gain",
+      "Supports cardiovascular health: protects blood vessels from oxidative damage, improves nitric oxide production for better circulation, and maintains the elasticity of arterial walls"
+    ],
     "researchAreas": [
       {
         "area": "Cellular Energy Metabolism",

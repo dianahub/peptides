@@ -116,7 +116,21 @@
   },
   "GLP-3 (retatrutide)": {
     "subtitle": "Triple agonista de los receptores GLP-1/GIP/glucagón",
-    "summary": "Retatrutide es un péptido triagonista en investigación, estudiado por su actividad simultánea sobre los receptores GLP-1, GIP y glucagón. Es uno de los compuestos más observados en la investigación metabólica actual, con resultados del ensayo de Fase 2 publicados en el New England Journal of Medicine en 2023.",
+    "leadHeading": "Para qué está diseñado GLP-3 (retatrutida)",
+    "summary": "GLP-3 (retatrutida) es un agonista triple de receptores en investigación que se estudia por su actividad simultánea sobre los receptores GLP-1, GIP y glucagón. Es uno de los compuestos más observados en la investigación metabólica actual, con resultados de la fase 2 publicados en el New England Journal of Medicine en 2023.",
+    "additionalParagraphs": [
+      "En ensayos clínicos ha producido resultados de pérdida de peso que se acercan a los de algunas cirugías bariátricas, con efectos más amplios sobre el azúcar en sangre, la grasa hepática, los lípidos y el dolor articular."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Pérdida de peso a nivel quirúrgico: en ensayos clínicos los participantes perdieron entre 28,7 % y 30 % de su peso corporal en 68–80 semanas, acercándose a los resultados de algunas cirugías bariátricas",
+      "Mayor quema de grasa: la activación del receptor del glucagón aumenta el gasto energético en reposo, ayudando al cuerpo a quemar más calorías y grasa almacenada incluso en reposo",
+      "Control y remisión del azúcar en sangre: los ensayos muestran una reducción significativa de la HbA1c (hasta ~2 %), con hasta el 40 % de los pacientes con diabetes tipo 2 alcanzando niveles normales de azúcar",
+      "Menos \"ruido alimentario\": la activación de los receptores GIP y GLP-1 suprime significativamente el apetito y controla los antojos persistentes",
+      "Reducción de grasa hepática: investigaciones tempranas indican que puede reducir la grasa hepática dañina hasta en un 81–86 %, convirtiéndolo en un candidato de investigación para la enfermedad del hígado graso no alcohólico",
+      "Mejoras cardiometabólicas: mejora los perfiles lipídicos (por ejemplo, reduce los triglicéridos) y ayuda a reducir la presión arterial",
+      "Alivio del dolor articular: los datos del ensayo TRIUMPH-4 mostraron mejoras importantes en el dolor por osteoartritis de rodilla, con reducciones significativas del dolor y recuperación de la función física"
+    ],
     "researchAreas": [
       {
         "area": "Investigación del agonismo triple de receptores",
@@ -509,7 +523,21 @@
   },
   "MOTS-c": {
     "subtitle": "Péptido derivado de las mitocondrias",
-    "summary": "MOTS-c es un péptido de 16 aminoácidos codificado dentro del genoma mitocondrial (gen 12S rRNA). Es uno de una clase de péptidos derivados de las mitocondrias (MDPs) reconocidos por su papel de señalización que se extiende mucho más allá de las mitocondrias, viajando al citosol, al plasma y al núcleo.",
+    "leadHeading": "Para qué está diseñado MOTS-c",
+    "summary": "MOTS-c (Mitochondrial Open Reading Frame of the 12S rRNA type-C) es un péptido de 16 aminoácidos codificado por el ADN mitocondrial. Actúa como un \"interruptor maestro metabólico\" y un mimético del ejercicio: activa la vía AMPK (la misma que se desencadena con el ejercicio intenso) para mejorar la forma en que las células producen, almacenan y utilizan la energía.",
+    "additionalParagraphs": [
+      "Los niveles endógenos de MOTS-c descienden naturalmente con la edad y aumentan con el ejercicio, por lo que se estudia en el contexto de la resiliencia metabólica, el rendimiento deportivo y la longevidad."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Revierte la resistencia a la insulina: aumenta significativamente la captación de glucosa en las células del músculo esquelético, ayudando a reducir los niveles de azúcar en sangre y a restaurar la respuesta natural del cuerpo a la insulina",
+      "Acelera la pérdida de grasa: favorece la flexibilidad metabólica, permitiendo al cuerpo cambiar con facilidad a quemar grasa almacenada como combustible; es particularmente eficaz para reducir la grasa visceral y abdominal profunda",
+      "Potencia la resistencia y el rendimiento atlético: optimiza la respiración celular y preserva el glucógeno durante el ejercicio, aumentando la capacidad cardiovascular (VO₂máx), mejorando la resistencia y retrasando la fatiga física",
+      "Estimula la biogénesis mitocondrial: no solo mejora las mitocondrias existentes, sino que desencadena la creación de mitocondrias nuevas y sanas, \"reiniciando\" celularmente tejidos envejecidos o dañados",
+      "Reduce la inflamación sistémica: suprime citoquinas proinflamatorias y aumenta las señales antiinflamatorias, protegiendo el sistema vascular y los órganos del estrés oxidativo crónico",
+      "Promueve la longevidad y el antienvejecimiento: activa elementos celulares de respuesta al estrés (FoxO, NRF2) que imitan los efectos de la restricción calórica asociados a la longevidad",
+      "Protege la masa ósea: en modelos animales, MOTS-c favorece el desarrollo de células formadoras de hueso (osteoblastos) e inhibe las células que destruyen el hueso (osteoclastos), un candidato de investigación frente a la pérdida ósea asociada a la edad"
+    ],
     "researchAreas": [
       {
         "area": "Señalización metabólica de AMPK",
@@ -605,7 +633,23 @@
   },
   "Kisspeptin": {
     "subtitle": "Regulador hipotalámico de la GnRH",
-    "summary": "La kisspeptina es un neuropéptido de origen natural codificado por el gen KISS1. Se reconoce como el regulador central ascendente del eje hipotálamo-hipófisis-gonadal (HHG), proporcionando la señal principal para la liberación de GnRH (hormona liberadora de gonadotropinas). Su descubrimiento transformó la comprensión de la señalización de hormonas reproductivas.",
+    "leadHeading": "Para qué está diseñada la Kisspeptina",
+    "summary": "La kisspeptina es un neuropéptido natural codificado por el gen KISS1 y el principal regulador \"aguas arriba\" del eje hipotálamo-hipófisis-gonadal (HHG), aportando la señal primaria para la liberación de GnRH (hormona liberadora de gonadotropinas). En lugar de reemplazar hormonas directamente, induce al propio cuerpo a producirlas.",
+    "additionalParagraphs": [
+      "Esta señalización aguas arriba es la razón por la que la kisspeptina se estudia para la optimización natural de la testosterona en hombres, la fertilidad y el deseo sexual en mujeres, y la resiliencia endocrina durante el entrenamiento intenso."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Optimización natural de la testosterona: actúa aguas arriba para inducir al cuerpo a producir sus propias hormonas; los ensayos clínicos han mostrado aumentos significativos de LH y de la frecuencia del pulso, elevando los niveles naturales de testosterona",
+      "Preservación de la fertilidad y de la función testicular: al estimular las vías naturales, la kisspeptina ayuda a prevenir la atrofia testicular y a preservar el recuento de espermatozoides",
+      "Mejora de la libido y el ánimo en hombres: actúa sobre regiones cerebrales que controlan la emoción y el deseo sexual (amígdala, giro frontal); la investigación ha mostrado mayor rigidez peneana y una mejor auto-percepción vinculada a un estado de ánimo más positivo",
+      "Apoya la fertilidad en mujeres al restaurar la secreción hormonal y la pulsatilidad de la LH",
+      "Aumenta el deseo y la excitación sexual en mujeres, y potencia el procesamiento cerebral vinculado a la atracción",
+      "Reduce el juicio negativo sobre uno mismo y la aversión sexual",
+      "Facilita la recuperación post-entrenamiento al ayudar a que el sistema endocrino no se vea suprimido durante periodos de entrenamiento intenso",
+      "Combate el síndrome de sobreentrenamiento: contrarresta los efectos adversos del estrés sobre el sistema endocrino, lo que puede ayudar a mitigar la fatiga y la pérdida de masa muscular por sobreentrenamiento",
+      "Favorece la pérdida de grasa y la energía: la evidencia emergente muestra que la señalización por kisspeptina influye en el gasto energético, el metabolismo y el peso corporal"
+    ],
     "researchAreas": [
       {
         "area": "Regulación del pulso de GnRH",
@@ -695,7 +739,21 @@
   },
   "NAD+": {
     "subtitle": "Coenzima del metabolismo celular",
-    "summary": "El dinucleótido de nicotinamida y adenina (NAD+) es una coenzima presente en todas las células vivas y central para cientos de reacciones enzimáticas. El interés investigativo ha aumentado debido a su disminución observada con el envejecimiento y su papel en las vías de señalización asociadas a la longevidad. Precursores de NAD+ como NMN (mononucleótido de nicotinamida) y NR (ribósido de nicotinamida) se estudian activamente.",
+    "leadHeading": "Para qué está diseñado el NAD+",
+    "summary": "El NAD+ (Nicotinamida Adenina Dinucleótido) es una coenzima vital presente en cada célula del cuerpo, pilar fundamental de la producción de energía celular y de la reparación del ADN. Los niveles naturales de NAD+ disminuyen drásticamente con la edad, por lo que su optimización se estudia como una \"inyección de combustible celular\" que podría ayudar a restaurar funciones juveniles en múltiples sistemas de órganos.",
+    "additionalParagraphs": [
+      "El interés investigador en el NAD+ ha crecido junto con el de sus precursores NMN (mononucleótido de nicotinamida) y NR (ribósido de nicotinamida), que se estudian activamente por sus efectos sobre las vías de señalización asociadas a la longevidad."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Aumenta drásticamente la energía celular: el NAD+ es el vehículo esencial que convierte los alimentos en ATP (la moneda energética celular) dentro de las mitocondrias, reduciendo significativamente la fatiga crónica",
+      "Activa los genes de la longevidad (sirtuinas): sirve como combustible obligatorio para las sirtuinas — en particular SIRT1 y SIRT3 — proteínas que regulan el envejecimiento celular, apagan genes inflamatorios y promueven la salud metabólica",
+      "Acelera la reparación del ADN: activa las proteínas PARP1, que detectan y reparan hebras de ADN dañadas por radiación, toxinas ambientales y el estrés metabólico normal",
+      "Mejora la función cognitiva y la claridad mental: protege las células cerebrales del estrés oxidativo y favorece la neuroplasticidad, mejorando el enfoque mental, la memoria y la función ejecutiva",
+      "Combate la inflamación sistémica: ayuda a regular a la baja las vías inflamatorias maestras del cuerpo (NF-κB), reduciendo la inflamación crónica de bajo grado (\"inflammaging\") que impulsa la enfermedad asociada a la edad",
+      "Mejora la eficiencia metabólica: aumenta la sensibilidad a la insulina, optimiza el metabolismo de grasas y carbohidratos y ayuda a prevenir el aumento de peso relacionado con la edad",
+      "Apoya la salud cardiovascular: protege los vasos sanguíneos del daño oxidativo, mejora la producción de óxido nítrico para una mejor circulación y mantiene la elasticidad de las paredes arteriales"
+    ],
     "researchAreas": [
       {
         "area": "Metabolismo energético celular",
