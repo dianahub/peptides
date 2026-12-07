@@ -8,6 +8,7 @@ import {
 } from "@/lib/search/goal-search";
 import { SearchForm } from "./SearchForm";
 import { PeptideCard } from "./PeptideCard";
+import { BlendCard } from "./BlendCard";
 
 type Lang = "en" | "es";
 
@@ -103,6 +104,16 @@ export default async function ResearchPage({
             <p className="text-sm text-ink/70 mb-4">
               {t("matchedPeptide", { peptide: result.matched.canonicalName })}
             </p>
+          )}
+          {result.matched?.kind === "blend" && (
+            <p className="text-sm text-ink/70 mb-4">
+              {t("matchedBlend", { blend: result.matched.canonicalName })}
+            </p>
+          )}
+          {result.blend && (
+            <div className="mb-4">
+              <BlendCard card={result.blend} locale={locale} />
+            </div>
           )}
           {!result.matched && (
             <div className="rounded border border-amber-300 bg-amber-50 px-4 py-3 text-sm">

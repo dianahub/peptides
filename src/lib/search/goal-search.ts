@@ -3,6 +3,7 @@ import { sql } from "drizzle-orm";
 import { PEPTIDES } from "@/lib/peptides/data";
 import { GOALS } from "@/lib/goals/data";
 import { lookup as lookupPeptide, didYouMean as peptideDidYouMean } from "@/lib/peptides/normalize";
+import { BLENDS, blendIngredients, blendTopicSlug } from "@/lib/peptides/blends";
 import { lookupGoal, type Lang } from "@/lib/goals/normalize";
 import { evidenceLabel, type EvidenceLabel } from "@/lib/evidence/label";
 import { peptideTopic, type TopicDetail } from "@/lib/peptides/topic-map";
@@ -40,12 +41,23 @@ export interface PeptideCard {
 
 export type Matched =
   | { kind: "goal"; slug: string; matchedTerm: string; lang: Lang }
-  | { kind: "peptide"; id: string; canonicalName: string };
+  | { kind: "peptide"; id: string; canonicalName: string }
+  | { kind: "blend"; id: string; canonicalName: string };
+
+export interface BlendCardData {
+  id: string;
+  canonicalName: string;
+  synonyms: string[];
+  ingredients: { id: string; canonicalName: string }[];
+  topicSlug: string | null;
+  topicTitle: string | null;
+}
 
 export interface SearchResult {
   query: string;
   matched: Matched | null;
   didYouMean: string | null;
+  blend: BlendCardData | null;
   peptides: PeptideCard[];
 }
 
@@ -242,13 +254,13 @@ export async function searchByGoalSlug(
 ): Promise<SearchResult> {
   const trimmed = slug.trim();
   if (!trimmed) {
-    return { query: slug, matched: null, didYouMean: null, peptides: [] };
+    return { query: slug, matched: null, didYouMean: null, blend: null, peptides: [] };
   }
   // Validate against the static GOALS list so an unknown slug returns
   // "not matched" rather than hitting the DB for nothing.
   const known = GOALS.find((g) => g.slug === trimmed);
   if (!known) {
-    return { query: slug, matched: null, didYouMean: null, peptides: [] };
+    return { query: slug, matched: null, didYouMean: null, blend: null, peptides: [] };
   }
   const peptides = await attachFeaturedVideos(
     await peptidesForGoal(trimmed, lang),
@@ -258,6 +270,7 @@ export async function searchByGoalSlug(
     query: slug,
     matched: { kind: "goal", slug: trimmed, matchedTerm: trimmed, lang },
     didYouMean: null,
+    blend: null,
     peptides,
   };
 }
@@ -271,7 +284,7 @@ export async function searchByGoalOrPeptide(
   // before trimming; normalize lib already NFD-strips combining marks internally.
   const trimmed = query.normalize("NFC").trim();
   if (!trimmed) {
-    return { query, matched: null, didYouMean: null, peptides: [] };
+    return { query, matched: null, didYouMean: null, blend: null, peptides: [] };
   }
 
   const goalMatch = lookupGoal(trimmed, lang);
@@ -289,12 +302,50 @@ export async function searchByGoalOrPeptide(
         lang: goalMatch.lang,
       },
       didYouMean: null,
+      blend: null,
       peptides,
     };
   }
 
+  // Normalizer tries blends before single peptides, so a blend query
+  // like "klow" or "ipamorelin cjc" surfaces here first.
   const pepMatch = lookupPeptide(trimmed);
-  if (pepMatch.found) {
+  if (pepMatch.found && pepMatch.kind === "blend") {
+    const blendEntry = BLENDS.find((b) => b.id === pepMatch.id);
+    if (blendEntry) {
+      const ingredientEntries = blendIngredients(blendEntry);
+      const cards: PeptideCard[] = [];
+      for (const ing of ingredientEntries) {
+        const [papers, paperCount] = await Promise.all([
+          paperRowsForPeptide(ing.id, null, 3),
+          paperCountForPeptide(ing.id, null),
+        ]);
+        cards.push(toCard(ing, papers, paperCount, lang ?? "en"));
+      }
+      const withFeatured = await attachFeaturedVideos(cards, lang ?? "en");
+      const topicSlug = blendTopicSlug(blendEntry);
+      const blend: BlendCardData = {
+        id: blendEntry.id,
+        canonicalName: blendEntry.canonicalName,
+        synonyms: blendEntry.synonyms,
+        ingredients: ingredientEntries.map((e) => ({
+          id: e.id,
+          canonicalName: e.canonicalName,
+        })),
+        topicSlug,
+        topicTitle: topicSlug ? blendEntry.topicTitle : null,
+      };
+      return {
+        query,
+        matched: { kind: "blend", id: blendEntry.id, canonicalName: blendEntry.canonicalName },
+        didYouMean: null,
+        blend,
+        peptides: withFeatured,
+      };
+    }
+  }
+
+  if (pepMatch.found && pepMatch.kind === "peptide") {
     const card = await cardForPeptide(pepMatch.id, lang ?? "en");
     const entry = PEPTIDES.find((p) => p.id === pepMatch.id);
     const withFeatured = card ? await attachFeaturedVideos([card], lang ?? "en") : [];
@@ -304,15 +355,17 @@ export async function searchByGoalOrPeptide(
         ? { kind: "peptide", id: pepMatch.id, canonicalName: entry.canonicalName }
         : null,
       didYouMean: null,
+      blend: null,
       peptides: withFeatured,
     };
   }
 
-  // Neither matched — try to suggest a peptide name as a hint.
+  // Neither matched — try to suggest a peptide/blend name as a hint.
   return {
     query,
     matched: null,
     didYouMean: peptideDidYouMean(trimmed),
+    blend: null,
     peptides: [],
   };
 }
