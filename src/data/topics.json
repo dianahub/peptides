@@ -50,6 +50,7 @@
     "items": [
       { "title": "BPC-157", "researchArea": "tissue signaling / healing research" },
       { "title": "KLOW", "researchArea": "tissue-related research" },
+      { "title": "KPV", "researchArea": "anti-inflammatory and immune-modulating research" },
       { "title": "TA1", "researchArea": "immune modulation research" },
       { "title": "NAD+", "researchArea": "cellular metabolism" },
       { "title": "SS-31", "researchArea": "mitochondrial function" },

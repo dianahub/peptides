@@ -67,34 +67,34 @@
     ],
     "benefitsHeading": "Beneficios",
     "benefits": [
-      "Favorece la recuperación muscular",
-      "Ayuda a acelerar la curación de músculos, tendones, ligamentos y tejido conectivo",
-      "Reduce la inflamación y favorece el equilibrio inmunitario",
-      "Apoya la salud intestinal y el revestimiento digestivo, lo cual es importante porque el tracto digestivo hace mucho más que descomponer los alimentos: absorbe nutrientes, apoya al sistema inmunitario, ayuda a regular la inflamación y se comunica con el cerebro",
-      "Mejora la producción de colágeno, el principal componente estructural de la piel, los huesos, los músculos, los tendones y los ligamentos",
-      "Repara la piel y mejora su calidad para una apariencia más juvenil",
-      "Favorece el crecimiento y la salud del cabello",
-      "Promueve la regeneración de tejidos mediante el aumento de la producción de colágeno",
-      "Mejora la flexibilidad, el flujo sanguíneo y la reparación celular",
-      "Apoya la cicatrización de heridas, la formación de nuevos vasos sanguíneos a partir de los existentes y la recuperación de tejidos blandos",
-      "Contribuye a objetivos más amplios de bienestar, resiliencia y longevidad"
+      "Favorece la recuperación muscular.",
+      "Ayuda a acelerar la curación de músculos, tendones, ligamentos y tejido conectivo.",
+      "Reduce la inflamación y favorece el equilibrio inmunitario.",
+      "Apoya la salud intestinal y el revestimiento digestivo, lo cual es importante porque el tracto digestivo hace mucho más que descomponer los alimentos: absorbe nutrientes, apoya al sistema inmunitario, ayuda a regular la inflamación y se comunica con el cerebro.",
+      "Mejora la producción de colágeno, lo cual es crucial porque actúa como el principal componente estructural de la piel, los huesos, los músculos, los tendones y los ligamentos.",
+      "Repara la piel, mejora la calidad de la piel para una apariencia más juvenil.",
+      "Favorece el crecimiento y la salud del cabello.",
+      "Regeneración de tejidos mediante el aumento de la producción de colágeno.",
+      "Mejora la flexibilidad, el flujo sanguíneo y la reparación celular.",
+      "Apoya los procesos de cicatrización de heridas, el proceso de formación de nuevos vasos sanguíneos a partir de los existentes, y la recuperación de tejidos blandos.",
+      "Contribuye a objetivos más amplios de bienestar, resiliencia y longevidad."
     ],
     "ingredientsHeading": "Qué hace cada péptido",
     "ingredients": [
       {
         "name": "GHK-Cu",
         "label": "Péptido de cobre",
-        "researchArea": "Favorece la producción de colágeno, la regeneración tisular, una piel y cabello más saludables, la actividad antioxidante y la señalización de reparación. Apoya la formación de nuevos vasos sanguíneos a partir de los existentes y contribuye a la cicatrización de heridas."
+        "researchArea": "GHK-Cu favorece la producción de colágeno, la regeneración tisular, una piel y cabello más saludables, la actividad antioxidante y la señalización de reparación. Apoya el proceso de formación de nuevos vasos sanguíneos a partir de los existentes y contribuye a la cicatrización de heridas."
       },
       {
         "name": "KPV",
         "label": "Tripéptido",
-        "researchArea": "Se asocia con el control de la inflamación sistémica en torno a las articulaciones y los órganos, así como con el equilibrio del sistema inmunitario. También ayuda a calmar la señalización inflamatoria."
+        "researchArea": "KPV se asocia con el control de la inflamación sistémica en torno a las articulaciones y los órganos, así como con el equilibrio del sistema inmunitario. También ayuda a calmar la señalización inflamatoria."
       },
       {
         "name": "BPC-157",
         "label": "Body Protection Compound",
-        "researchArea": "Favorece la curación de músculos, tendones, ligamentos, nervios y el tracto digestivo. También apoya la formación de nuevos vasos sanguíneos a partir de los existentes y la reparación rápida del tejido lesionado."
+        "researchArea": "BPC-157 favorece la curación de músculos, tendones, ligamentos, nervios y el tracto digestivo. También apoya el proceso de formación de nuevos vasos sanguíneos a partir de los existentes y la reparación rápida del tejido lesionado."
       },
       {
         "name": "TB-500",
@@ -114,22 +114,64 @@
     ],
     "consultationNote": "La información sobre dosificación, programación y reconstitución se revisa durante una consulta."
   },
-  "GLP-3 (retatrutide)": {
-    "subtitle": "Triple agonista de los receptores GLP-1/GIP/glucagón",
-    "leadHeading": "Para qué está diseñado GLP-3 (retatrutida)",
-    "summary": "GLP-3 (retatrutida) es un agonista triple de receptores en investigación que se estudia por su actividad simultánea sobre los receptores GLP-1, GIP y glucagón. Es uno de los compuestos más observados en la investigación metabólica actual, con resultados de la fase 2 publicados en el New England Journal of Medicine en 2023.",
+  "KPV": {
+    "subtitle": "Fragmento tripeptídico de α-MSH",
+    "leadHeading": "Los beneficios de usar KPV",
+    "summary": "KPV (Lisina-Prolina-Valina) es un tripéptido natural, fragmento de la hormona estimulante de los melanocitos alfa (α-MSH). Cuando se administra por inyección subcutánea (SQ), KPV se utiliza principalmente para obtener beneficios sistémicos antiinflamatorios, inmunomoduladores y antimicrobianos.",
     "additionalParagraphs": [
-      "En ensayos clínicos ha producido resultados de pérdida de peso que se acercan a los de algunas cirugías bariátricas, con efectos más amplios sobre el azúcar en sangre, la grasa hepática, los lípidos y el dolor articular."
+      "Aunque KPV también puede usarse por vía oral o tópica según el objetivo, el uso subcutáneo es preferido para un soporte sistémico de todo el cuerpo."
     ],
     "benefitsHeading": "Beneficios",
     "benefits": [
-      "Pérdida de peso a nivel quirúrgico: en ensayos clínicos los participantes perdieron entre 28,7 % y 30 % de su peso corporal en 68–80 semanas, acercándose a los resultados de algunas cirugías bariátricas",
-      "Mayor quema de grasa: la activación del receptor del glucagón aumenta el gasto energético en reposo, ayudando al cuerpo a quemar más calorías y grasa almacenada incluso en reposo",
-      "Control y remisión del azúcar en sangre: los ensayos muestran una reducción significativa de la HbA1c (hasta ~2 %), con hasta el 40 % de los pacientes con diabetes tipo 2 alcanzando niveles normales de azúcar",
-      "Menos \"ruido alimentario\": la activación de los receptores GIP y GLP-1 suprime significativamente el apetito y controla los antojos persistentes",
-      "Reducción de grasa hepática: investigaciones tempranas indican que puede reducir la grasa hepática dañina hasta en un 81–86 %, convirtiéndolo en un candidato de investigación para la enfermedad del hígado graso no alcohólico",
-      "Mejoras cardiometabólicas: mejora los perfiles lipídicos (por ejemplo, reduce los triglicéridos) y ayuda a reducir la presión arterial",
-      "Alivio del dolor articular: los datos del ensayo TRIUMPH-4 mostraron mejoras importantes en el dolor por osteoartritis de rodilla, con reducciones significativas del dolor y recuperación de la función física"
+      "Reducción de la inflamación sistémica: KPV inhibe directamente las vías proinflamatorias (como NF-κB y MAPK), reduciendo significativamente las citoquinas circulantes como TNF-α e IL-6 para calmar los brotes sistémicos.",
+      "Modulación inmunitaria: a diferencia de los inmunosupresores tradicionales o los corticosteroides, KPV regula la hiperactividad inmunitaria sin suprimir todo el sistema inmunitario, convirtiéndolo en un compuesto atractivo para el manejo de respuestas autoinmunes.",
+      "Protección celular: presenta propiedades similares a las antioxidantes al neutralizar las especies reactivas de oxígeno (ROS), lo que ayuda a proteger los tejidos de todo el cuerpo del daño oxidativo.",
+      "Regeneración tisular y cicatrización: la administración subcutánea favorece la reparación celular acelerada, ayudando a que las heridas y lesiones se resuelvan más rápido con menos inflamación circundante.",
+      "Actividad antimicrobiana: KPV es altamente eficaz para neutralizar patógenos comunes, incluyendo la bacteria Staphylococcus aureus y la levadura Candida albicans, reduciendo el riesgo de infección en los tejidos en recuperación.",
+      "Apoyo articular y para la artritis: la investigación indica que puede reducir el dolor articular y la hinchazón asociados a la artritis reumatoide o gotosa, sin el aumento de peso ni la pérdida de densidad ósea asociados a los esteroides.",
+      "Salud intestinal: ayuda a restaurar la integridad de la barrera intestinal y reduce la inflamación mucosal en afecciones como enfermedad de Crohn, colitis ulcerosa y síndrome de intestino permeable.",
+      "Salud de la piel: la regulación sistémica de los marcadores inflamatorios ayuda a mejorar afecciones dermatológicas como acné, eczema y psoriasis."
+    ],
+    "researchAreas": [
+      {
+        "area": "Señalización de NF-κB e inflamatoria",
+        "detail": "KPV se estudia como modulador directo de las vías NF-κB y MAPK — cascadas de señalización centrales que impulsan TNF-α, IL-6 y otras citoquinas proinflamatorias tanto en la inflamación tisular como en la sistémica."
+      },
+      {
+        "area": "Investigación de modulación inmunitaria por α-MSH",
+        "detail": "Como fragmento tripeptídico C-terminal de la hormona estimulante de melanocitos alfa, KPV se investiga en el contexto más amplio de los péptidos de la familia α-MSH, estudiados por su capacidad de equilibrar las respuestas inmunitarias sin una supresión inmune generalizada.",
+        "links": [
+          { "label": "Luger et al. 2003 — La familia de péptidos α-MSH en la regulación inmunitaria (Ann NY Acad Sci)", "url": "https://pubmed.ncbi.nlm.nih.gov/12851308/" }
+        ]
+      },
+      {
+        "area": "Barrera intestinal e inflamación mucosal",
+        "detail": "La investigación preclínica examina los efectos de KPV sobre la señalización epitelial intestinal, la función de barrera y la inflamación mucosal en modelos de colitis — relevante para las vías de investigación de la enfermedad inflamatoria intestinal."
+      },
+      {
+        "area": "Vías antimicrobianas y de cicatrización",
+        "detail": "Los estudios reportan actividad de KPV frente a patógenos bacterianos y fúngicos (incluyendo Staphylococcus aureus y Candida albicans), con investigación adicional sobre la señalización de reparación celular y cierre de heridas."
+      }
+    ],
+    "citations": [
+      { "label": "Luger et al. (2003) — La familia de péptidos α-MSH en la regulación inmunitaria", "url": "https://pubmed.ncbi.nlm.nih.gov/12851308/" },
+      { "label": "PubMed — Investigación del tripéptido KPV en inflamación e inmunidad", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=KPV+tripeptide" }
+    ],
+    "consultationNote": "Investigación sobre fragmentos de α-MSH; en investigación para las aplicaciones clínicas descritas. La información sobre dosificación, programación y reconstitución se revisa durante una consulta."
+  },
+  "GLP-3 (retatrutide)": {
+    "subtitle": "Triple agonista de los receptores GLP-1/GIP/glucagón",
+    "leadHeading": "Para qué está diseñado GLP-3 (retatrutida)",
+    "summary": "Los beneficios de GLP-3 (retatrutida):",
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Pérdida de peso a nivel quirúrgico: los ensayos clínicos mostraron que los participantes perdieron entre el 28,7 % y el 30 % de su peso corporal en 68–80 semanas. Esto rivaliza con los resultados de algunas cirugías bariátricas.",
+      "Mayor quema de grasa: a diferencia de los medicamentos anteriores que principalmente suprimen el hambre, la activación del receptor del glucagón del GLP-3 aumenta el gasto energético en reposo, ayudando al cuerpo a quemar más calorías y grasa almacenada incluso en reposo.",
+      "Control y remisión del azúcar en sangre: para la diabetes tipo 2 y la prediabetes, los ensayos muestran una reducción significativa de la HbA1c (hasta ~2 %), con hasta el 40 % de los pacientes con diabetes alcanzando niveles normales de azúcar en sangre.",
+      "\"Ruido alimentario\" reducido: la activación de los receptores GIP y GLP-1 suprime significativamente el apetito y controla los antojos persistentes.",
+      "Reducción de grasa hepática: investigaciones tempranas indican que puede reducir la grasa hepática dañina hasta en un 81–86 %, convirtiéndolo en un candidato prometedor para tratar la enfermedad del hígado graso no alcohólico.",
+      "Mejoras cardiometabólicas: el fármaco mejora los perfiles lipídicos (por ejemplo, reduce los triglicéridos) y ayuda a reducir la presión arterial, pudiendo eliminar la necesidad de medicación diaria para la presión arterial en algunos pacientes.",
+      "Alivio del dolor articular: los datos del ensayo (TRIUMPH-4) mostraron mejoras importantes en el dolor por osteoartritis de rodilla, con reducciones significativas del dolor articular y recuperación de la función física."
     ],
     "researchAreas": [
       {
@@ -187,7 +229,18 @@
     "bottleImage": "/oxytocin-bottle.svg",
     "bottleAlt": "Frasco de péptido de oxitocina",
     "subtitle": "Hormona peptídica y neurotransmisor",
-    "summary": "La oxitocina es un neuropéptido y hormona de origen natural producido en el hipotálamo y liberado por la glándula pituitaria. Se estudia por sus funciones en varias vías de señalización, incluidas la modulación del estrés, el comportamiento social, el estado de ánimo, el metabolismo, la función sexual y la investigación del dolor.",
+    "leadHeading": "Para qué está diseñada la Oxitocina",
+    "summary": "La oxitocina es un péptido hormonal y neurotransmisor poderoso producido naturalmente en el hipotálamo. Aunque es más conocida por su papel en el parto y el vínculo afectivo, utilizar inyecciones subcutáneas (SubQ) de oxitocina evita el sistema digestivo para producir beneficios sistémicos en el estado de ánimo, el comportamiento social, el metabolismo y la gestión del estrés.",
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Reduce la ansiedad y el cortisol: la oxitocina atenúa directamente la actividad de la amígdala (el centro del miedo del cerebro), reduciendo los niveles de cortisol y disminuyendo significativamente la ansiedad social, el estrés generalizado y las respuestas de pánico.",
+      "Mejora el vínculo social y la empatía: amplifica las señales sociales, aumentando la sensación de confianza, calidez emocional, conexión y empatía hacia parejas, amigos y familia.",
+      "Mejora el ánimo y la estabilidad emocional: al modular las vías de la serotonina y la dopamina, actúa como un estabilizador natural del ánimo, ayudando a aliviar síntomas de depresión y agotamiento emocional.",
+      "Control del peso y del apetito: los estudios clínicos muestran que la oxitocina periférica reduce la ingesta calórica, controla los antojos de azúcar y aumenta la lipólisis (quema de grasa) al regular vías metabólicas en el cerebro.",
+      "Suprime los antojos adictivos: mitiga la respuesta cerebral de búsqueda de recompensa frente a sustancias y conductas adictivas, siendo una herramienta eficaz para el manejo de dependencias de alcohol, drogas o comida.",
+      "Mejora la función sexual y la intimidad: tanto en hombres como en mujeres, la oxitocina aumenta la libido, mejora la satisfacción sexual, intensifica los orgasmos y favorece una intimidad emocional más profunda durante la conexión física.",
+      "Reduce el dolor crónico: la oxitocina tiene fuertes propiedades analgésicas al interactuar con los receptores opioides espinales, ayudando a reducir la percepción del dolor crónico y la inflamación."
+    ],
     "researchAreas": [
       {
         "area": "Señalización neuroendocrina y de estrés",
@@ -252,7 +305,23 @@
   },
   "PT-141": {
     "subtitle": "Péptido de investigación del receptor de melanocortina",
-    "summary": "PT-141 (bremelanotida) es un agonista sintético del receptor de melanocortina estudiado por su actividad sobre los receptores MC3 y MC4 en el sistema nervioso central. Una versión farmacéutica (Vyleesi) recibió la aprobación de la FDA para el trastorno del deseo sexual hipoactivo (HSDD) en mujeres premenopáusicas en 2019.",
+    "leadHeading": "Para qué está diseñado PT-141",
+    "summary": "Los beneficios de PT-141:",
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Eleva el ánimo y la dopamina: PT-141 desencadena una cascada de dopamina y noradrenalina, que puede elevar naturalmente el estado de ánimo, intensificar la sensación de placer y aliviar sentimientos de aplanamiento emocional.",
+      "Aumenta la vitalidad y el impulso: el aumento de la actividad del sistema nervioso central suele traducirse en más energía física, alerta y una renovada sensación de motivación general.",
+      "Mejora la aceptación del cuerpo: experimentar mayor sensibilidad física y excitación puede fomentar una conexión más fuerte con el propio cuerpo, mejorando la autoestima y la confianza corporal.",
+      "Reduce la presión por el desempeño: explorar cómo responde el cuerpo al péptido sin pareja elimina por completo la ansiedad por el desempeño, permitiendo entender las respuestas de referencia en un entorno libre de estrés.",
+      "Favorece una relajación profunda: la liberación física y la posterior caída de la tensión del sistema nervioso central tras el pico del péptido pueden producir una relajación física profunda y una mejor calidad del sueño.",
+      "Desencadena el deseo psicológico: actúa directamente sobre las vías neuronales del cerebro para aumentar de forma natural la libido, el apetito sexual y el deseo mental de intimidad.",
+      "Trata la disfunción eréctil (DE): ofrece una alternativa altamente eficaz para hombres que no responden bien a los medicamentos tradicionales para la DE, ayudando a lograr y mantener erecciones firmes.",
+      "Trata la disfunción sexual femenina (HSDD): está aprobado por la FDA para tratar el Trastorno del Deseo Sexual Hipoactivo en mujeres, aumentando significativamente la excitación sexual, la satisfacción y la lubricación vaginal.",
+      "Evita el sistema cardiovascular: al operar a través del sistema nervioso en lugar de dilatar los vasos sanguíneos, no provoca las caídas peligrosas del flujo sanguíneo ni la sobrecarga cardíaca asociadas a las píldoras tradicionales para la DE.",
+      "Efectos de larga duración: los efectos de una sola dosis suelen manifestarse en 2 a 4 horas y pueden permanecer altamente activos en el cuerpo hasta 24 horas.",
+      "Mayor intensidad y placer: los usuarios reportan con frecuencia un aumento sustancial de la sensibilidad física, clímax más fuertes y orgasmos más satisfactorios en general.",
+      "Mejora el bienestar emocional: al restaurar una vida sexual sana y activa, ayuda a reducir la ansiedad por el desempeño, aumenta la confianza y fortalece el vínculo emocional entre las parejas."
+    ],
     "researchAreas": [
       {
         "area": "Señalización del receptor de melanocortina",
@@ -524,19 +593,16 @@
   "MOTS-c": {
     "subtitle": "Péptido derivado de las mitocondrias",
     "leadHeading": "Para qué está diseñado MOTS-c",
-    "summary": "MOTS-c (Mitochondrial Open Reading Frame of the 12S rRNA type-C) es un péptido de 16 aminoácidos codificado por el ADN mitocondrial. Actúa como un \"interruptor maestro metabólico\" y un mimético del ejercicio: activa la vía AMPK (la misma que se desencadena con el ejercicio intenso) para mejorar la forma en que las células producen, almacenan y utilizan la energía.",
-    "additionalParagraphs": [
-      "Los niveles endógenos de MOTS-c descienden naturalmente con la edad y aumentan con el ejercicio, por lo que se estudia en el contexto de la resiliencia metabólica, el rendimiento deportivo y la longevidad."
-    ],
+    "summary": "MOTS-c (Mitochondrial Open Reading Frame of the 12S rRNA type-C) es un péptido de 16 aminoácidos codificado por el ADN mitocondrial que actúa como un \"interruptor maestro metabólico\" y un mimético del ejercicio. Al activar la vía AMPK — la misma que se desencadena con el ejercicio intenso — mejora la forma en que las células producen, almacenan y utilizan la energía.",
     "benefitsHeading": "Beneficios",
     "benefits": [
-      "Revierte la resistencia a la insulina: aumenta significativamente la captación de glucosa en las células del músculo esquelético, ayudando a reducir los niveles de azúcar en sangre y a restaurar la respuesta natural del cuerpo a la insulina",
-      "Acelera la pérdida de grasa: favorece la flexibilidad metabólica, permitiendo al cuerpo cambiar con facilidad a quemar grasa almacenada como combustible; es particularmente eficaz para reducir la grasa visceral y abdominal profunda",
-      "Potencia la resistencia y el rendimiento atlético: optimiza la respiración celular y preserva el glucógeno durante el ejercicio, aumentando la capacidad cardiovascular (VO₂máx), mejorando la resistencia y retrasando la fatiga física",
-      "Estimula la biogénesis mitocondrial: no solo mejora las mitocondrias existentes, sino que desencadena la creación de mitocondrias nuevas y sanas, \"reiniciando\" celularmente tejidos envejecidos o dañados",
-      "Reduce la inflamación sistémica: suprime citoquinas proinflamatorias y aumenta las señales antiinflamatorias, protegiendo el sistema vascular y los órganos del estrés oxidativo crónico",
-      "Promueve la longevidad y el antienvejecimiento: activa elementos celulares de respuesta al estrés (FoxO, NRF2) que imitan los efectos de la restricción calórica asociados a la longevidad",
-      "Protege la masa ósea: en modelos animales, MOTS-c favorece el desarrollo de células formadoras de hueso (osteoblastos) e inhibe las células que destruyen el hueso (osteoclastos), un candidato de investigación frente a la pérdida ósea asociada a la edad"
+      "Revierte la resistencia a la insulina: aumenta significativamente la captación de glucosa en las células del músculo esquelético, ayudando a reducir los niveles de azúcar en sangre y a restaurar la respuesta natural del cuerpo a la insulina.",
+      "Acelera la pérdida de grasa: MOTS-c favorece la flexibilidad metabólica, permitiendo al cuerpo cambiar con facilidad a quemar grasa corporal almacenada como combustible. Es particularmente eficaz para reducir la grasa visceral y abdominal profunda.",
+      "Potencia la resistencia y el rendimiento atlético: al optimizar la respiración celular y preservar el glucógeno durante el ejercicio, aumenta la capacidad cardiovascular (VO₂máx), mejora la resistencia y retrasa la fatiga física.",
+      "Estimula la biogénesis mitocondrial: no se limita a mejorar las mitocondrias existentes; desencadena la creación de mitocondrias nuevas y sanas, \"reiniciando\" celularmente tejidos envejecidos o dañados.",
+      "Reduce la inflamación sistémica: suprime citoquinas proinflamatorias y aumenta las señales antiinflamatorias, protegiendo el sistema vascular y los órganos del estrés oxidativo crónico.",
+      "Promueve la longevidad y el antienvejecimiento: los niveles endógenos de MOTS-c disminuyen naturalmente con la edad. La suplementación activa elementos celulares de respuesta al estrés (como FoxO y NRF2) que imitan los efectos de la restricción calórica asociados a la longevidad.",
+      "Protege la masa ósea: los modelos animales indican que MOTS-c favorece el desarrollo de células formadoras de hueso (osteoblastos) e inhibe las células que destruyen el hueso (osteoclastos), siendo útil frente a la osteoporosis asociada a la edad."
     ],
     "researchAreas": [
       {
@@ -633,22 +699,21 @@
   },
   "Kisspeptin": {
     "subtitle": "Regulador hipotalámico de la GnRH",
-    "leadHeading": "Para qué está diseñada la Kisspeptina",
-    "summary": "La kisspeptina es un neuropéptido natural codificado por el gen KISS1 y el principal regulador \"aguas arriba\" del eje hipotálamo-hipófisis-gonadal (HHG), aportando la señal primaria para la liberación de GnRH (hormona liberadora de gonadotropinas). En lugar de reemplazar hormonas directamente, induce al propio cuerpo a producirlas.",
-    "additionalParagraphs": [
-      "Esta señalización aguas arriba es la razón por la que la kisspeptina se estudia para la optimización natural de la testosterona en hombres, la fertilidad y el deseo sexual en mujeres, y la resiliencia endocrina durante el entrenamiento intenso."
-    ],
+    "leadHeading": "Beneficios clave de la Kisspeptina",
+    "summary": "Los beneficios clave de la Kisspeptina, para hombres, para mujeres y para el entrenamiento:",
     "benefitsHeading": "Beneficios",
     "benefits": [
-      "Optimización natural de la testosterona: actúa aguas arriba para inducir al cuerpo a producir sus propias hormonas; los ensayos clínicos han mostrado aumentos significativos de LH y de la frecuencia del pulso, elevando los niveles naturales de testosterona",
-      "Preservación de la fertilidad y de la función testicular: al estimular las vías naturales, la kisspeptina ayuda a prevenir la atrofia testicular y a preservar el recuento de espermatozoides",
-      "Mejora de la libido y el ánimo en hombres: actúa sobre regiones cerebrales que controlan la emoción y el deseo sexual (amígdala, giro frontal); la investigación ha mostrado mayor rigidez peneana y una mejor auto-percepción vinculada a un estado de ánimo más positivo",
-      "Apoya la fertilidad en mujeres al restaurar la secreción hormonal y la pulsatilidad de la LH",
-      "Aumenta el deseo y la excitación sexual en mujeres, y potencia el procesamiento cerebral vinculado a la atracción",
-      "Reduce el juicio negativo sobre uno mismo y la aversión sexual",
-      "Facilita la recuperación post-entrenamiento al ayudar a que el sistema endocrino no se vea suprimido durante periodos de entrenamiento intenso",
-      "Combate el síndrome de sobreentrenamiento: contrarresta los efectos adversos del estrés sobre el sistema endocrino, lo que puede ayudar a mitigar la fatiga y la pérdida de masa muscular por sobreentrenamiento",
-      "Favorece la pérdida de grasa y la energía: la evidencia emergente muestra que la señalización por kisspeptina influye en el gasto energético, el metabolismo y el peso corporal"
+      "Optimización natural de la testosterona (hombres): a diferencia de las terapias con testosterona exógena que apagan la producción natural, la kisspeptina actúa \"aguas arriba\" para inducir al cuerpo a producir sus propias hormonas. Los ensayos clínicos han mostrado que puede aumentar significativamente la LH y la frecuencia del pulso, elevando los niveles naturales de testosterona.",
+      "Preservación de la fertilidad y de la función testicular (hombres): al estimular las vías naturales, la kisspeptina previene la atrofia testicular (encogimiento) y preserva el recuento de espermatozoides, siendo muy útil para prevenir los efectos secundarios de los tratamientos hormonales tradicionales.",
+      "Mejora de la libido y el ánimo (hombres): la investigación indica que la kisspeptina actúa directamente sobre regiones cerebrales que controlan la emoción y el deseo sexual (como la amígdala y el giro frontal). Se ha demostrado que aumenta la rigidez peneana en los hombres y modula la auto-percepción para un estado de ánimo más positivo y una \"felicidad respecto al sexo\".",
+      "Apoya la fertilidad (mujeres).",
+      "Restaura la secreción hormonal y la pulsatilidad de la LH (mujeres).",
+      "Aumenta el deseo sexual y el procesamiento cerebral vinculado a la atracción (mujeres).",
+      "Aumenta la excitación sexual y reduce la aversión sexual (mujeres).",
+      "Reduce el juicio negativo sobre uno mismo (mujeres).",
+      "Facilita la recuperación post-entrenamiento: el equilibrio hormonal adecuado — específicamente mantener niveles adecuados de testosterona — es crucial durante periodos de entrenamiento intenso. La kisspeptina puede ayudar a asegurar que el sistema endocrino no se vea suprimido, promoviendo un mejor entorno para el mantenimiento muscular y la reparación de tejidos.",
+      "Combate el síndrome de sobreentrenamiento: el ejercicio prolongado y de alta intensidad unido a una ingesta calórica baja puede suprimir el eje hipotálamo-hipófisis-gonadal (HHG), reduciendo los niveles de testosterona. La kisspeptina contrarresta los efectos adversos del estrés sobre el sistema endocrino, lo que puede ayudar a mitigar la fatiga y la pérdida de masa muscular por sobreentrenamiento.",
+      "Favorece la pérdida de grasa y la energía: la evidencia emergente muestra que la señalización por kisspeptina influye en el gasto energético, el metabolismo y el peso corporal. Al aumentar la vitalidad y optimizar la testosterona, ayuda a mantener la masa muscular limitando la acumulación de grasa corporal."
     ],
     "researchAreas": [
       {
@@ -740,19 +805,16 @@
   "NAD+": {
     "subtitle": "Coenzima del metabolismo celular",
     "leadHeading": "Para qué está diseñado el NAD+",
-    "summary": "El NAD+ (Nicotinamida Adenina Dinucleótido) es una coenzima vital presente en cada célula del cuerpo, pilar fundamental de la producción de energía celular y de la reparación del ADN. Los niveles naturales de NAD+ disminuyen drásticamente con la edad, por lo que su optimización se estudia como una \"inyección de combustible celular\" que podría ayudar a restaurar funciones juveniles en múltiples sistemas de órganos.",
-    "additionalParagraphs": [
-      "El interés investigador en el NAD+ ha crecido junto con el de sus precursores NMN (mononucleótido de nicotinamida) y NR (ribósido de nicotinamida), que se estudian activamente por sus efectos sobre las vías de señalización asociadas a la longevidad."
-    ],
+    "summary": "El NAD+ (Nicotinamida Adenina Dinucleótido) es una coenzima vital presente en cada célula del cuerpo, que sirve como pilar fundamental para la producción de energía celular y la reparación del ADN. Debido a que los niveles naturales de NAD+ disminuyen drásticamente con la edad, optimizar esta coenzima actúa como una inyección de combustible celular, restaurando la función juvenil en múltiples sistemas de órganos.",
     "benefitsHeading": "Beneficios",
     "benefits": [
-      "Aumenta drásticamente la energía celular: el NAD+ es el vehículo esencial que convierte los alimentos en ATP (la moneda energética celular) dentro de las mitocondrias, reduciendo significativamente la fatiga crónica",
-      "Activa los genes de la longevidad (sirtuinas): sirve como combustible obligatorio para las sirtuinas — en particular SIRT1 y SIRT3 — proteínas que regulan el envejecimiento celular, apagan genes inflamatorios y promueven la salud metabólica",
-      "Acelera la reparación del ADN: activa las proteínas PARP1, que detectan y reparan hebras de ADN dañadas por radiación, toxinas ambientales y el estrés metabólico normal",
-      "Mejora la función cognitiva y la claridad mental: protege las células cerebrales del estrés oxidativo y favorece la neuroplasticidad, mejorando el enfoque mental, la memoria y la función ejecutiva",
-      "Combate la inflamación sistémica: ayuda a regular a la baja las vías inflamatorias maestras del cuerpo (NF-κB), reduciendo la inflamación crónica de bajo grado (\"inflammaging\") que impulsa la enfermedad asociada a la edad",
-      "Mejora la eficiencia metabólica: aumenta la sensibilidad a la insulina, optimiza el metabolismo de grasas y carbohidratos y ayuda a prevenir el aumento de peso relacionado con la edad",
-      "Apoya la salud cardiovascular: protege los vasos sanguíneos del daño oxidativo, mejora la producción de óxido nítrico para una mejor circulación y mantiene la elasticidad de las paredes arteriales"
+      "Aumenta drásticamente la energía celular: el NAD+ es el vehículo esencial que convierte los alimentos en ATP (la moneda energética celular del cuerpo) dentro de las mitocondrias, reduciendo significativamente la fatiga crónica.",
+      "Activa los genes de la longevidad (sirtuinas): sirve como combustible obligatorio para las sirtuinas (específicamente SIRT1 y SIRT3), una familia de proteínas que regulan el envejecimiento celular, apagan genes inflamatorios y promueven la salud metabólica.",
+      "Acelera la reparación del ADN: el NAD+ activa las proteínas PARP1, que detectan y reparan activamente hebras de ADN dañadas por radiación, toxinas ambientales y el estrés metabólico normal.",
+      "Mejora la función cognitiva y la claridad: al proteger las células cerebrales del estrés oxidativo y apoyar la neuroplasticidad, mejora el enfoque mental, la memoria y la función ejecutiva general.",
+      "Combate la inflamación sistémica: ayuda a regular a la baja las vías inflamatorias maestras del cuerpo (como NF-kB), reduciendo la inflamación crónica de bajo grado (\"inflammaging\") que impulsa la enfermedad asociada a la edad.",
+      "Mejora la eficiencia metabólica: el NAD+ aumenta la sensibilidad a la insulina, optimiza el metabolismo de grasas y carbohidratos y ayuda a prevenir el aumento de peso relacionado con la edad.",
+      "Apoya la salud cardiovascular: protege los vasos sanguíneos del daño oxidativo, mejora la producción de óxido nítrico para una mejor circulación y mantiene la elasticidad de las paredes arteriales."
     ],
     "researchAreas": [
       {
@@ -812,7 +874,26 @@
   },
   "hCG": {
     "subtitle": "Gonadotropina coriónica humana",
-    "summary": "La gonadotropina coriónica humana (hCG) es una hormona glicoproteica producida de manera natural durante el embarazo por las células del sincitiotrofoblasto de la placenta. Estructuralmente relacionada con LH (hormona luteinizante), FSH y TSH, comparte el receptor LH/CG y se estudia en endocrinología reproductiva e investigación de señalización hormonal.",
+    "leadHeading": "Para qué está diseñado el hCG",
+    "summary": "Cuando un hombre toma testosterona exógena, el cerebro detecta el excedente y suprime su propia producción de hormona liberadora de gonadotropinas (GnRH) y LH. Este ciclo de retroalimentación negativa induce un estado de hipogonadismo en cuanto a la función natural. El hCG resuelve activamente los principales efectos secundarios de esta supresión.",
+    "additionalParagraphs": [
+      "El hCG también se estudia como tratamiento independiente para el hipogonadismo masculino y la fertilidad, como una llave maestra absoluta para la sincronización de la fertilidad y la concepción exitosa en la medicina reproductiva femenina, y por efectos fisiológicos sistémicos y emergentes más amplios."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Prevención y reversión de la atrofia testicular: privadas de la señalización de LH, las células intersticiales de Leydig en los testículos se vuelven inactivas, lo que provoca que los testículos se encojan, se ablanden y pierdan volumen. El hCG imita perfectamente a la LH, estimulando directamente los receptores LH/hCG en las células de Leydig. Esto mantiene el tamaño físico, la densidad y la apariencia testicular.",
+      "Preservación de la espermatogénesis y la fertilidad: la testosterona exógena elimina la testosterona intratesticular (ITT), que es el entorno concentrado necesario para producir espermatozoides. Esto puede provocar una ausencia total de espermatozoides (azoospermia) en apenas 10 semanas. Al estimular directamente los testículos, el hCG mantiene los niveles de ITT excepcionalmente altos, lo que permite a los hombres conservar de forma segura su fertilidad y continuar produciendo espermatozoides incluso mientras siguen con TRT.",
+      "Restauración de la vía ascendente de esteroidogénesis: el cuerpo humano utiliza colesterol para crear hormonas precursoras como la pregnenolona, la DHEA y la progesterona dentro de los testículos antes de convertirlas en testosterona. La TRT detiene por completo esta cascada testicular, lo que a menudo conduce a \"deficiencias de neuroesteroides\". El hCG reinicia esta vía, reponiendo estas hormonas ascendentes cruciales. La retroalimentación clínica demuestra que restaurar estos neuroesteroides mejora los marcadores subjetivos de función cognitiva, memoria, estabilidad del ánimo y bienestar general en comparación con el uso de testosterona en solitario.",
+      "Mantenimiento de la sensibilidad escrotal y peneana: muchos hombres en TRT estándar se quejan de un dolor sordo en el escroto o una pérdida de sensibilidad física. Al promover un flujo sanguíneo local saludable y mantener plenamente activas las estructuras fisiológicas de los testículos, el hCG preserva la sensibilidad nerviosa y el confort localizado.",
+      "Inducción endógena de testosterona: en hombres con hipogonadismo secundario (donde los testículos funcionan bien, pero el cerebro no envía la señal), el hCG puede inyectarse en solitario para forzar de forma segura al cuerpo a producir su propia testosterona natural sin aplastar el recuento de espermatozoides.",
+      "Recuperación del hipogonadismo inducido por esteroides anabólicos (ASIH): quienes intentan recuperar sus sistemas endocrinos naturales después de un ciclo de esteroides anabólicos supresores utilizan hCG como piedra angular de la Terapia Post-Ciclo (PCT). Actúa como un mecanismo obligatorio de arranque para despertar células de Leydig desensibilizadas o inactivas.",
+      "Tratamiento de la criptorquidia: en medicina pediátrica y de adolescentes, se utiliza hCG para tratar los testículos no descendidos. El pico de estimulación androgénica que genera ayuda a que uno o ambos testículos desciendan naturalmente al escroto, evitando a menudo cirugías invasivas.",
+      "Inducción de la ovulación (la \"inyección gatillo\"): durante un ciclo menstrual normal, un pico súbito de LH hace que un folículo ovárico maduro se rompa y libere un óvulo. En clínicas de fertilidad y en protocolos de FIV, el hCG se inyecta como \"inyección gatillo\" precisa, porque su larga vida media imita de forma fiable este pico natural de LH, forzando la ovulación dentro de una ventana predecible de 36 a 40 horas.",
+      "Mantenimiento del cuerpo lúteo y soporte de progesterona: después de la ovulación, el folículo roto se transforma en el cuerpo lúteo. El hCG sostiene activamente el cuerpo lúteo, estimulándolo para fabricar continuamente altos niveles de progesterona. Esta progesterona construye y asegura un revestimiento endometrial grueso y rico en nutrientes, permitiendo que un óvulo fecundado se implante con éxito y evitando un aborto temprano.",
+      "Protección endotelial vascular y angiogénesis: los estudios muestran que el hCG regula fuertemente el Factor de Crecimiento Endotelial Vascular (VEGF), promoviendo la formación saludable de vasos sanguíneos (angiogénesis). Protege a las células endoteliales de la muerte celular (apoptosis) y preserva la función mitocondrial, señalando posibles beneficios protectores para la salud cardiovascular general.",
+      "Posibles efectos antiinflamatorios: datos preclínicos sugieren que la subunidad beta del hCG tiene propiedades antiinflamatorias distintas. Los investigadores están evaluando activamente su capacidad para ayudar a mitigar respuestas inflamatorias sistémicas, reducir el estrés celular y regular la reactividad del sistema inmunitario.",
+      "Neuroprotección: modelos neurobiológicos tempranos han observado que las gonadotropinas como el hCG pueden ayudar a proteger las neuronas dopaminérgicas en el cerebro, apuntando a un posible papel futuro en el estudio del manejo neurodegenerativo."
+    ],
     "researchAreas": [
       {
         "area": "Investigación de señalización del receptor de LH",
