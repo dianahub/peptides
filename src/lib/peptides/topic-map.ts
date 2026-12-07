@@ -11,7 +11,12 @@ export interface TopicDetail {
   subtitle?: string;
   bottleImage?: string;
   bottleAlt?: string;
+  leadHeading?: string;
   summary: string;
+  additionalParagraphs?: string[];
+  benefitsHeading?: string;
+  benefits?: string[];
+  ingredientsHeading?: string;
   researchNote?: string;
   consultationNote?: string;
   ingredients?: { name: string; label: string; researchArea: string }[];
@@ -70,7 +75,12 @@ function mergeDetail(en: TopicDetail, es: Partial<TopicDetail> | undefined): Top
     bottleImage: es.bottleImage ?? en.bottleImage,
     bottleAlt: es.bottleAlt ?? en.bottleAlt,
     subtitle: es.subtitle ?? en.subtitle,
+    leadHeading: es.leadHeading ?? en.leadHeading,
     summary: es.summary ?? en.summary,
+    additionalParagraphs: es.additionalParagraphs ?? en.additionalParagraphs,
+    benefitsHeading: es.benefitsHeading ?? en.benefitsHeading,
+    benefits: es.benefits ?? en.benefits,
+    ingredientsHeading: es.ingredientsHeading ?? en.ingredientsHeading,
     researchNote: es.researchNote ?? en.researchNote,
     consultationNote: es.consultationNote ?? en.consultationNote,
     ingredients,

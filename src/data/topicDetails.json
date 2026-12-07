@@ -60,27 +60,46 @@
   "KLOW": {
     "isBlend": true,
     "subtitle": "The KLOW Blend",
-    "summary": "KLOW is a combination of four peptides — GHK-Cu, KPV, BPC-157, and TB-500 — currently studied across several research areas involving tissue, immune, and cellular signaling pathways.",
+    "leadHeading": "What KLOW is designed to support",
+    "summary": "KLOW is a peptide blend made up of GHK-Cu, KPV, BPC-157, and TB-500 that helps with muscle, nerve and soft tissue recovery, gut health, collagen support, and overall longevity. It also helps the body repair from the inside out by supporting multiple pathways involved in healing and regeneration.",
+    "additionalParagraphs": [
+      "The four combined ingredients are a fantastic way to help the body recover more efficiently, maintain healthier skin, connective tissue, digestive function and maintain a higher level of well-being."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefits": [
+      "Supports muscle recovery",
+      "Helps speed healing of muscles, tendons, ligaments, and connective tissue",
+      "Reduces inflammation and supports immune balance",
+      "Supports gut health and the digestive lining, which is important because the digestive tract does more than break down food: it absorbs nutrients, supports the immune system, helps regulate inflammation, and communicates with the brain",
+      "Improves collagen production, the primary building block for skin, bones, muscles, tendons, and ligaments",
+      "Repairs skin and improves skin quality for a more youthful appearance",
+      "Supports hair growth and health",
+      "Tissue regeneration through increased collagen production",
+      "Improves flexibility, blood flow, and cellular repair",
+      "Supports wound healing, the formation of new blood vessels from existing ones, and soft-tissue recovery",
+      "Contributes to broader wellness, resilience, and longevity-focused goals"
+    ],
+    "ingredientsHeading": "What each peptide does",
     "ingredients": [
       {
         "name": "GHK-Cu",
         "label": "Copper Peptide",
-        "researchArea": "Collagen synthesis signaling, tissue remodeling, antioxidant activity, and angiogenesis pathway research."
+        "researchArea": "Supports collagen production, tissue regeneration, healthier skin and hair, antioxidant activity, and repair signalling. Supports the formation of new blood vessels from existing ones and aids in wound healing."
       },
       {
         "name": "KPV",
         "label": "Tripeptide",
-        "researchArea": "Inflammatory signaling pathways and immune modulation research, particularly in gastrointestinal and skin tissue contexts."
+        "researchArea": "Linked to controlling systemic inflammation around joints and organs, as well as immune system balance. It also helps calm inflammatory signalling."
       },
       {
         "name": "BPC-157",
         "label": "Body Protection Compound",
-        "researchArea": "Musculoskeletal tissue signaling, gastrointestinal tract research, nerve signaling, and angiogenesis pathway research."
+        "researchArea": "Supports healing of muscles, tendons, ligaments, nerves, and the digestive tract. It also supports the formation of new blood vessels from existing ones and the rapid repair of injured tissue."
       },
       {
         "name": "TB-500",
         "label": "Thymosin Beta-4 Fragment",
-        "researchArea": "Cell migration signaling, tissue repair pathways, and flexibility-related research."
+        "researchArea": "Helps with flexibility, blood flow, cell movement throughout the body, and wound-healing dynamics. It also facilitates tissue repair."
       }
     ],
     "citations": [

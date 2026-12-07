@@ -60,27 +60,46 @@
   "KLOW": {
     "isBlend": true,
     "subtitle": "La mezcla KLOW",
-    "summary": "KLOW es una combinación de cuatro péptidos — GHK-Cu, KPV, BPC-157 y TB-500 — estudiados actualmente en varias áreas de investigación que involucran vías de señalización tisular, inmunitaria y celular.",
+    "leadHeading": "Para qué está diseñado KLOW",
+    "summary": "KLOW es una mezcla de péptidos compuesta por GHK-Cu, KPV, BPC-157 y TB-500 que ayuda con la recuperación de músculos, nervios y tejidos blandos, la salud intestinal, el soporte del colágeno y la longevidad en general. También ayuda al cuerpo a repararse de adentro hacia afuera al apoyar múltiples vías involucradas en la curación y la regeneración.",
+    "additionalParagraphs": [
+      "La combinación de estos cuatro ingredientes es una forma excelente de ayudar al cuerpo a recuperarse con mayor eficiencia, mantener una piel, tejido conectivo y función digestiva más saludables, y conservar un mayor nivel de bienestar."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Favorece la recuperación muscular",
+      "Ayuda a acelerar la curación de músculos, tendones, ligamentos y tejido conectivo",
+      "Reduce la inflamación y favorece el equilibrio inmunitario",
+      "Apoya la salud intestinal y el revestimiento digestivo, lo cual es importante porque el tracto digestivo hace mucho más que descomponer los alimentos: absorbe nutrientes, apoya al sistema inmunitario, ayuda a regular la inflamación y se comunica con el cerebro",
+      "Mejora la producción de colágeno, el principal componente estructural de la piel, los huesos, los músculos, los tendones y los ligamentos",
+      "Repara la piel y mejora su calidad para una apariencia más juvenil",
+      "Favorece el crecimiento y la salud del cabello",
+      "Promueve la regeneración de tejidos mediante el aumento de la producción de colágeno",
+      "Mejora la flexibilidad, el flujo sanguíneo y la reparación celular",
+      "Apoya la cicatrización de heridas, la formación de nuevos vasos sanguíneos a partir de los existentes y la recuperación de tejidos blandos",
+      "Contribuye a objetivos más amplios de bienestar, resiliencia y longevidad"
+    ],
+    "ingredientsHeading": "Qué hace cada péptido",
     "ingredients": [
       {
         "name": "GHK-Cu",
         "label": "Péptido de cobre",
-        "researchArea": "Señalización de síntesis de colágeno, remodelación tisular, actividad antioxidante e investigación de vías de angiogénesis."
+        "researchArea": "Favorece la producción de colágeno, la regeneración tisular, una piel y cabello más saludables, la actividad antioxidante y la señalización de reparación. Apoya la formación de nuevos vasos sanguíneos a partir de los existentes y contribuye a la cicatrización de heridas."
       },
       {
         "name": "KPV",
         "label": "Tripéptido",
-        "researchArea": "Vías de señalización inflamatoria e investigación de modulación inmunitaria, particularmente en contextos de tejido gastrointestinal y cutáneo."
+        "researchArea": "Se asocia con el control de la inflamación sistémica en torno a las articulaciones y los órganos, así como con el equilibrio del sistema inmunitario. También ayuda a calmar la señalización inflamatoria."
       },
       {
         "name": "BPC-157",
         "label": "Body Protection Compound",
-        "researchArea": "Señalización en tejido musculoesquelético, investigación del tracto gastrointestinal, señalización nerviosa e investigación de vías de angiogénesis."
+        "researchArea": "Favorece la curación de músculos, tendones, ligamentos, nervios y el tracto digestivo. También apoya la formación de nuevos vasos sanguíneos a partir de los existentes y la reparación rápida del tejido lesionado."
       },
       {
         "name": "TB-500",
         "label": "Fragmento de la timosina beta-4",
-        "researchArea": "Señalización de migración celular, vías de reparación tisular e investigación relacionada con la flexibilidad."
+        "researchArea": "Ayuda con la flexibilidad, el flujo sanguíneo, el movimiento celular en todo el cuerpo y la dinámica de cicatrización de heridas. También facilita la reparación de tejidos."
       }
     ],
     "citations": [
