@@ -1,12 +1,27 @@
 import type { Metadata } from "next";
+import { DM_Sans } from "next/font/google";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { VideoCard } from "@/components/VideoCard";
-import { SITE_DESCRIPTION } from "@/lib/config";
 import videosData from "@/data/videos.json";
 import type { VideoEntry } from "@/types/videos";
 
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-dm-sans",
+  display: "swap",
+});
+
 const featuredVideos = (videosData as VideoEntry[]).filter((v) => v.featured);
+
+const GLASS_STYLE: React.CSSProperties = {
+  background: "rgba(255,255,255,0.05)",
+  border: "1px solid rgba(255,255,255,0.12)",
+  borderRadius: 20,
+  backdropFilter: "blur(14px)",
+  WebkitBackdropFilter: "blur(14px)",
+};
 
 export async function generateMetadata({
   params,
@@ -28,6 +43,70 @@ export async function generateMetadata({
   };
 }
 
+function DnaHelix() {
+  return (
+    <svg
+      viewBox="0 0 200 520"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className="w-full h-full"
+      aria-hidden="true"
+    >
+      <defs>
+        <radialGradient id="helixGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor="#B8B4D6" stopOpacity="0.9" />
+          <stop offset="60%" stopColor="#B8B4D6" stopOpacity="0.1" />
+          <stop offset="100%" stopColor="#B8B4D6" stopOpacity="0" />
+        </radialGradient>
+        <filter id="dotGlow" x="-100%" y="-100%" width="300%" height="300%">
+          <feGaussianBlur stdDeviation="3" />
+        </filter>
+      </defs>
+
+      {/* Strand A — white */}
+      <path
+        d="M 100 10 Q 170 75, 100 140 Q 30 205, 100 270 Q 170 335, 100 400 Q 30 465, 100 510"
+        stroke="rgba(255,255,255,0.7)"
+        strokeWidth="1.4"
+        fill="none"
+      />
+      {/* Strand B — lavender */}
+      <path
+        d="M 100 10 Q 30 75, 100 140 Q 170 205, 100 270 Q 30 335, 100 400 Q 170 465, 100 510"
+        stroke="#B8B4D6"
+        strokeOpacity="0.75"
+        strokeWidth="1.4"
+        fill="none"
+      />
+
+      {/* Rungs at widest points */}
+      <line x1="38" y1="75" x2="162" y2="75" stroke="rgba(255,255,255,0.22)" strokeWidth="1" />
+      <line x1="38" y1="205" x2="162" y2="205" stroke="rgba(255,255,255,0.22)" strokeWidth="1" />
+      <line x1="38" y1="335" x2="162" y2="335" stroke="rgba(255,255,255,0.22)" strokeWidth="1" />
+      <line x1="38" y1="465" x2="162" y2="465" stroke="rgba(255,255,255,0.22)" strokeWidth="1" />
+
+      {/* Glow halos */}
+      <circle cx="162" cy="75" r="9" fill="url(#helixGlow)" filter="url(#dotGlow)" />
+      <circle cx="38" cy="205" r="9" fill="url(#helixGlow)" filter="url(#dotGlow)" />
+      <circle cx="162" cy="335" r="9" fill="url(#helixGlow)" filter="url(#dotGlow)" />
+      <circle cx="38" cy="465" r="9" fill="url(#helixGlow)" filter="url(#dotGlow)" />
+
+      {/* Bright dots */}
+      <circle cx="162" cy="75" r="2.5" fill="#FFFFFF" />
+      <circle cx="38" cy="75" r="2" fill="#B8B4D6" />
+      <circle cx="38" cy="205" r="2.5" fill="#FFFFFF" />
+      <circle cx="162" cy="205" r="2" fill="#B8B4D6" />
+      <circle cx="162" cy="335" r="2.5" fill="#FFFFFF" />
+      <circle cx="38" cy="335" r="2" fill="#B8B4D6" />
+      <circle cx="38" cy="465" r="2.5" fill="#FFFFFF" />
+      <circle cx="162" cy="465" r="2" fill="#B8B4D6" />
+      <circle cx="100" cy="140" r="1.5" fill="rgba(255,255,255,0.65)" />
+      <circle cx="100" cy="270" r="1.5" fill="rgba(255,255,255,0.65)" />
+      <circle cx="100" cy="400" r="1.5" fill="rgba(255,255,255,0.65)" />
+    </svg>
+  );
+}
+
 export default async function HomePage({
   params,
 }: {
@@ -44,152 +123,168 @@ export default async function HomePage({
   ];
 
   return (
-    <>
+    <div
+      className={`${dmSans.variable} relative text-white`}
+      style={{
+        background:
+          "radial-gradient(ellipse at 50% 20%, #2A1F4D 0%, #1A1538 35%, #0F1226 72%, #0A0E1F 100%)",
+      }}
+    >
       {/* Hero */}
-      <section
-        className="border-b border-[rgba(20,48,77,0.12)] overflow-hidden"
-        style={{ background: "linear-gradient(180deg, #ffffff 0%, #faf8f3 42%, #eef1f6 100%)" }}
-      >
-        <div className="max-w-5xl mx-auto grid lg:grid-cols-[1fr_380px]">
-          <div className="px-4 sm:px-6 lg:pr-12 py-16 sm:py-20 flex flex-col justify-center">
-            <p className="text-gold-dark text-xs font-medium uppercase tracking-[0.16em] mb-3">
+      <section className="relative overflow-hidden">
+        <div className="max-w-6xl mx-auto grid lg:grid-cols-[1fr_320px] gap-8 px-4 sm:px-6 py-16 sm:py-24 items-center">
+          <div>
+            <p
+              className="text-[#C99632] text-xs font-semibold uppercase tracking-[0.18em] mb-5"
+              style={{ fontFamily: "var(--font-dm-sans)" }}
+            >
               {t("badge")}
             </p>
-            <h1 className="font-serif text-4xl sm:text-5xl text-ink leading-tight mb-4">
+            <h1
+              className="text-white font-bold leading-[1.05] tracking-tight mb-6"
+              style={{
+                fontFamily: "var(--font-dm-sans)",
+                fontSize: "clamp(2.5rem, 5.5vw, 4rem)",
+              }}
+            >
               {t("h1")}
             </h1>
-            <p className="text-lg text-navy-soft max-w-lg mb-8">
+            <p
+              className="text-[#B8B4D6] text-lg max-w-xl mb-9 leading-relaxed"
+              style={{ fontFamily: "var(--font-dm-sans)" }}
+            >
               {t("intro")}
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 mb-6">
+            <div className="flex flex-col sm:flex-row gap-3">
               <Link
                 href="/consultation"
-                className="inline-block text-white font-medium rounded px-7 py-3 text-sm text-center transition-all hover:brightness-110 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
+                className="inline-flex items-center justify-center rounded-md px-7 py-3 text-sm font-semibold text-[#0F1226] transition-all hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C99632] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0F1226]"
                 style={{
-                  background: "linear-gradient(135deg, #9c6f16 0%, #7c540c 100%)",
-                  boxShadow: "0 12px 24px -10px rgba(143,100,16,0.6)",
+                  background: "#C99632",
+                  boxShadow: "0 14px 32px -12px rgba(201,150,50,0.55)",
+                  fontFamily: "var(--font-dm-sans)",
                 }}
               >
                 {t("ctaPrimary")}
               </Link>
               <Link
                 href="/topics"
-                className="inline-block text-navy border border-[rgba(20,48,77,0.3)] font-medium rounded px-7 py-3 text-sm hover:border-navy-soft hover:-translate-y-0.5 transition-all text-center focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
+                className="inline-flex items-center justify-center rounded-md px-7 py-3 text-sm font-semibold text-white border border-white/30 bg-transparent transition-all hover:bg-white/5 hover:border-white/50 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C99632] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0F1226]"
+                style={{ fontFamily: "var(--font-dm-sans)" }}
               >
                 {t("ctaSecondary")}
               </Link>
             </div>
           </div>
 
-          {/* Decorative panel */}
-          <div className="hidden lg:flex bg-sage-deep items-center justify-center relative overflow-hidden min-h-[420px]">
-            <div className="absolute -top-16 -right-16 w-64 h-64 rounded-full bg-sage opacity-60" />
-            <div className="absolute -bottom-12 -left-12 w-48 h-48 rounded-full" style={{ background: "rgba(20,48,77,0.08)" }} />
-            <svg
-              viewBox="0 0 260 260"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              className="relative z-10 w-56 h-56"
+          {/* DNA helix */}
+          <div className="hidden lg:block relative h-[520px]">
+            <div
+              className="absolute inset-0 rounded-full blur-3xl opacity-40 pointer-events-none"
+              style={{ background: "radial-gradient(circle, #4A3A7E 0%, transparent 65%)" }}
               aria-hidden="true"
-            >
-              <circle cx="130" cy="130" r="105" stroke="#14304d" strokeOpacity="0.12" strokeWidth="1" />
-              <circle cx="130" cy="130" r="70" stroke="#14304d" strokeOpacity="0.14" strokeWidth="1" />
-              <line x1="130" y1="130" x2="72" y2="75" stroke="#14304d" strokeOpacity="0.45" strokeWidth="2" />
-              <line x1="130" y1="130" x2="198" y2="82" stroke="#14304d" strokeOpacity="0.45" strokeWidth="2" />
-              <line x1="130" y1="130" x2="80" y2="195" stroke="#14304d" strokeOpacity="0.4" strokeWidth="2" />
-              <line x1="130" y1="130" x2="190" y2="200" stroke="#14304d" strokeOpacity="0.4" strokeWidth="2" />
-              <line x1="130" y1="130" x2="130" y2="44" stroke="#14304d" strokeOpacity="0.38" strokeWidth="2" />
-              <line x1="72" y1="75" x2="44" y2="130" stroke="#3f5a78" strokeOpacity="0.25" strokeWidth="1.5" />
-              <line x1="72" y1="75" x2="90" y2="44" stroke="#3f5a78" strokeOpacity="0.25" strokeWidth="1.5" />
-              <line x1="198" y1="82" x2="226" y2="136" stroke="#3f5a78" strokeOpacity="0.25" strokeWidth="1.5" />
-              <line x1="80" y1="195" x2="55" y2="226" stroke="#3f5a78" strokeOpacity="0.22" strokeWidth="1.5" />
-              <line x1="190" y1="200" x2="210" y2="232" stroke="#3f5a78" strokeOpacity="0.22" strokeWidth="1.5" />
-              <line x1="72" y1="75" x2="198" y2="82" stroke="#3f5a78" strokeOpacity="0.15" strokeWidth="1" />
-              <circle cx="130" cy="130" r="20" fill="#14304d" fillOpacity="0.85" />
-              <circle cx="72" cy="75" r="14" fill="#3f5a78" fillOpacity="0.75" />
-              <circle cx="198" cy="82" r="14" fill="#3f5a78" fillOpacity="0.75" />
-              <circle cx="80" cy="195" r="12" fill="#3f5a78" fillOpacity="0.55" />
-              <circle cx="190" cy="200" r="12" fill="#3f5a78" fillOpacity="0.55" />
-              <circle cx="130" cy="44" r="10" fill="#cf9f3f" fillOpacity="0.7" />
-              <circle cx="44" cy="130" r="7" fill="#3f5a78" fillOpacity="0.4" />
-              <circle cx="90" cy="44" r="7" fill="#cf9f3f" fillOpacity="0.4" />
-              <circle cx="226" cy="136" r="7" fill="#3f5a78" fillOpacity="0.4" />
-              <circle cx="55" cy="226" r="6" fill="#3f5a78" fillOpacity="0.35" />
-              <circle cx="210" cy="232" r="6" fill="#3f5a78" fillOpacity="0.35" />
-            </svg>
+            />
+            <div className="relative h-full w-full flex items-center justify-center">
+              <DnaHelix />
+            </div>
           </div>
         </div>
       </section>
 
-      {/* What are peptides? */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-        <h2 className="font-serif text-2xl text-ink mb-4">
-          {t("whatArePeptidesTitle")}
-        </h2>
-        <p className="text-navy-soft max-w-3xl leading-relaxed mb-4">
-          {t("whatArePeptidesBody")}
-        </p>
-        <Link
-          href="/research"
-          className="inline-block text-navy font-medium text-sm hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 rounded"
-        >
-          {t("exploreResearchLink")}
-        </Link>
+      {/* Longevity, Biohacking and Peptides */}
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 pb-16">
+        <div className="p-8 sm:p-10" style={GLASS_STYLE}>
+          <h2
+            className="text-white text-2xl sm:text-3xl font-bold mb-5"
+            style={{ fontFamily: "var(--font-dm-sans)", letterSpacing: "-0.01em" }}
+          >
+            {t("longevityTitle")}
+          </h2>
+          <div className="space-y-4 text-[#D4D1E8] leading-relaxed">
+            <p>{t("longevityP1")}</p>
+            <p>{t("longevityP2")}</p>
+            <p>{t("longevityP3")}</p>
+            <p>{t("longevityP4")}</p>
+          </div>
+          <Link
+            href="/research"
+            className="inline-block mt-6 text-[#C99632] font-semibold text-sm hover:text-[#E0B04A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C99632] rounded"
+            style={{ fontFamily: "var(--font-dm-sans)" }}
+          >
+            {t("exploreResearchLink")}
+          </Link>
+        </div>
       </section>
 
       {/* Featured videos */}
       {featuredVideos.length > 0 && (
-        <section className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-          <h2 className="font-serif text-2xl text-ink mb-6">
+        <section className="max-w-5xl mx-auto px-4 sm:px-6 pb-16">
+          <h2
+            className="text-white text-2xl sm:text-3xl font-bold mb-6"
+            style={{ fontFamily: "var(--font-dm-sans)", letterSpacing: "-0.01em" }}
+          >
             {t("featuredVideosTitle")}
           </h2>
           <div className="grid sm:grid-cols-2 gap-6">
             {featuredVideos.map((video) => (
-              <VideoCard key={video.id} video={video} />
+              <VideoCard key={video.id} video={video} variant="dark" />
             ))}
           </div>
         </section>
       )}
 
       {/* How it works */}
-      <section className="bg-white border-y border-[rgba(20,48,77,0.1)]">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-          <h2 className="font-serif text-2xl text-ink mb-8 text-center">
-            {t("howItWorksTitle")}
-          </h2>
-          <ol className="grid sm:grid-cols-3 gap-8" role="list">
-            {steps.map(({ step, title, body }) => (
-              <li key={step} className="flex flex-col items-start gap-3">
-                <span
-                  className="flex h-10 w-10 items-center justify-center rounded-full text-white font-bold text-lg"
-                  style={{ background: "linear-gradient(135deg, #10263c 0%, #24507a 100%)" }}
-                >
-                  {step}
-                </span>
-                <h3 className="font-medium text-ink">{title}</h3>
-                <p className="text-navy-soft text-sm">{body}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 pb-16">
+        <h2
+          className="text-white text-2xl sm:text-3xl font-bold mb-8 text-center"
+          style={{ fontFamily: "var(--font-dm-sans)", letterSpacing: "-0.01em" }}
+        >
+          {t("howItWorksTitle")}
+        </h2>
+        <ol className="grid sm:grid-cols-3 gap-5" role="list">
+          {steps.map(({ step, title, body }) => (
+            <li key={step} className="p-6 flex flex-col gap-3 transition-all hover:-translate-y-0.5" style={GLASS_STYLE}>
+              <span
+                className="flex h-10 w-10 items-center justify-center rounded-full text-[#0F1226] font-bold text-lg"
+                style={{ background: "#C99632" }}
+              >
+                {step}
+              </span>
+              <h3
+                className="text-white font-semibold"
+                style={{ fontFamily: "var(--font-dm-sans)" }}
+              >
+                {title}
+              </h3>
+              <p className="text-[#CFCBE5] text-sm leading-relaxed">{body}</p>
+            </li>
+          ))}
+        </ol>
       </section>
 
       {/* CTA */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6 py-12 text-center">
-        <h2 className="font-serif text-2xl text-ink mb-3">
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 pb-20 text-center">
+        <h2
+          className="text-white text-2xl sm:text-3xl font-bold mb-3"
+          style={{ fontFamily: "var(--font-dm-sans)", letterSpacing: "-0.01em" }}
+        >
           {t("readyTitle")}
         </h2>
-        <p className="text-navy-soft mb-6 max-w-xl mx-auto">
+        <p className="text-[#B8B4D6] mb-7 max-w-xl mx-auto leading-relaxed">
           {t("readyBody")}
         </p>
         <Link
           href="/consultation"
-          className="inline-block text-white font-medium rounded px-8 py-3 text-sm transition-all hover:brightness-110 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
-          style={{ background: "linear-gradient(135deg, #9c6f16 0%, #7c540c 100%)" }}
+          className="inline-flex items-center justify-center rounded-md px-8 py-3 text-sm font-semibold text-[#0F1226] transition-all hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C99632] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0F1226]"
+          style={{
+            background: "#C99632",
+            boxShadow: "0 14px 32px -12px rgba(201,150,50,0.55)",
+            fontFamily: "var(--font-dm-sans)",
+          }}
         >
           {t("readyCta")}
         </Link>
       </section>
-    </>
+    </div>
   );
 }
