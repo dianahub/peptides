@@ -22,9 +22,29 @@ export function TopicDetailBody({
 
   return (
     <div className={compact ? "text-sm text-stone-700" : "prose prose-stone max-w-none"}>
-      <p className={compact ? "text-stone-700 leading-relaxed mb-4" : "text-stone-700 leading-relaxed text-base mb-8"}>
+      {!compact && detail.leadHeading && (
+        <h2 className="text-xl font-bold text-stone-800 mb-4">{detail.leadHeading}</h2>
+      )}
+      <p className={compact ? "text-stone-700 leading-relaxed mb-4" : "text-stone-700 leading-relaxed text-base mb-6"}>
         {detail.summary}
       </p>
+      {!compact && detail.additionalParagraphs?.map((p, i) => (
+        <p key={i} className="text-stone-700 leading-relaxed text-base mb-6">
+          {p}
+        </p>
+      ))}
+      {!compact && detail.benefits && detail.benefits.length > 0 && (
+        <section className="mb-8 not-prose">
+          {detail.benefitsHeading && (
+            <h3 className="text-lg font-semibold text-stone-800 mb-3">{detail.benefitsHeading}</h3>
+          )}
+          <ul className="list-disc pl-5 space-y-2 text-stone-700 leading-relaxed">
+            {detail.benefits.map((b, i) => (
+              <li key={i}>{b}</li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {detail.researchAreas && detail.researchAreas.length > 0 && (
         <section className={compact ? "mb-4" : "mb-8"}>
@@ -76,7 +96,9 @@ export function TopicDetailBody({
 
       {!compact && detail.isBlend && detail.ingredients && (
         <section className="mb-8">
-          <h2 className="text-xl font-bold text-stone-800 mb-4">{t("blendIngredients")}</h2>
+          <h2 className="text-xl font-bold text-stone-800 mb-4">
+            {detail.ingredientsHeading ?? t("blendIngredients")}
+          </h2>
           <div className="space-y-4 not-prose">
             {detail.ingredients.map((ing) => (
               <div
