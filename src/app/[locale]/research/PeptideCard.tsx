@@ -101,6 +101,11 @@ export function PeptideCard({ card }: { card: CardData }) {
             {fdaLine}
           </span>
         </p>
+        {card.fdaStatusNote && (
+          <p className="mt-1 text-xs text-[color:var(--color-lavender)]">
+            {t(card.fdaStatusNote as Parameters<typeof t>[0])}
+          </p>
+        )}
 
         {/* Topic body or placeholder */}
         {card.topicDetail ? (
@@ -117,6 +122,15 @@ export function PeptideCard({ card }: { card: CardData }) {
               </p>
             )}
           </div>
+        ) : card.parentBlend ? (
+          <p className="mt-4 text-sm border-t border-white/10 pt-4">
+            <Link
+              href={`/topics/${card.parentBlend.slug}` as "/topics/[slug]"}
+              className="font-semibold text-[color:var(--color-gold-brand)] hover:text-[color:var(--color-gold-brand-light)] hover:underline"
+            >
+              {t("partOfBlend", { blend: card.parentBlend.name })} →
+            </Link>
+          </p>
         ) : (
           <p className="mt-4 text-sm text-[color:var(--color-lavender)] italic border-t border-white/10 pt-4">
             {t("fullPageComingSoon")}

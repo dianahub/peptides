@@ -5,6 +5,11 @@ export interface PeptideEntry {
   category: string;
   fdaStatus: string;
   fdaIndication: string | null;
+  /**
+   * i18n key in the `research` namespace for a secondary note shown
+   * under the FDA status line (e.g. "alsoTopicalCosmetic" for GHK-Cu).
+   */
+  fdaStatusNote?: string | null;
   goals: string[];
 }
 
@@ -50,8 +55,9 @@ export const PEPTIDES: PeptideEntry[] = [
       "GHK:Cu",
     ],
     category: "healing",
-    fdaStatus: "cosmetic_use",
+    fdaStatus: "research_only",
     fdaIndication: null,
+    fdaStatusNote: "alsoTopicalCosmetic",
     goals: ["healing", "skin-beauty"],
   },
   {

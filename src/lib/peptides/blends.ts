@@ -91,3 +91,20 @@ export function blendTopicSlug(entry: BlendEntry): string | null {
 export function allBlendTokens(): string[] {
   return BLENDS.flatMap((b) => [b.canonicalName, ...b.synonyms]);
 }
+
+/**
+ * If this peptide id is an ingredient of a blend that has its own topic
+ * page, return the blend's canonical name and topic slug. Used by the
+ * research PeptideCard to show "Part of the <blend> blend →" when the
+ * peptide has no topic page of its own but its parent blend does.
+ */
+export function blendParentForPeptide(
+  peptideId: string,
+): { name: string; slug: string } | null {
+  for (const blend of BLENDS) {
+    if (!blend.ingredientIds.includes(peptideId)) continue;
+    const slug = blendTopicSlug(blend);
+    if (slug) return { name: blend.canonicalName, slug };
+  }
+  return null;
+}
