@@ -94,10 +94,25 @@ export default async function HomePage({
   const t = await getTranslations({ locale, namespace: "home" });
 
   const steps = [
-    { step: "1", title: t("step1Title"), body: t("step1Body") },
-    { step: "2", title: t("step2Title"), body: t("step2Body") },
-    { step: "3", title: t("step3Title"), body: t("step3Body") },
-  ];
+    {
+      step: "1",
+      title: t("step1Title"),
+      body: t("step1Body"),
+      cta: { href: "/topics" as const, label: t("step1Cta") },
+    },
+    {
+      step: "2",
+      title: t("step2Title"),
+      body: t("step2Body"),
+      cta: { href: "/consultation" as const, label: t("step2Cta") },
+    },
+    {
+      step: "3",
+      title: t("step3Title"),
+      body: t("step3Body"),
+      cta: null,
+    },
+  ] as const;
 
   const siteLinks = [
     { href: "/videos", title: t("exploreVideosTitle"), desc: t("exploreVideosDesc"), cta: t("exploreVideosCta") },
@@ -193,7 +208,7 @@ export default async function HomePage({
           {t("howItWorksTitle")}
         </h2>
         <ol className="grid sm:grid-cols-3 gap-5" role="list">
-          {steps.map(({ step, title, body }) => (
+          {steps.map(({ step, title, body, cta }) => (
             <li key={step} className="glass-card glass-card-hover p-6 flex flex-col gap-3">
               <span
                 className="flex h-10 w-10 items-center justify-center rounded-full font-bold text-lg"
@@ -202,9 +217,14 @@ export default async function HomePage({
                 {step}
               </span>
               <h3 className="font-semibold">{title}</h3>
-              <p className="text-[color:var(--color-lavender-soft)] text-sm leading-relaxed">
+              <p className="text-[color:var(--color-lavender-soft)] text-sm leading-relaxed flex-1">
                 {body}
               </p>
+              {cta && (
+                <Link href={cta.href} className="btn-base btn-ghost self-start mt-2">
+                  {cta.label}
+                </Link>
+              )}
             </li>
           ))}
         </ol>
