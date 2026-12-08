@@ -48,13 +48,11 @@ export default async function TopicsPage({
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-      <h1 className="text-3xl font-bold text-stone-900 mb-2">
-        {t("pageTitle")}
-      </h1>
+      <h1 className="text-3xl mb-2">{t("pageTitle")}</h1>
 
       <div
         role="note"
-        className="bg-amber-50 border border-amber-200 rounded-md px-4 py-3 text-sm text-stone-700 mb-8"
+        className="rounded-md px-4 py-3 text-sm text-amber-100 bg-amber-400/10 border border-amber-400/30 mb-8"
       >
         <p>{t("notice")}</p>
       </div>
@@ -68,16 +66,16 @@ export default async function TopicsPage({
             <div className="mb-4">
               <h2
                 id={`group-${group.group.replace(/\s+/g, "-").toLowerCase()}`}
-                className="text-xl font-bold text-stone-800"
+                className="text-xl font-bold"
               >
                 {group.group}
                 {group.groupSubtitle && (
-                  <span className="text-base font-normal text-stone-500 ml-2">
+                  <span className="text-base font-normal text-[color:var(--color-lavender)] ml-2">
                     — {group.groupSubtitle}
                   </span>
                 )}
               </h2>
-              <p className="text-xs text-stone-500 mt-0.5">
+              <p className="text-xs text-[color:var(--color-lavender)] mt-0.5">
                 {t("investigational")}
               </p>
             </div>
@@ -95,7 +93,7 @@ export default async function TopicsPage({
             </div>
 
             {group.groupNote && (
-              <p className="mt-3 text-sm text-amber-700 bg-amber-50 border border-amber-200 rounded px-3 py-2">
+              <p className="mt-3 text-sm text-amber-100 bg-amber-400/10 border border-amber-400/30 rounded px-3 py-2">
                 {group.groupNote}
               </p>
             )}

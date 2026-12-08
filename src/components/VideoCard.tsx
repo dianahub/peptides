@@ -50,31 +50,18 @@ function parseEmbed(url: string): EmbedInfo | null {
 
 export function VideoCard({
   video,
-  variant = "light",
 }: {
   video: VideoEntry;
+  /** Retained for backward compat; dark is now the single theme. */
   variant?: "light" | "dark";
 }) {
   const info = parseEmbed(video.url);
   const [loaded, setLoaded] = useState(false);
-  const isDark = variant === "dark";
-
-  const cardClass = isDark
-    ? "rounded-[20px] border overflow-hidden transition-all hover:-translate-y-0.5 hover:border-white/20"
-    : "bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow";
-  const cardStyle = isDark
-    ? {
-        background: "rgba(255,255,255,0.05)",
-        borderColor: "rgba(255,255,255,0.12)",
-        backdropFilter: "blur(14px)",
-        WebkitBackdropFilter: "blur(14px)",
-      }
-    : undefined;
 
   return (
-    <article className={cardClass} style={cardStyle}>
+    <article className="glass-card glass-card-hover overflow-hidden">
       {info ? (
-        <div className="aspect-video relative bg-stone-900">
+        <div className="aspect-video relative" style={{ background: "#000" }}>
           {loaded ? (
             <iframe
               src={info.embedUrl}
@@ -121,19 +108,18 @@ export function VideoCard({
           )}
         </div>
       ) : (
-        <div className="aspect-video bg-stone-100 flex items-center justify-center">
-          <p className="text-stone-400 text-sm text-center px-4">
+        <div
+          className="aspect-video flex items-center justify-center"
+          style={{ background: "rgba(255,255,255,0.04)" }}
+        >
+          <p className="text-[color:var(--color-lavender-soft)] text-sm text-center px-4">
             Video unavailable
           </p>
         </div>
       )}
       <div className="p-4">
-        <h3 className={isDark ? "font-semibold text-white mb-1" : "font-semibold text-stone-800 mb-1"}>
-          {video.title}
-        </h3>
-        <p className={isDark ? "text-sm text-[#CFCBE5]" : "text-sm text-stone-600"}>
-          {video.description}
-        </p>
+        <h3 className="font-semibold text-white mb-1">{video.title}</h3>
+        <p className="text-sm text-[color:var(--color-lavender-soft)]">{video.description}</p>
       </div>
     </article>
   );

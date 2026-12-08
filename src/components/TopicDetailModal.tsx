@@ -39,11 +39,7 @@ export function TopicDetailModal({ title, group }: Props) {
     <>
       <button
         onClick={() => setOpen(true)}
-        className={`mt-auto text-sm font-medium rounded px-3 py-1.5 transition-colors text-center w-full focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 ${
-          isKlow
-            ? "text-blue-700 border border-blue-300 hover:bg-blue-50 focus-visible:ring-blue-500"
-            : "text-sky-700 border border-sky-300 hover:bg-sky-50 focus-visible:ring-sky-500"
-        }`}
+        className="mt-auto text-sm font-semibold rounded px-3 py-1.5 transition-colors text-center w-full text-[color:var(--color-gold-brand)] border border-[color:var(--color-gold-brand)]/50 hover:bg-[color:var(--color-gold-brand)]/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-gold-brand)]"
       >
         {t("learnAbout", { title })}
       </button>
@@ -56,19 +52,33 @@ export function TopicDetailModal({ title, group }: Props) {
           className="fixed inset-0 z-50 flex items-center justify-center p-4"
         >
           <div
-            className="absolute inset-0 bg-black/40"
+            className="absolute inset-0 bg-black/60"
             onClick={() => setOpen(false)}
             aria-hidden="true"
           />
 
-          <div className="relative bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6">
+          <div
+            className="relative glass-card-strong max-w-lg w-full max-h-[90vh] overflow-y-auto p-6"
+            style={{ background: "rgba(15,18,38,0.92)" }}
+          >
             <button
               onClick={() => setOpen(false)}
-              className="absolute top-4 right-4 text-stone-400 hover:text-stone-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 rounded"
+              className="absolute top-4 right-4 text-[color:var(--color-lavender)] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-gold-brand)] rounded"
               aria-label={t("close")}
             >
-              <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              <svg
+                className="h-5 w-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M6 18L18 6M6 6l12 12"
+                />
               </svg>
             </button>
 
@@ -85,34 +95,38 @@ export function TopicDetailModal({ title, group }: Props) {
               <div>
                 <h2
                   id={`modal-title-${title.replace(/[\s+()]/g, "-")}`}
-                  className={`text-2xl font-bold ${isKlow ? "text-blue-900" : "text-stone-900"}`}
+                  className="text-2xl font-bold text-white"
                 >
                   {title}
                 </h2>
                 {detail.subtitle && (
-                  <p className={`text-sm font-medium mt-0.5 ${isKlow ? "text-blue-600" : "text-sky-600"}`}>
+                  <p className="text-sm font-medium mt-0.5 text-[color:var(--color-gold-brand)]">
                     {detail.subtitle}
                   </p>
                 )}
               </div>
             </div>
 
-            <div className="bg-amber-50 border border-amber-200 rounded px-3 py-2 text-xs text-stone-600 mb-4">
+            <div className="bg-amber-400/10 border border-amber-400/30 rounded px-3 py-2 text-xs text-amber-100 mb-4">
               {t("modalDisclaimer")}
             </div>
 
-            <p className="text-sm text-stone-700 mb-4 leading-relaxed">{detail.summary}</p>
+            <p className="text-sm text-[color:var(--color-lavender-text)] mb-4 leading-relaxed">
+              {detail.summary}
+            </p>
 
             {detail.researchAreas && detail.researchAreas.length > 0 && (
               <>
-                <h3 className="font-semibold text-stone-800 mb-3 text-sm uppercase tracking-wide">
+                <h3 className="font-semibold text-white mb-3 text-sm uppercase tracking-wide">
                   {t("modalResearchAreas")}
                 </h3>
                 <div className="space-y-3 mb-4">
                   {detail.researchAreas.map((ra) => (
-                    <div key={ra.area} className="bg-stone-50 rounded-lg px-4 py-3">
-                      <p className="font-semibold text-stone-800 text-sm">{ra.area}</p>
-                      <p className="text-xs text-stone-600 mt-1">{ra.detail}</p>
+                    <div key={ra.area} className="bg-white/5 border border-white/10 rounded-lg px-4 py-3">
+                      <p className="font-semibold text-white text-sm">{ra.area}</p>
+                      <p className="text-xs text-[color:var(--color-lavender-soft)] mt-1">
+                        {ra.detail}
+                      </p>
                       {ra.links && ra.links.length > 0 && (
                         <div className="flex flex-wrap gap-1.5 mt-2">
                           {ra.links.map((link) => (
@@ -121,7 +135,7 @@ export function TopicDetailModal({ title, group }: Props) {
                               href={link.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 text-xs text-sky-700 bg-sky-50 border border-sky-200 rounded px-2 py-0.5 hover:bg-sky-100 transition-colors"
+                              className="inline-flex items-center gap-1 text-xs text-[color:var(--color-gold-brand)] bg-white/5 border border-white/15 rounded px-2 py-0.5 hover:bg-white/10 transition-colors"
                             >
                               <span>↗</span> {link.label}
                             </a>
@@ -136,17 +150,21 @@ export function TopicDetailModal({ title, group }: Props) {
 
             {isKlow && detail.ingredients && (
               <>
-                <h3 className="font-semibold text-stone-800 mb-3 text-sm uppercase tracking-wide">
+                <h3 className="font-semibold text-white mb-3 text-sm uppercase tracking-wide">
                   {t("modalBlendIngredients")}
                 </h3>
                 <div className="space-y-3 mb-4">
                   {detail.ingredients.map((ing) => (
-                    <div key={ing.name} className="bg-blue-50 rounded-lg px-4 py-3">
+                    <div key={ing.name} className="bg-white/5 border border-white/10 rounded-lg px-4 py-3">
                       <div className="flex items-baseline gap-2">
-                        <span className="font-bold text-blue-900 text-sm">{ing.name}</span>
-                        <span className="text-xs text-blue-500">{ing.label}</span>
+                        <span className="font-bold text-white text-sm">{ing.name}</span>
+                        <span className="text-xs text-[color:var(--color-gold-brand)]">
+                          {ing.label}
+                        </span>
                       </div>
-                      <p className="text-xs text-stone-600 mt-1">{ing.researchArea}</p>
+                      <p className="text-xs text-[color:var(--color-lavender-soft)] mt-1">
+                        {ing.researchArea}
+                      </p>
                     </div>
                   ))}
                 </div>
@@ -154,7 +172,7 @@ export function TopicDetailModal({ title, group }: Props) {
             )}
 
             {(detail.researchNote || detail.consultationNote) && (
-              <p className="text-xs text-stone-500 italic mb-5 border-t border-stone-100 pt-4">
+              <p className="text-xs text-[color:var(--color-lavender)] italic mb-5 border-t border-white/10 pt-4">
                 {detail.consultationNote ?? detail.researchNote}
               </p>
             )}
@@ -162,7 +180,7 @@ export function TopicDetailModal({ title, group }: Props) {
             <Link
               href={`/consultation?${params.toString()}`}
               onClick={() => setOpen(false)}
-              className="block w-full bg-sky-600 text-white font-semibold text-center rounded-md px-4 py-3 hover:bg-sky-700 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+              className="btn-base btn-primary w-full"
             >
               {t("askAboutCta", { title })}
             </Link>

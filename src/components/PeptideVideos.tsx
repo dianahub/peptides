@@ -18,7 +18,7 @@ export function PeptideVideos({
   if (ourVideos.length === 0) return null;
   return (
     <div>
-      <h4 className="text-sm font-semibold text-navy mb-2">
+      <h4 className="text-sm font-semibold text-white mb-2">
         {t("ourVideosHeading")}
       </h4>
       <div className="grid gap-3 sm:grid-cols-2">

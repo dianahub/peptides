@@ -3,7 +3,6 @@
 import { useActionState, useEffect, useRef } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { submitConsultation } from "@/app/consultation/actions";
-import { AffiliateDisclosure } from "./AffiliateDisclosure";
 
 interface Props {
   defaultTopic?: string;
@@ -26,14 +25,17 @@ export function ConsultationForm({ defaultTopic }: Props) {
       <div
         role="alert"
         aria-live="polite"
-        className="bg-sage border border-[rgba(20,48,77,0.2)] rounded-xl p-8 text-center"
+        className="glass-card-strong p-8 text-center"
       >
         <p className="text-2xl mb-2">✓</p>
-        <p className="text-lg font-serif text-navy mb-1">{t("successTitle")}</p>
-        <p className="text-navy-soft text-sm">{t("successBody")}</p>
+        <p className="text-lg font-semibold text-white mb-1">{t("successTitle")}</p>
+        <p className="text-[color:var(--color-lavender-soft)] text-sm">{t("successBody")}</p>
       </div>
     );
   }
+
+  const inputClass =
+    "dark-input w-full text-sm placeholder:text-[color:var(--color-lavender-soft)]/60";
 
   return (
     <form
@@ -46,7 +48,7 @@ export function ConsultationForm({ defaultTopic }: Props) {
       {state?.error && (
         <div
           role="alert"
-          className="text-sm text-red-700 bg-red-50 border border-red-200 rounded px-4 py-2"
+          className="text-sm text-red-200 bg-red-900/40 border border-red-400/40 rounded px-4 py-2"
         >
           {state.error}
         </div>
@@ -63,8 +65,8 @@ export function ConsultationForm({ defaultTopic }: Props) {
 
       <div className="grid sm:grid-cols-2 gap-5">
         <div>
-          <label htmlFor="name" className="block text-sm font-medium text-navy mb-1">
-            {t("nameLabel")} <span className="text-red-500">*</span>
+          <label htmlFor="name" className="block text-sm font-medium text-white mb-1">
+            {t("nameLabel")} <span className="text-red-300">*</span>
           </label>
           <input
             type="text"
@@ -73,19 +75,19 @@ export function ConsultationForm({ defaultTopic }: Props) {
             required
             autoComplete="name"
             placeholder={t("namePlaceholder")}
-            className="w-full rounded border border-[rgba(20,48,77,0.2)] bg-paper px-4 py-2.5 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-navy-soft focus:border-transparent"
+            className={inputClass}
             aria-required="true"
             aria-describedby={state?.fieldErrors?.name ? "name-error" : undefined}
           />
           {state?.fieldErrors?.name && (
-            <p id="name-error" className="text-red-600 text-xs mt-1" role="alert">
+            <p id="name-error" className="text-red-300 text-xs mt-1" role="alert">
               {state.fieldErrors.name}
             </p>
           )}
         </div>
         <div>
-          <label htmlFor="email" className="block text-sm font-medium text-navy mb-1">
-            {t("emailLabel")} <span className="text-red-500">*</span>
+          <label htmlFor="email" className="block text-sm font-medium text-white mb-1">
+            {t("emailLabel")} <span className="text-red-300">*</span>
           </label>
           <input
             type="email"
@@ -94,12 +96,12 @@ export function ConsultationForm({ defaultTopic }: Props) {
             required
             autoComplete="email"
             placeholder={t("emailPlaceholder")}
-            className="w-full rounded border border-[rgba(20,48,77,0.2)] bg-paper px-4 py-2.5 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-navy-soft focus:border-transparent"
+            className={inputClass}
             aria-required="true"
             aria-describedby={state?.fieldErrors?.email ? "email-error" : undefined}
           />
           {state?.fieldErrors?.email && (
-            <p id="email-error" className="text-red-600 text-xs mt-1" role="alert">
+            <p id="email-error" className="text-red-300 text-xs mt-1" role="alert">
               {state.fieldErrors.email}
             </p>
           )}
@@ -107,8 +109,11 @@ export function ConsultationForm({ defaultTopic }: Props) {
       </div>
 
       <div>
-        <label htmlFor="phone" className="block text-sm font-medium text-navy mb-1">
-          {t("phoneLabel")} <span className="text-navy-soft font-normal">{t("optional")}</span>
+        <label htmlFor="phone" className="block text-sm font-medium text-white mb-1">
+          {t("phoneLabel")}{" "}
+          <span className="text-[color:var(--color-lavender-soft)] font-normal">
+            {t("optional")}
+          </span>
         </label>
         <input
           type="tel"
@@ -116,13 +121,16 @@ export function ConsultationForm({ defaultTopic }: Props) {
           name="phone"
           autoComplete="tel"
           placeholder={t("phonePlaceholder")}
-          className="w-full rounded border border-[rgba(20,48,77,0.2)] bg-paper px-4 py-2.5 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-navy-soft focus:border-transparent"
+          className={inputClass}
         />
       </div>
 
       <div>
-        <label htmlFor="message" className="block text-sm font-medium text-navy mb-1">
-          {t("messageLabel")} <span className="text-navy-soft font-normal">{t("optional")}</span>
+        <label htmlFor="message" className="block text-sm font-medium text-white mb-1">
+          {t("messageLabel")}{" "}
+          <span className="text-[color:var(--color-lavender-soft)] font-normal">
+            {t("optional")}
+          </span>
         </label>
         <textarea
           id="message"
@@ -130,10 +138,10 @@ export function ConsultationForm({ defaultTopic }: Props) {
           rows={4}
           maxLength={1000}
           placeholder={t("messagePlaceholder")}
-          className="w-full rounded border border-[rgba(20,48,77,0.2)] bg-paper px-4 py-2.5 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-navy-soft focus:border-transparent resize-y"
+          className={`${inputClass} resize-y`}
           aria-describedby="message-note"
         />
-        <p id="message-note" className="text-xs text-navy-soft mt-1">
+        <p id="message-note" className="text-xs text-[color:var(--color-lavender-soft)] mt-1">
           {t("messageNote")}
         </p>
       </div>
@@ -144,16 +152,20 @@ export function ConsultationForm({ defaultTopic }: Props) {
           id="consent"
           name="consent"
           required
-          className="mt-0.5 h-4 w-4 rounded border-[rgba(20,48,77,0.2)] text-navy focus:ring-navy-soft"
+          className="mt-0.5 h-4 w-4 rounded border-white/30 bg-white/10 text-[color:var(--color-gold-brand)] focus:ring-[color:var(--color-gold-brand)]"
           aria-required="true"
           aria-describedby={state?.fieldErrors?.consent ? "consent-error" : "consent-label"}
         />
-        <label id="consent-label" htmlFor="consent" className="text-xs text-navy-soft leading-relaxed">
+        <label
+          id="consent-label"
+          htmlFor="consent"
+          className="text-xs text-[color:var(--color-lavender-soft)] leading-relaxed"
+        >
           {t("consentText")} <span aria-hidden="true">*</span>
         </label>
       </div>
       {state?.fieldErrors?.consent && (
-        <p id="consent-error" className="text-red-600 text-xs" role="alert">
+        <p id="consent-error" className="text-red-300 text-xs" role="alert">
           {state.fieldErrors.consent}
         </p>
       )}
@@ -161,8 +173,7 @@ export function ConsultationForm({ defaultTopic }: Props) {
       <button
         type="submit"
         disabled={pending}
-        className="w-full sm:w-auto text-white font-medium rounded px-8 py-3 text-sm transition-all hover:brightness-110 hover:-translate-y-0.5 disabled:opacity-60 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2"
-        style={{ background: "linear-gradient(135deg, #9c6f16 0%, #7c540c 100%)" }}
+        className="btn-base btn-primary w-full sm:w-auto"
         aria-busy={pending}
       >
         {pending ? t("submitting") : t("submitButton")}

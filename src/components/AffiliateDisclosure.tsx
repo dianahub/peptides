@@ -6,12 +6,10 @@ export function AffiliateDisclosure({ className = "" }: { className?: string }) 
   const t = useTranslations("affiliate");
   return (
     <p
-      className={`text-xs text-navy-soft border-l-2 pl-3 ${className}`}
-      style={{ borderColor: "rgba(20,48,77,0.25)" }}
+      className={`text-xs text-[color:var(--color-lavender-soft)] border-l-2 border-white/20 pl-3 ${className}`}
       role="note"
     >
-      <strong className="text-navy">{t("disclosure")}</strong>{" "}
-      {t("text")}
+      <strong className="text-white">{t("disclosure")}</strong> {t("text")}
     </p>
   );
 }
