@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { VideoCard } from "@/components/VideoCard";
+import { NavSearch } from "@/components/NavSearch";
 import videosData from "@/data/videos.json";
 import type { VideoEntry } from "@/types/videos";
 
@@ -141,7 +142,7 @@ export default async function HomePage({
             <p className="text-[color:var(--color-lavender)] text-lg max-w-xl mb-9 leading-relaxed">
               {t("intro")}
             </p>
-            <div className="flex flex-col sm:flex-row gap-3">
+            <div className="flex flex-col sm:flex-row gap-3 mb-7">
               <Link href="/consultation" className="btn-base btn-primary">
                 {t("ctaPrimary")}
               </Link>
@@ -149,6 +150,7 @@ export default async function HomePage({
                 {t("ctaSecondary")}
               </Link>
             </div>
+            <NavSearch variant="hero" placeholder={t("heroSearchPlaceholder")} />
           </div>
 
           {/* DNA helix — decorative, not clickable */}
