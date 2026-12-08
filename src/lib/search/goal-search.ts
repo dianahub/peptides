@@ -3,7 +3,12 @@ import { sql } from "drizzle-orm";
 import { PEPTIDES } from "@/lib/peptides/data";
 import { GOALS } from "@/lib/goals/data";
 import { lookup as lookupPeptide, didYouMean as peptideDidYouMean } from "@/lib/peptides/normalize";
-import { BLENDS, blendIngredients, blendTopicSlug } from "@/lib/peptides/blends";
+import {
+  BLENDS,
+  blendIngredients,
+  blendTopicSlug,
+  blendParentForPeptide,
+} from "@/lib/peptides/blends";
 import { lookupGoal, type Lang } from "@/lib/goals/normalize";
 import { evidenceLabel, type EvidenceLabel } from "@/lib/evidence/label";
 import { peptideTopic, type TopicDetail } from "@/lib/peptides/topic-map";
@@ -28,12 +33,17 @@ export interface PeptideCard {
   synonyms: string[];
   fdaStatus: string | null;
   fdaIndication: string | null;
+  /** i18n key for a secondary note under the FDA status line, or null. */
+  fdaStatusNote: string | null;
   paperCount: number;
   bestEvidence: EvidenceLabel | null;
   topPapers: TopPaper[];
   topicSlug: string | null;
   topicTitle: string | null;
   topicDetail: TopicDetail | null;
+  /** Parent blend topic (if this peptide is an ingredient of a blend
+   *  that has its own topic page). */
+  parentBlend: { name: string; slug: string } | null;
   ourVideos: VideoEntry[];
   youtubeUrlEn: string;
   youtubeUrlEs: string;
@@ -178,12 +188,14 @@ function toCard(
     synonyms: entry.synonyms,
     fdaStatus: entry.fdaStatus ?? null,
     fdaIndication: entry.fdaIndication,
+    fdaStatusNote: entry.fdaStatusNote ?? null,
     paperCount,
     bestEvidence,
     topPapers,
     topicSlug: topic?.slug ?? null,
     topicTitle: topic?.title ?? null,
     topicDetail: topic?.detail ?? null,
+    parentBlend: blendParentForPeptide(entry.id),
     ourVideos: videosForPeptide(entry, topic?.slug ?? null),
     youtubeUrlEn: youtubeSearchUrl(entry.canonicalName, "en"),
     youtubeUrlEs: youtubeSearchUrl(entry.canonicalName, "es"),
