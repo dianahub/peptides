@@ -103,12 +103,12 @@ export default async function TopicPage({
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 py-12">
       {/* Breadcrumb */}
-      <nav aria-label="Breadcrumb" className="text-sm text-stone-400 mb-6">
-        <Link href="/topics" className="hover:text-sky-700">
+      <nav aria-label="Breadcrumb" className="text-sm text-[color:var(--color-lavender)] mb-6">
+        <Link href="/topics" className="hover:text-[color:var(--color-gold-brand)]">
           {t("breadcrumbTopics")}
         </Link>
         <span className="mx-2">›</span>
-        <span className="text-stone-600">{topic.title}</span>
+        <span className="text-white">{topic.title}</span>
       </nav>
 
       {/* Header */}
@@ -126,24 +126,29 @@ export default async function TopicPage({
         <div className="flex-1 min-w-0">
           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
             <div className="flex-1 min-w-0">
-              <h1 className="text-3xl font-bold text-stone-900 leading-tight">
+              <h1 className="text-3xl font-bold leading-tight">
                 {t("topicResearch", { title: topic.title })}
               </h1>
               {detail?.subtitle && (
-                <p className="text-sky-700 font-medium mt-1">{detail.subtitle}</p>
+                <p className="text-[color:var(--color-gold-brand)] font-medium mt-1">
+                  {detail.subtitle}
+                </p>
               )}
             </div>
             <div className="sm:flex-shrink-0 sm:pt-1">
               <YouTubeButton href={youtubeUrl} />
             </div>
           </div>
-          <p className="text-sm text-stone-500 mt-2">
+          <p className="text-sm text-[color:var(--color-lavender-soft)] mt-2">
             {t("researchArea")} {topic.researchArea}
           </p>
           {topic.groups.length > 0 && (
             <div className="flex flex-wrap gap-1 mt-2">
               {topic.groups.map((g) => (
-                <span key={g} className="text-xs bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">
+                <span
+                  key={g}
+                  className="text-xs bg-white/10 text-[color:var(--color-lavender-text)] px-2 py-0.5 rounded-full border border-white/15"
+                >
                   {g}
                 </span>
               ))}
@@ -153,7 +158,7 @@ export default async function TopicPage({
       </div>
 
       {/* Disclaimer */}
-      <div className="bg-amber-50 border border-amber-200 rounded-md px-4 py-3 text-sm text-stone-700 mb-8">
+      <div className="rounded-md px-4 py-3 text-sm text-amber-100 bg-amber-400/10 border border-amber-400/30 mb-8">
         {t("disclaimer")}
       </div>
 
@@ -161,35 +166,36 @@ export default async function TopicPage({
       {detail ? (
         <TopicDetailBody detail={detail} />
       ) : (
-        <p className="text-stone-600 mb-8">
+        <p className="text-[color:var(--color-lavender-text)] mb-8">
           {t("noDetailText", { title: topic.title, researchArea: topic.researchArea })}
         </p>
       )}
 
       {/* Our videos (external YouTube link lives in the header, top-right) */}
       {ourVideos.length > 0 && (
-        <div className="mb-8 border-t border-stone-200 pt-6">
+        <div className="mb-8 border-t border-white/10 pt-6">
           <PeptideVideos ourVideos={ourVideos} />
         </div>
       )}
 
       {/* CTA */}
-      <div className="bg-sky-50 border border-sky-200 rounded-xl p-6">
-        <h2 className="text-lg font-semibold text-stone-800 mb-2">
-          {t("ctaTitle", { topic: topic.title })}
-        </h2>
-        <p className="text-stone-600 text-sm mb-4">{t("ctaBody")}</p>
+      <div className="glass-card-strong p-6">
+        <h2 className="text-lg font-semibold mb-2">{t("ctaTitle", { topic: topic.title })}</h2>
+        <p className="text-[color:var(--color-lavender-soft)] text-sm mb-4">{t("ctaBody")}</p>
         <AffiliateDisclosure className="mb-4" />
         <Link
           href={`/consultation?${consultationParams.toString()}`}
-          className="inline-block bg-sky-600 text-white font-semibold rounded-md px-6 py-3 hover:bg-sky-700 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
+          className="btn-base btn-primary"
         >
           {t("ctaButton")}
         </Link>
       </div>
 
       <div className="mt-8">
-        <Link href="/topics" className="text-sm text-sky-700 hover:underline">
+        <Link
+          href="/topics"
+          className="text-sm text-[color:var(--color-gold-brand)] hover:text-[color:var(--color-gold-brand-light)] hover:underline"
+        >
           {t("backToTopics")}
         </Link>
       </div>

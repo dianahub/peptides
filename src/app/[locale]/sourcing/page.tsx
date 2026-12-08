@@ -22,9 +22,9 @@ export default async function SourcingPage({
 
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 py-12">
-      <h1 className="text-3xl font-bold text-stone-900 mb-6">{t("pageTitle")}</h1>
+      <h1 className="text-3xl font-bold mb-6">{t("pageTitle")}</h1>
 
-      <section className="space-y-4 text-stone-700 leading-relaxed">
+      <section className="space-y-4 text-[color:var(--color-lavender-text)] leading-relaxed">
         <p>{t("intro")}</p>
 
         <ul className="list-disc pl-6 space-y-2">
@@ -34,56 +34,62 @@ export default async function SourcingPage({
           <li>{t("criteriaLegal")}</li>
         </ul>
 
-        <p className="text-sm text-stone-500">{t("notRecommendation")}</p>
+        <p className="text-sm text-[color:var(--color-lavender)]">{t("notRecommendation")}</p>
       </section>
 
       <section
-        className="mt-10 rounded-lg border p-6"
-        style={{ background: "#f6f1e4", borderColor: "rgba(20,48,77,0.16)" }}
+        className="mt-10 glass-card-strong p-6"
         aria-labelledby="partner-heading"
       >
-        <p className="text-xs uppercase tracking-wide text-navy-soft mb-2">
+        <p className="text-xs uppercase tracking-wide text-[color:var(--color-gold-brand)] mb-2">
           {t("partnerLabel")}
         </p>
-        <h2 id="partner-heading" className="text-2xl font-semibold text-stone-900 mb-2">
+        <h2 id="partner-heading" className="text-2xl font-semibold mb-2">
           Miami BioTides
         </h2>
-        <p className="text-stone-700 leading-relaxed mb-4">{t("partnerBlurb")}</p>
+        <p className="text-[color:var(--color-lavender-text)] leading-relaxed mb-4">
+          {t("partnerBlurb")}
+        </p>
 
-        <div className="rounded-md bg-white/60 border border-stone-200 px-4 py-3 mb-4">
-          <p className="text-sm text-stone-700 mb-1">{t("codeLabel")}</p>
-          <p className="text-lg font-mono font-semibold text-navy tracking-wider">
+        <div className="rounded-md bg-white/5 border border-white/15 px-4 py-3 mb-4">
+          <p className="text-sm text-[color:var(--color-lavender-text)] mb-1">
+            {t("codeLabel")}
+          </p>
+          <p className="text-lg font-mono font-semibold text-[color:var(--color-gold-brand)] tracking-wider">
             DIANA15
           </p>
-          <p className="text-xs text-stone-500 mt-1">{t("codeNote")}</p>
+          <p className="text-xs text-[color:var(--color-lavender-soft)] mt-1">
+            {t("codeNote")}
+          </p>
         </div>
 
         <a
           href="https://miamibiotides.com"
           rel="sponsored noopener"
           target="_blank"
-          className="inline-block rounded-md bg-navy px-4 py-2 text-sm font-semibold text-white hover:bg-navy-soft focus:outline-none focus-visible:ring-2 focus-visible:ring-gold transition-colors"
+          className="btn-base btn-primary"
         >
           {t("visitPartner")} ↗
         </a>
 
         <p
-          className="text-xs text-navy-soft border-l-2 pl-3 mt-5"
-          style={{ borderColor: "rgba(20,48,77,0.25)" }}
+          className="text-xs text-[color:var(--color-lavender-soft)] border-l-2 border-white/20 pl-3 mt-5"
           role="note"
         >
-          <strong className="text-navy">{t("disclosureLabel")}</strong>{" "}
+          <strong className="text-white">{t("disclosureLabel")}</strong>{" "}
           {t("disclosureText")}
         </p>
       </section>
 
-      <section className="mt-8 rounded-md border border-amber-200 bg-amber-50 px-4 py-3">
-        <p className="text-sm text-amber-800">
+      <section className="mt-8 rounded-md border border-amber-400/30 bg-amber-400/10 px-4 py-3">
+        <p className="text-sm text-amber-100">
           <strong>{t("ruoLabel")}</strong> {t("ruoText")}
         </p>
       </section>
 
-      <p className="text-sm text-stone-500 mt-8">{t("lastUpdated")}</p>
+      <p className="text-sm text-[color:var(--color-lavender)] mt-8">
+        {t("lastUpdated")}
+      </p>
     </div>
   );
 }

@@ -32,7 +32,7 @@ export function YouTubeButton({
       rel="noopener noreferrer"
       title={note}
       aria-label={`${label} — ${note}`}
-      className={`inline-flex items-center rounded-full border border-navy/20 bg-white text-navy hover:bg-navy/5 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gold font-medium ${sizing}`}
+      className={`inline-flex items-center rounded-full border border-white/20 bg-white/10 text-white hover:bg-white/15 whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-gold-brand)] font-medium ${sizing}`}
     >
       <Youtube
         size={size === "sm" ? 14 : 16}

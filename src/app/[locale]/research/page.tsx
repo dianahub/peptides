@@ -55,8 +55,10 @@ export default async function ResearchPage({
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
       <header className="mb-8">
-        <h1 className="font-serif text-4xl text-navy">{t("pageTitle")}</h1>
-        <p className="mt-3 text-ink/70 max-w-3xl">{t("pageDescription")}</p>
+        <h1 className="text-4xl">{t("pageTitle")}</h1>
+        <p className="mt-3 text-[color:var(--color-lavender-text)] max-w-3xl">
+          {t("pageDescription")}
+        </p>
       </header>
 
       <section className="mb-8">
@@ -64,7 +66,7 @@ export default async function ResearchPage({
       </section>
 
       <section className="mb-10">
-        <h2 className="text-sm font-semibold uppercase tracking-wider text-navy/70 mb-3">
+        <h2 className="text-sm font-semibold uppercase tracking-wider text-[color:var(--color-lavender)] mb-3">
           {t("goalsHeading")}
         </h2>
         <ul className="flex flex-wrap gap-2" role="list">
@@ -74,14 +76,18 @@ export default async function ResearchPage({
               <li key={g.slug}>
                 <Link
                   href={{ pathname: "/research", query: { goal: g.slug } }}
-                  className={`inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-gold ${
+                  className={`inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-gold-brand)] ${
                     active
-                      ? "border-navy bg-navy text-white"
-                      : "border-navy/20 text-navy hover:bg-navy/5"
+                      ? "border-[color:var(--color-gold-brand)] bg-[color:var(--color-gold-brand)] text-[color:var(--color-bg-deep)] font-semibold"
+                      : "border-white/20 text-white hover:bg-white/5"
                   }`}
                 >
                   <span>{tGoals(g.slug as Parameters<typeof tGoals>[0])}</span>
-                  <span className={`text-xs ${active ? "text-white/70" : "text-ink/50"}`}>
+                  <span
+                    className={`text-xs ${
+                      active ? "text-[color:var(--color-bg-deep)]/70" : "text-[color:var(--color-lavender)]"
+                    }`}
+                  >
                     {g.peptideCount}
                   </span>
                 </Link>
@@ -94,19 +100,19 @@ export default async function ResearchPage({
       {result && (
         <section className="mb-10">
           {result.matched?.kind === "goal" && (
-            <p className="text-sm text-ink/70 mb-4">
+            <p className="text-sm text-[color:var(--color-lavender-text)] mb-4">
               {t("matchedGoal", {
                 goal: tGoals(result.matched.slug as Parameters<typeof tGoals>[0]),
               })}
             </p>
           )}
           {result.matched?.kind === "peptide" && (
-            <p className="text-sm text-ink/70 mb-4">
+            <p className="text-sm text-[color:var(--color-lavender-text)] mb-4">
               {t("matchedPeptide", { peptide: result.matched.canonicalName })}
             </p>
           )}
           {result.matched?.kind === "blend" && (
-            <p className="text-sm text-ink/70 mb-4">
+            <p className="text-sm text-[color:var(--color-lavender-text)] mb-4">
               {t("matchedBlend", { blend: result.matched.canonicalName })}
             </p>
           )}
@@ -116,7 +122,7 @@ export default async function ResearchPage({
             </div>
           )}
           {!result.matched && (
-            <div className="rounded border border-amber-300 bg-amber-50 px-4 py-3 text-sm">
+            <div className="rounded border border-amber-400/40 bg-amber-400/10 text-amber-100 px-4 py-3 text-sm">
               <p>{t("noMatch", { query: result.query })}</p>
               {result.didYouMean && (
                 <p className="mt-1">
@@ -127,7 +133,9 @@ export default async function ResearchPage({
           )}
 
           {result.matched && result.peptides.length === 0 && (
-            <p className="text-sm text-ink/60">{t("noPeptides")}</p>
+            <p className="text-sm text-[color:var(--color-lavender)]">
+              {t("noPeptides")}
+            </p>
           )}
 
           <div className="grid gap-4 mt-4">
@@ -138,8 +146,8 @@ export default async function ResearchPage({
         </section>
       )}
 
-      <footer className="mt-12 border-t border-navy/10 pt-6">
-        <p className="text-xs text-ink/60">{t("disclaimer")}</p>
+      <footer className="mt-12 border-t border-white/10 pt-6">
+        <p className="text-xs text-[color:var(--color-lavender)]">{t("disclaimer")}</p>
       </footer>
     </div>
   );

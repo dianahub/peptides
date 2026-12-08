@@ -22,31 +22,36 @@ export function Footer() {
   return (
     <footer
       className="mt-16 border-t"
-      style={{ background: "#d6e0ec", borderColor: "rgba(20,48,77,0.16)" }}
+      style={{
+        background: "rgba(10,14,31,0.72)",
+        borderColor: "rgba(255,255,255,0.1)",
+        backdropFilter: "blur(10px)",
+        WebkitBackdropFilter: "blur(10px)",
+      }}
     >
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10">
-        <p className="text-xs text-navy-soft mb-4">
-          <strong className="text-navy">{t("affiliateDisclosure")}</strong>{" "}
+        <p className="text-xs text-[color:var(--color-lavender-soft)] mb-4">
+          <strong className="text-white">{t("affiliateDisclosure")}</strong>{" "}
           {t("affiliateText")}
         </p>
 
-        <p className="text-sm text-navy-soft mb-6">
+        <p className="text-sm text-[color:var(--color-lavender-soft)] mb-6">
           {t("disclaimer")}{" "}
           <Link
             href="/disclaimer"
-            className="underline hover:text-navy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded transition-colors"
+            className="underline text-[color:var(--color-gold-brand)] hover:text-[color:var(--color-gold-brand-light)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-gold-brand)] rounded transition-colors"
           >
             {t("fullDisclaimer")}
           </Link>
         </p>
 
         <nav aria-label="Footer navigation">
-          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-navy-soft">
+          <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-[color:var(--color-lavender-soft)]">
             {navLinks.map(({ href, label }) => (
               <li key={href}>
                 <Link
                   href={href}
-                  className="hover:text-navy focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded transition-colors"
+                  className="hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--color-gold-brand)] rounded transition-colors"
                 >
                   {label}
                 </Link>
@@ -55,7 +60,7 @@ export function Footer() {
           </ul>
         </nav>
 
-        <p className="text-xs text-navy-soft/70 mt-6">
+        <p className="text-xs text-[color:var(--color-lavender-soft)]/80 mt-6">
           {t("copyright", { siteName: SITE_NAME })}
         </p>
       </div>

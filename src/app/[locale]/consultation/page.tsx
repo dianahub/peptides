@@ -26,12 +26,16 @@ export default async function ConsultationPage({
   const t = await getTranslations({ locale, namespace: "consultation" });
   return (
     <div className="max-w-2xl mx-auto px-4 sm:px-6 py-12">
-      <h1 className="text-3xl font-bold text-stone-900 mb-2">
-        {t("pageTitle")}
-      </h1>
-      <p className="text-stone-600 mb-8">{t("pageDescription")}</p>
+      <h1 className="text-3xl font-bold mb-2">{t("pageTitle")}</h1>
+      <p className="text-[color:var(--color-lavender-soft)] mb-8">
+        {t("pageDescription")}
+      </p>
 
-      <Suspense fallback={<div className="text-stone-500">{t("loadingForm")}</div>}>
+      <Suspense
+        fallback={
+          <div className="text-[color:var(--color-lavender)]">{t("loadingForm")}</div>
+        }
+      >
         <ConsultationFormWrapper />
       </Suspense>
     </div>

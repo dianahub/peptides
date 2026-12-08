@@ -12,30 +12,30 @@ export async function BlendCard({
   const t = await getTranslations({ locale, namespace: "research" });
 
   return (
-    <article className="rounded-lg border border-navy/20 bg-paper/60 shadow-sm p-5">
+    <article className="glass-card-strong p-5">
       <div className="flex items-start justify-between gap-4 flex-wrap">
         <div className="flex-1 min-w-0">
-          <p className="text-xs font-semibold uppercase tracking-wider text-navy/60">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[color:var(--color-gold-brand)]">
             {t("blendLabel")}
           </p>
-          <h3 className="font-serif text-2xl text-navy mt-1">{card.canonicalName}</h3>
+          <h3 className="text-2xl text-white font-bold mt-1">{card.canonicalName}</h3>
         </div>
         {card.topicSlug && (
           <Link
             href={`/topics/${card.topicSlug}` as "/topics/[slug]"}
-            className="inline-flex items-center rounded-md border border-navy/30 bg-white px-3 py-1.5 text-sm font-semibold text-navy hover:bg-navy/5 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+            className="btn-base btn-ghost"
           >
             {t("viewBlendPage", { name: card.canonicalName })} →
           </Link>
         )}
       </div>
-      <p className="mt-3 text-sm text-ink/80">
-        <span className="font-semibold text-navy">
-          {t("blendIngredientsInline")}
-        </span>{" "}
+      <p className="mt-3 text-sm text-[color:var(--color-lavender-text)]">
+        <span className="font-semibold text-white">{t("blendIngredientsInline")}</span>{" "}
         {card.ingredients.map((i) => i.canonicalName).join(" · ")}
       </p>
-      <p className="mt-2 text-xs text-ink/60">{t("blendIngredientsHint")}</p>
+      <p className="mt-2 text-xs text-[color:var(--color-lavender)]">
+        {t("blendIngredientsHint")}
+      </p>
     </article>
   );
 }
