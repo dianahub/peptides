@@ -14,6 +14,7 @@
     "group": "Stress and Anxiety",
     "groupNote": null,
     "items": [
+      { "title": "Semax + Selank", "researchArea": "cognitive signaling and stress-response pathways" },
       { "title": "Semax", "researchArea": "cognitive signaling research" },
       { "title": "Selank", "researchArea": "stress-response pathways" },
       { "title": "Oxytocin", "researchArea": "social bonding pathways" },

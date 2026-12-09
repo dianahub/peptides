@@ -388,7 +388,19 @@
   },
   "Semax": {
     "subtitle": "ACTH Fragment Analog Neuropeptide",
-    "summary": "Semax is a synthetic heptapeptide analog of the ACTH(4–10) fragment, developed at the Institute of Molecular Genetics of the Russian Academy of Sciences. It is studied for its activity in cognitive signaling, BDNF (brain-derived neurotrophic factor) expression, and neuroprotective pathway research. It is registered as a pharmaceutical in Russia.",
+    "leadHeading": "What Semax is designed to support",
+    "summary": "Semax is an analog of adrenocorticotropic hormone (ACTH). It is primarily researched for sharpening the mind and protecting brain tissue.",
+    "additionalParagraphs": [
+      "Semax is a synthetic heptapeptide analog of the ACTH(4–10) fragment, developed at the Institute of Molecular Genetics of the Russian Academy of Sciences. It is registered as a pharmaceutical in Russia."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefits": [
+      "Enhanced focus and cognition: promotes mental clarity, attention span, and faster information processing.",
+      "BDNF upregulation: increases Brain-Derived Neurotrophic Factor (BDNF), a crucial protein that supports neuroplasticity, memory retention, and learning capacity.",
+      "Neuroprotection: studied for its ability to support the brain during hypoxia (low oxygen) and protect the optic nerve.",
+      "Stimulant alternative: often acts as a focus aid for ADHD or brain fog without the typical jitteriness and crash associated with traditional central nervous system stimulants.",
+      "Mood and energy: can activate dopamine and serotonin pathways, improving overall motivation and mood."
+    ],
     "researchAreas": [
       {
         "area": "Cognitive Signaling Research",
@@ -418,7 +430,18 @@
   },
   "Selank": {
     "subtitle": "Tuftsin Analog Neuropeptide",
-    "summary": "Selank is a synthetic heptapeptide analog of tuftsin (Thr-Lys-Pro-Arg), developed by the Institute of Molecular Genetics of the Russian Academy of Sciences. It is studied for its activity in stress-response, anxiety-related signaling, and immune modulation pathways, and is registered as a pharmaceutical in Russia.",
+    "leadHeading": "What Selank is designed to support",
+    "summary": "Selank is derived from the naturally occurring immunomodulatory peptide tuftsin. It targets stress and anxiety.",
+    "additionalParagraphs": [
+      "Selank is a synthetic heptapeptide analog of tuftsin (Thr-Lys-Pro-Arg), developed by the Institute of Molecular Genetics of the Russian Academy of Sciences. It is registered as a pharmaceutical in Russia."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefits": [
+      "Anxiolytic properties: helps regulate the GABAergic system to reduce anxiety without the sedation, brain fog, or risk of dependence associated with conventional tranquilizers (like benzodiazepines).",
+      "Stress resilience: prevents cortisol spikes during unpredictable, highly stressful situations.",
+      "Immune modulation: balances the immune response and may help reduce neuroinflammation.",
+      "Enkephalin stabilization: inhibits the degradation of enkephalins (your body's natural stress-fighting peptides), which promotes an overall sense of calm and well-being."
+    ],
     "researchAreas": [
       {
         "area": "Anxiolytic & Stress Signaling Research",
@@ -449,9 +472,77 @@
     ],
     "researchNote": "Registered pharmaceutical in Russia; investigational in most other regions. Stress-response pathway research compound."
   },
+  "Semax + Selank": {
+    "isBlend": true,
+    "subtitle": "Synthetic Neuropeptide Combination",
+    "leadHeading": "What Semax + Selank is designed to support",
+    "summary": "Semax and Selank are synthetic neuropeptides frequently studied together. Semax is primarily used for cognitive enhancement and neuroprotection, while Selank is known for its anti-anxiety (anxiolytic) and mood-stabilizing effects.",
+    "additionalParagraphs": [
+      "Semax and Selank are usually used together. They are also very effective when used individually.",
+      "Together, they are often utilized to \"raise the ceiling\" of mental performance while keeping the floor of stress under control."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefitGroups": [
+      {
+        "heading": "Semax: The Focus & Cognitive Enhancer",
+        "items": [
+          "Enhanced focus and cognition: promotes mental clarity, attention span, and faster information processing.",
+          "BDNF upregulation: increases Brain-Derived Neurotrophic Factor (BDNF), a crucial protein that supports neuroplasticity, memory retention, and learning capacity.",
+          "Neuroprotection: studied for its ability to support the brain during hypoxia (low oxygen) and protect the optic nerve.",
+          "Stimulant alternative: often acts as a focus aid for ADHD or brain fog without the typical jitteriness and crash associated with traditional central nervous system stimulants.",
+          "Mood and energy: can activate dopamine and serotonin pathways, improving overall motivation and mood."
+        ]
+      },
+      {
+        "heading": "Selank: The Anti-Anxiety & Stress Regulator",
+        "items": [
+          "Anxiolytic properties: helps regulate the GABAergic system to reduce anxiety without the sedation, brain fog, or risk of dependence associated with conventional tranquilizers (like benzodiazepines).",
+          "Stress resilience: prevents cortisol spikes during unpredictable, highly stressful situations.",
+          "Immune modulation: balances the immune response and may help reduce neuroinflammation.",
+          "Enkephalin stabilization: inhibits the degradation of enkephalins (your body's natural stress-fighting peptides), which promotes an overall sense of calm and well-being."
+        ]
+      },
+      {
+        "heading": "The Synergistic Stack",
+        "items": [
+          "Many users and researchers combine the two to achieve \"calm focus\". Semax provides a strong mental drive, while Selank ensures that the stimulating properties are balanced with emotional regulation and a reduction in anxiety or mental chatter."
+        ]
+      }
+    ],
+    "ingredientsHeading": "What each peptide is",
+    "ingredients": [
+      {
+        "name": "Semax",
+        "label": "ACTH Fragment Analog",
+        "researchArea": "Semax is an analog of adrenocorticotropic hormone (ACTH), primarily researched for sharpening the mind and protecting brain tissue."
+      },
+      {
+        "name": "Selank",
+        "label": "Tuftsin Analog",
+        "researchArea": "Selank is derived from the naturally occurring immunomodulatory peptide tuftsin. It targets stress and anxiety."
+      }
+    ],
+    "citations": [
+      { "label": "Dolotov et al. (2006) — Semax and BDNF expression in rat brain", "url": "https://pubmed.ncbi.nlm.nih.gov/16483706/" },
+      { "label": "Semenova et al. (2010) — Selank in anxiety pathway research", "url": "https://pubmed.ncbi.nlm.nih.gov/23884677/" },
+      { "label": "Zozulya et al. (2001) — Selank enkephalin and BDNF signaling", "url": "https://pubmed.ncbi.nlm.nih.gov/11578793/" }
+    ],
+    "researchNote": "Registered pharmaceuticals in Russia; investigational in most other regions. Neuropeptide research compounds."
+  },
   "Ipamorelin + CJC-1295": {
     "subtitle": "Growth Hormone Secretagogue Combination",
+    "leadHeading": "What Ipamorelin + CJC-1295 is designed to support",
     "summary": "This combination pairs Ipamorelin, a selective GHRP (growth hormone releasing peptide), with CJC-1295, a GHRH (growth hormone releasing hormone) analog. Research studies how pairing a pituitary GHSR agonist with a hypothalamic GHRH analog affects growth hormone axis signaling.",
+    "benefitsHeading": "Benefits",
+    "benefits": [
+      "Improved muscle mass and strength: by elevating GH and IGF-1, this stack promotes muscle protein synthesis, making it easier to build lean muscle mass when combined with resistance training.",
+      "Enhanced fat loss: it increases lipolysis (fat breakdown), specifically targeting stubborn visceral and abdominal fat while preserving muscle tissue.",
+      "Accelerated recovery: it speeds up tissue repair, cellular replication, and collagen production, helping you bounce back faster from intense workouts.",
+      "Deeper, restorative sleep: Ipamorelin and CJC-1295 amplify the body's natural nocturnal GH pulse, which helps you slip into deeper, more restorative stages of slow-wave (deep) sleep.",
+      "Increased energy and vitality: many users report higher daytime stamina, reduced fatigue, and improved mental clarity due to better cellular and mitochondrial function.",
+      "Anti-aging and skin health: increased GH levels aid in maintaining skin elasticity, improving hair texture, and supporting joint and tendon health over longer cycles.",
+      "Favorable hormonal profile: unlike older peptides (like GHRP-6), Ipamorelin does not significantly spike cortisol or prolactin levels, which minimizes unwanted water retention and stress hormone spikes."
+    ],
     "researchAreas": [
       {
         "area": "Dual-Axis GH Secretagogue Signaling",
@@ -935,11 +1026,86 @@
     "researchNote": "Circadian rhythm signaling; widely studied. Available OTC in the United States."
   },
   "Pinealon": {
-    "summary": "Pinealon is an experimental tripeptide studied in preclinical research for its potential neuroprotective signaling properties and its possible interactions with pineal gland function.",
+    "leadHeading": "What Pinealon is designed to support",
+    "summary": "Pinealon is a synthetic, short-chain bioregulator peptide consisting of three amino acids (Glu-Asp-Arg / G-D-R). Originally developed by the St. Petersburg Institute of Bioregulation and Gerontology under Professor Vladimir Khavinson, it is a synthetic analog of the natural pineal gland extract, Epithalamin.",
+    "additionalParagraphs": [
+      "Pinealon is engineered to easily cross the blood-brain barrier and target the genetic architecture of neurons and the pineal gland."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefitGroups": [
+      {
+        "heading": "Neuroprotection and Cognitive Enhancement",
+        "items": [
+          "Memory and learning optimization: Pinealon stimulates cognitive function by promoting synaptic plasticity and dendritic spine density. It has been shown to improve both short-term working memory and long-term memory retention.",
+          "Protection against neurotoxicity: it stabilizes brain cells against environmental toxins, heavy metals, and free radical damage. It actively helps prevent lipid peroxidation inside the brain, maintaining the integrity of neuronal membranes.",
+          "Brain fog alleviation: users and research models suggest it helps normalize mental processing speeds, sharpens focus, and clears cognitive fatigue (brain fog) caused by sleep deprivation or overwork."
+        ]
+      },
+      {
+        "heading": "Deep Circadian and Sleep Regulation",
+        "items": [
+          "Upregulation of endogenous melatonin: by interacting directly with pineal gland tissue, Pinealon helps restore the body's natural, healthy synthesis of melatonin.",
+          "Restoration of sleep architecture: rather than acting as a sedative, it normalizes the underlying sleep-wake cycle. This leads to improved slow-wave (deep) sleep and REM cycles, which are critical for physical and psychological recovery.",
+          "Jet lag and shift work adaptation: it serves as a potent chronobiotic, helping the central nervous system rapidly sync to new time zones or altered sleep schedules."
+        ]
+      },
+      {
+        "heading": "Cellular Anti-Aging and Telomere Protection",
+        "items": [
+          "Telomerase activation: like other Khavinson bioregulators, Pinealon acts at the epigenetic level, helping to activate the telomerase enzyme. This assists in maintaining or lengthening telomeres, extending the lifespan of dividing cellular structures.",
+          "DNA transcription optimization: it binds to specific promoter regions on DNA, uncurling tightly packed heterochromatin to allow youthful gene expression patterns and cellular repair pathways to resume."
+        ]
+      },
+      {
+        "heading": "Stress Resilience and Neuroendocrine Balance",
+        "items": [
+          "HPA axis normalization: it helps buffer the central nervous system against physical and emotional stress by regulating the Hypothalamic-Pituitary-Adrenal (HPA) axis, mitigating the downstream toxic effects of chronic cortisol elevation.",
+          "Serotonin and neurotransmitter support: Pinealon modulates serotonergic and GABAergic systems in the brain, supporting emotional stability, reducing irritability, and acting as a mild, natural anxiolytic (anxiety reducer)."
+        ]
+      }
+    ],
     "researchNote": "Experimental neuropeptide research; limited human data."
   },
   "ARA-290": {
-    "summary": "ARA-290 (cibinetide) is an erythropoietin-derived peptide studied for its activity at the innate repair receptor (IRR). Research explores its role in inflammatory and nerve signaling pathway modulation.",
+    "leadHeading": "What ARA-290 is designed to support",
+    "summary": "ARA-290 (also known as Cibinetide) is an 11-amino-acid synthetic peptide engineered from the tertiary structure of erythropoietin (EPO). Its core benefit stems from a hyper-targeted design: it activates the Innate Repair Receptor (IRR) — a specific receptor complex that the body upregulates only during times of acute tissue stress, injury, or severe inflammation.",
+    "additionalParagraphs": [
+      "Critically, ARA-290 delivers the profound tissue-protective and healing properties of EPO without triggering red blood cell production (erythropoiesis), completely avoiding the dangerous cardiovascular risks (like thickened blood, clots, or high blood pressure) associated with traditional EPO therapy."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefitGroups": [
+      {
+        "heading": "Nerve Repair and Small Fiber Regeneration",
+        "items": [
+          "Regrowth of small fiber nerves: ARA-290 is widely recognized in clinical literature as one of the very few compounds capable of actively stimulating the regrowth and repair of damaged axons in Small Fiber Neuropathy (SFN). Studies utilizing corneal confocal microscopy have objectively verified a significant increase in small nerve fiber density following a treatment cycle.",
+          "Alleviation of neuropathic pain: it provides profound, long-term relief from chronic neuropathic symptoms. It suppresses the \"zappy,\" burning, tingling, and hypersensitive (allodynia) pain sensations common in diabetic nerve damage and chronic neuralgia.",
+          "Direct pain pathway modulation: beyond reducing structural damage, it alleviates pain immediately by specifically inhibiting TRPV1 — the primary cation channel receptor responsible for signaling thermal and noxious chronic pain to the brain."
+        ]
+      },
+      {
+        "heading": "Targeted, Non-Immunosuppressive Anti-Inflammation",
+        "items": [
+          "Deactivation of chronic inflammatory cascades: when tissues are damaged, the immune system overreacts. ARA-290 binds to the IRR to shift the local cellular environment out of a destructive, pro-inflammatory state and into a pro-healing state.",
+          "Targeted immune control: unlike broad-spectrum corticosteroids or immunosuppressants, ARA-290 dampens localized, hyper-reactive tissue inflammation (including macrophage and microglia overactivation) without broad immune suppression. This makes it highly sought after for autoimmune conditions like sarcoidosis and chronic inflammatory states."
+        ]
+      },
+      {
+        "heading": "Metabolic and Microvascular Support",
+        "items": [
+          "Improved glycemic and lipid controls: in clinical trials focusing on type 2 diabetes patients, a 28-day course of ARA-290 was shown to significantly improve HbA1c levels and lipid profiles (including cholesterol-to-HDL ratios and triglycerides), with benefits persisting long after the dosing protocol ended.",
+          "Enhanced microcirculation: the peptide promotes vascular repair by improving endothelial function and increasing nitric oxide bioavailability. This opens up tiny micro-capillaries, improving oxygen and nutrient delivery to starved, ischemic tissues.",
+          "Protection against hyperglycemia damage: it shields delicate vascular and neural networks from the toxic, oxidative environments created by fluctuating or elevated blood sugars."
+        ]
+      },
+      {
+        "heading": "Organ Protection (Eyes, Kidneys, and Heart)",
+        "items": [
+          "Ocular integrity (retinal support): early research indicates that ARA-290 exerts robust neuroprotective effects on the retina. It helps combat retinal thinning and offers therapeutic potential against diabetic retinopathy and diabetic macular edema.",
+          "Renal cytoprotection: by halting structural tissue fibrosis and microvascular damage, it helps safeguard kidney function, acting as a shield against acute kidney injury and diabetic nephropathy.",
+          "Cardiovascular defense: it protects cardiac tissue from ischemia-reperfusion injuries (damage caused when blood flow returns to tissues after a brief lack of oxygen) and mitigates stress-induced structural changes within the heart."
+        ]
+      }
+    ],
     "researchNote": "Inflammatory and nerve signaling research; investigational compound."
   },
   "Bromelain": {

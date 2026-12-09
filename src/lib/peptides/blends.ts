@@ -34,7 +34,7 @@ export const BLENDS: BlendEntry[] = [
     canonicalName: "Semax + Selank",
     synonyms: ["semax selank", "selank semax"],
     ingredientIds: ["semax", "selank"],
-    topicTitle: null,
+    topicTitle: "Semax + Selank",
   },
 ];
 

@@ -457,7 +457,19 @@
   },
   "Semax": {
     "subtitle": "Neuropéptido análogo de fragmento de ACTH",
-    "summary": "Semax es un heptapéptido sintético análogo del fragmento ACTH(4–10), desarrollado en el Instituto de Genética Molecular de la Academia Rusa de Ciencias. Se estudia por su actividad en la señalización cognitiva, la expresión de BDNF (factor neurotrófico derivado del cerebro) y la investigación de vías neuroprotectoras. Está registrado como medicamento en Rusia.",
+    "leadHeading": "Para qué está diseñado el Semax",
+    "summary": "Semax es un análogo de la hormona adrenocorticotrópica (ACTH). Se investiga principalmente para agudizar la mente y proteger el tejido cerebral.",
+    "additionalParagraphs": [
+      "Semax es un heptapéptido sintético análogo del fragmento ACTH(4–10), desarrollado en el Instituto de Genética Molecular de la Academia Rusa de Ciencias. Está registrado como medicamento en Rusia."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Mejora del enfoque y la cognición: promueve la claridad mental, la capacidad de atención y un procesamiento más rápido de la información.",
+      "Aumento de BDNF: incrementa el factor neurotrófico derivado del cerebro (BDNF), una proteína crucial que apoya la neuroplasticidad, la retención de memoria y la capacidad de aprendizaje.",
+      "Neuroprotección: se estudia por su capacidad de apoyar al cerebro durante la hipoxia (bajo oxígeno) y proteger el nervio óptico.",
+      "Alternativa a los estimulantes: a menudo actúa como ayuda al enfoque para el TDAH o la niebla mental, sin los típicos nerviosismo y bajón asociados a los estimulantes tradicionales del sistema nervioso central.",
+      "Ánimo y energía: puede activar las vías de la dopamina y la serotonina, mejorando la motivación y el estado de ánimo general."
+    ],
     "researchAreas": [
       {
         "area": "Investigación de señalización cognitiva",
@@ -496,7 +508,18 @@
   },
   "Selank": {
     "subtitle": "Análogo neuropeptídico de la tuftsina",
-    "summary": "Selank es un heptapéptido sintético análogo de la tuftsina (Thr-Lys-Pro-Arg), desarrollado por el Instituto de Genética Molecular de la Academia Rusa de Ciencias. Se estudia por su actividad en la respuesta al estrés, la señalización relacionada con la ansiedad y las vías de modulación inmunitaria, y está registrado como medicamento en Rusia.",
+    "leadHeading": "Para qué está diseñado el Selank",
+    "summary": "Selank deriva del péptido inmunomodulador tuftsina, de origen natural. Se dirige al estrés y la ansiedad.",
+    "additionalParagraphs": [
+      "Selank es un heptapéptido sintético análogo de la tuftsina (Thr-Lys-Pro-Arg), desarrollado por el Instituto de Genética Molecular de la Academia Rusa de Ciencias. Está registrado como medicamento en Rusia."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Propiedades ansiolíticas: ayuda a regular el sistema GABAérgico para reducir la ansiedad sin la sedación, la niebla mental o el riesgo de dependencia asociados a los tranquilizantes convencionales (como las benzodiazepinas).",
+      "Resiliencia al estrés: previene los picos de cortisol durante situaciones impredecibles y altamente estresantes.",
+      "Modulación inmunitaria: equilibra la respuesta inmunitaria y puede ayudar a reducir la neuroinflamación.",
+      "Estabilización de encefalinas: inhibe la degradación de las encefalinas (los péptidos naturales del cuerpo para combatir el estrés), lo que promueve una sensación general de calma y bienestar."
+    ],
     "researchAreas": [
       {
         "area": "Investigación en señalización ansiolítica y del estrés",
@@ -539,9 +562,77 @@
     ],
     "researchNote": "Medicamento registrado en Rusia; en investigación en la mayoría de las demás regiones. Compuesto de investigación en vías de respuesta al estrés."
   },
+  "Semax + Selank": {
+    "isBlend": true,
+    "subtitle": "Combinación de neuropéptidos sintéticos",
+    "leadHeading": "Para qué está diseñado Semax + Selank",
+    "summary": "Semax y Selank son neuropéptidos sintéticos que se estudian con frecuencia en conjunto. Semax se utiliza principalmente para la mejora cognitiva y la neuroprotección, mientras que Selank es conocido por sus efectos ansiolíticos y estabilizadores del estado de ánimo.",
+    "additionalParagraphs": [
+      "Semax y Selank suelen usarse juntos. También son muy eficaces usados por separado.",
+      "Juntos, se utilizan a menudo para \"elevar el techo\" del rendimiento mental mientras se mantiene bajo control el suelo del estrés."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefitGroups": [
+      {
+        "heading": "Semax: el potenciador cognitivo y del enfoque",
+        "items": [
+          "Mejora del enfoque y la cognición: promueve la claridad mental, la capacidad de atención y un procesamiento más rápido de la información.",
+          "Aumento de BDNF: incrementa el factor neurotrófico derivado del cerebro (BDNF), una proteína crucial que apoya la neuroplasticidad, la retención de memoria y la capacidad de aprendizaje.",
+          "Neuroprotección: se estudia por su capacidad de apoyar al cerebro durante la hipoxia (bajo oxígeno) y proteger el nervio óptico.",
+          "Alternativa a los estimulantes: a menudo actúa como ayuda al enfoque para el TDAH o la niebla mental, sin los típicos nerviosismo y bajón asociados a los estimulantes tradicionales del sistema nervioso central.",
+          "Ánimo y energía: puede activar las vías de la dopamina y la serotonina, mejorando la motivación y el estado de ánimo general."
+        ]
+      },
+      {
+        "heading": "Selank: el regulador de la ansiedad y el estrés",
+        "items": [
+          "Propiedades ansiolíticas: ayuda a regular el sistema GABAérgico para reducir la ansiedad sin la sedación, la niebla mental o el riesgo de dependencia asociados a los tranquilizantes convencionales (como las benzodiazepinas).",
+          "Resiliencia al estrés: previene los picos de cortisol durante situaciones impredecibles y altamente estresantes.",
+          "Modulación inmunitaria: equilibra la respuesta inmunitaria y puede ayudar a reducir la neuroinflamación.",
+          "Estabilización de encefalinas: inhibe la degradación de las encefalinas (los péptidos naturales del cuerpo para combatir el estrés), lo que promueve una sensación general de calma y bienestar."
+        ]
+      },
+      {
+        "heading": "La combinación sinérgica",
+        "items": [
+          "Muchos usuarios e investigadores combinan ambos para lograr un \"enfoque sereno\". Semax aporta un fuerte impulso mental, mientras que Selank asegura que las propiedades estimulantes se equilibren con la regulación emocional y una reducción de la ansiedad o del ruido mental."
+        ]
+      }
+    ],
+    "ingredientsHeading": "Qué es cada péptido",
+    "ingredients": [
+      {
+        "name": "Semax",
+        "label": "Análogo de fragmento de ACTH",
+        "researchArea": "Semax es un análogo de la hormona adrenocorticotrópica (ACTH), investigado principalmente para agudizar la mente y proteger el tejido cerebral."
+      },
+      {
+        "name": "Selank",
+        "label": "Análogo de la tuftsina",
+        "researchArea": "Selank deriva del péptido inmunomodulador tuftsina, de origen natural. Se dirige al estrés y la ansiedad."
+      }
+    ],
+    "citations": [
+      { "label": "Dolotov et al. (2006) — Semax y expresión de BDNF en cerebro de rata", "url": "https://pubmed.ncbi.nlm.nih.gov/16483706/" },
+      { "label": "Semenova et al. (2010) — Selank en investigación de vías de ansiedad", "url": "https://pubmed.ncbi.nlm.nih.gov/23884677/" },
+      { "label": "Zozulya et al. (2001) — Selank, encefalinas y señalización de BDNF", "url": "https://pubmed.ncbi.nlm.nih.gov/11578793/" }
+    ],
+    "researchNote": "Medicamentos registrados en Rusia; en investigación en la mayoría de las demás regiones. Compuestos de investigación en neuropéptidos."
+  },
   "Ipamorelin + CJC-1295": {
     "subtitle": "Combinación de secretagogos de la hormona del crecimiento",
+    "leadHeading": "Para qué está diseñada la combinación Ipamorelin + CJC-1295",
     "summary": "Esta combinación une Ipamorelin, un GHRP (péptido liberador de hormona del crecimiento) selectivo, con CJC-1295, un análogo de GHRH (hormona liberadora de hormona del crecimiento). La investigación estudia cómo el emparejamiento de un agonista hipofisario de GHSR con un análogo hipotalámico de GHRH afecta la señalización del eje de la hormona del crecimiento.",
+    "benefitsHeading": "Beneficios",
+    "benefits": [
+      "Mejora de la masa y la fuerza muscular: al elevar la GH y la IGF-1, esta combinación favorece la síntesis de proteínas musculares, facilitando la construcción de masa muscular magra cuando se combina con entrenamiento de fuerza.",
+      "Mayor pérdida de grasa: aumenta la lipólisis (descomposición de grasa), dirigiéndose específicamente a la grasa visceral y abdominal rebelde, al tiempo que preserva el tejido muscular.",
+      "Recuperación acelerada: acelera la reparación tisular, la replicación celular y la producción de colágeno, ayudándote a recuperarte más rápido tras entrenamientos intensos.",
+      "Sueño más profundo y reparador: Ipamorelin y CJC-1295 amplifican el pulso natural nocturno de GH del cuerpo, lo que te ayuda a entrar en fases más profundas y reparadoras del sueño de ondas lentas (profundo).",
+      "Mayor energía y vitalidad: muchos usuarios reportan más resistencia diurna, menos fatiga y mayor claridad mental gracias a una mejor función celular y mitocondrial.",
+      "Antienvejecimiento y salud de la piel: los mayores niveles de GH ayudan a mantener la elasticidad de la piel, mejorar la textura del cabello y apoyar la salud articular y tendinosa en ciclos más largos.",
+      "Perfil hormonal favorable: a diferencia de péptidos más antiguos (como el GHRP-6), Ipamorelin no eleva significativamente los niveles de cortisol ni prolactina, lo que minimiza la retención de líquidos y los picos de hormonas del estrés no deseados."
+    ],
     "researchAreas": [
       {
         "area": "Señalización de secretagogos de GH por doble eje",
@@ -1124,11 +1215,86 @@
     "researchNote": "Señalización del ritmo circadiano; ampliamente estudiada. Disponible sin receta en los Estados Unidos."
   },
   "Pinealon": {
-    "summary": "Pinealon es un tripéptido experimental estudiado en investigación preclínica por sus posibles propiedades de señalización neuroprotectora y sus posibles interacciones con la función de la glándula pineal.",
+    "leadHeading": "Para qué está diseñado el Pinealon",
+    "summary": "Pinealon es un péptido bioregulador sintético de cadena corta formado por tres aminoácidos (Glu-Asp-Arg / G-D-R). Desarrollado originalmente por el Instituto de Bioregulación y Gerontología de San Petersburgo bajo la dirección del profesor Vladimir Khavinson, es un análogo sintético del extracto natural de la glándula pineal, Epitalamina.",
+    "additionalParagraphs": [
+      "Pinealon está diseñado para atravesar fácilmente la barrera hematoencefálica y dirigirse a la arquitectura genética de las neuronas y de la glándula pineal."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefitGroups": [
+      {
+        "heading": "Neuroprotección y mejora cognitiva",
+        "items": [
+          "Optimización de la memoria y el aprendizaje: Pinealon estimula la función cognitiva al promover la plasticidad sináptica y la densidad de las espinas dendríticas. Se ha demostrado que mejora tanto la memoria operativa a corto plazo como la retención de la memoria a largo plazo.",
+          "Protección frente a la neurotoxicidad: estabiliza las células cerebrales frente a toxinas ambientales, metales pesados y daño por radicales libres. Ayuda activamente a prevenir la peroxidación lipídica en el cerebro, manteniendo la integridad de las membranas neuronales.",
+          "Alivio de la niebla mental: los usuarios y los modelos de investigación sugieren que ayuda a normalizar las velocidades del procesamiento mental, agudiza el enfoque y disipa la fatiga cognitiva (niebla mental) causada por la privación de sueño o el exceso de trabajo."
+        ]
+      },
+      {
+        "heading": "Regulación circadiana y del sueño profundo",
+        "items": [
+          "Aumento de la melatonina endógena: al interactuar directamente con el tejido de la glándula pineal, Pinealon ayuda a restaurar la síntesis natural y saludable de melatonina del cuerpo.",
+          "Restauración de la arquitectura del sueño: en lugar de actuar como un sedante, normaliza el ciclo sueño-vigilia subyacente. Esto conduce a una mejora del sueño de ondas lentas (profundo) y de los ciclos REM, críticos para la recuperación física y psicológica.",
+          "Adaptación al jet lag y al trabajo por turnos: actúa como un potente cronobiótico, ayudando al sistema nervioso central a sincronizarse rápidamente con nuevas zonas horarias u horarios de sueño alterados."
+        ]
+      },
+      {
+        "heading": "Antienvejecimiento celular y protección de telómeros",
+        "items": [
+          "Activación de la telomerasa: como otros bioreguladores de Khavinson, Pinealon actúa a nivel epigenético, ayudando a activar la enzima telomerasa. Esto contribuye a mantener o alargar los telómeros, extendiendo la vida útil de las estructuras celulares en división.",
+          "Optimización de la transcripción del ADN: se une a regiones promotoras específicas del ADN, desplegando la heterocromatina compacta para permitir que los patrones de expresión génica juveniles y las vías de reparación celular se reanuden."
+        ]
+      },
+      {
+        "heading": "Resiliencia al estrés y equilibrio neuroendocrino",
+        "items": [
+          "Normalización del eje HHA: ayuda a amortiguar el sistema nervioso central frente al estrés físico y emocional al regular el eje hipotálamo-hipófisis-adrenal (HHA), mitigando los efectos tóxicos subsiguientes de la elevación crónica del cortisol.",
+          "Apoyo a la serotonina y neurotransmisores: Pinealon modula los sistemas serotoninérgico y GABAérgico en el cerebro, apoyando la estabilidad emocional, reduciendo la irritabilidad y actuando como un ansiolítico natural suave (reductor de la ansiedad)."
+        ]
+      }
+    ],
     "researchNote": "Investigación de neuropéptidos experimentales; datos humanos limitados."
   },
   "ARA-290": {
-    "summary": "ARA-290 (cibinetida) es un péptido derivado de la eritropoyetina estudiado por su actividad sobre el receptor innato de reparación (IRR). La investigación explora su papel en la modulación de vías de señalización inflamatoria y nerviosa.",
+    "leadHeading": "Para qué está diseñado el ARA-290",
+    "summary": "El ARA-290 (también conocido como Cibinetida) es un péptido sintético de 11 aminoácidos diseñado a partir de la estructura terciaria de la eritropoyetina (EPO). Su beneficio central deriva de un diseño altamente dirigido: activa el Receptor Innato de Reparación (IRR) — un complejo receptor específico que el cuerpo sobreregula únicamente en momentos de estrés tisular agudo, lesión o inflamación grave.",
+    "additionalParagraphs": [
+      "Es crucial que el ARA-290 aporta las profundas propiedades protectoras del tejido y de cicatrización de la EPO sin desencadenar la producción de glóbulos rojos (eritropoyesis), evitando por completo los peligrosos riesgos cardiovasculares (como sangre espesa, coágulos o presión arterial alta) asociados a la terapia tradicional con EPO."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefitGroups": [
+      {
+        "heading": "Reparación nerviosa y regeneración de fibras pequeñas",
+        "items": [
+          "Regeneración de fibras nerviosas pequeñas: el ARA-290 está ampliamente reconocido en la literatura clínica como uno de los pocos compuestos capaces de estimular activamente la regeneración y reparación de axones dañados en la Neuropatía de Fibras Pequeñas (SFN). Estudios con microscopía confocal corneal han verificado objetivamente un aumento significativo de la densidad de fibras nerviosas pequeñas tras un ciclo de tratamiento.",
+          "Alivio del dolor neuropático: proporciona alivio profundo y a largo plazo de los síntomas neuropáticos crónicos. Suprime las sensaciones de dolor tipo \"descarga\", ardor, hormigueo e hipersensibilidad (alodinia) comunes en el daño nervioso diabético y la neuralgia crónica.",
+          "Modulación directa de la vía del dolor: más allá de reducir el daño estructural, alivia el dolor de inmediato al inhibir específicamente TRPV1 — el receptor canal catiónico principal responsable de señalar el dolor crónico térmico y nocivo al cerebro."
+        ]
+      },
+      {
+        "heading": "Antiinflamación dirigida y no inmunosupresora",
+        "items": [
+          "Desactivación de cascadas inflamatorias crónicas: cuando los tejidos se dañan, el sistema inmunitario reacciona en exceso. El ARA-290 se une al IRR para desplazar el entorno celular local de un estado proinflamatorio destructivo a un estado procicatrizante.",
+          "Control inmunitario dirigido: a diferencia de los corticosteroides de amplio espectro o los inmunosupresores, el ARA-290 atenúa la inflamación tisular localizada e hiperreactiva (incluida la sobreactivación de macrófagos y microglía) sin supresión inmunitaria generalizada. Esto lo hace muy buscado para afecciones autoinmunes como la sarcoidosis y estados inflamatorios crónicos."
+        ]
+      },
+      {
+        "heading": "Apoyo metabólico y microvascular",
+        "items": [
+          "Mejora del control glucémico y lipídico: en ensayos clínicos centrados en pacientes con diabetes tipo 2, un ciclo de 28 días de ARA-290 demostró mejorar significativamente los niveles de HbA1c y los perfiles lipídicos (incluidas las relaciones colesterol-HDL y los triglicéridos), con beneficios persistentes mucho después de finalizar el protocolo.",
+          "Mejor microcirculación: el péptido promueve la reparación vascular al mejorar la función endotelial y aumentar la biodisponibilidad del óxido nítrico. Esto abre microcapilares diminutos, mejorando la entrega de oxígeno y nutrientes a tejidos isquémicos y privados.",
+          "Protección frente al daño por hiperglucemia: protege las delicadas redes vasculares y neurales de los entornos tóxicos y oxidativos creados por azúcares sanguíneos fluctuantes o elevados."
+        ]
+      },
+      {
+        "heading": "Protección de órganos (ojos, riñones y corazón)",
+        "items": [
+          "Integridad ocular (apoyo retiniano): la investigación temprana indica que el ARA-290 ejerce efectos neuroprotectores robustos sobre la retina. Ayuda a combatir el adelgazamiento retiniano y ofrece potencial terapéutico frente a la retinopatía diabética y el edema macular diabético.",
+          "Citoprotección renal: al detener la fibrosis tisular estructural y el daño microvascular, ayuda a salvaguardar la función renal, actuando como escudo frente a la lesión renal aguda y la nefropatía diabética.",
+          "Defensa cardiovascular: protege el tejido cardíaco de las lesiones por isquemia-reperfusión (daño causado cuando el flujo sanguíneo regresa a los tejidos tras una breve falta de oxígeno) y mitiga los cambios estructurales inducidos por el estrés dentro del corazón."
+        ]
+      }
+    ],
     "researchNote": "Investigación de señalización inflamatoria y nerviosa; compuesto en investigación."
   },
   "Bromelain": {
