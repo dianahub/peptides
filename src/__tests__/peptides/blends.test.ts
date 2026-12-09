@@ -116,10 +116,13 @@ describe("blendTopicSlug", () => {
     expect(blendTopicSlug(klow)).toBe("klow");
   });
 
+  it("returns 'semax-selank' for Semax + Selank (topic page exists)", () => {
+    const ss = BLENDS.find((b) => b.id === "semax-selank")!;
+    expect(blendTopicSlug(ss)).toBe("semax-selank");
+  });
+
   it("returns null for blends without a topic page", () => {
     const ipa = BLENDS.find((b) => b.id === "ipamorelin-cjc-1295")!;
-    const ss = BLENDS.find((b) => b.id === "semax-selank")!;
     expect(blendTopicSlug(ipa)).toBeNull();
-    expect(blendTopicSlug(ss)).toBeNull();
   });
 });
