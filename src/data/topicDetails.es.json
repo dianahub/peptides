@@ -376,7 +376,49 @@
   },
   "Epithalon": {
     "subtitle": "Tetrapéptido activador de la telomerasa",
-    "summary": "Epithalon (Epitalon) es un tetrapéptido sintético (Ala-Glu-Asp-Gly) desarrollado por el Dr. Vladimir Khavinson en el Instituto de Bioregulación y Gerontología de San Petersburgo. Se estudia por su posible influencia sobre la actividad de la telomerasa y las vías de investigación del envejecimiento celular.",
+    "leadHeading": "Para qué está diseñado el Epithalon",
+    "summary": "Epithalon ofrece varios beneficios potenciales, principalmente ligados a su papel en la activación de la telomerasa para alargar los telómeros, lo que apoya la salud celular y la longevidad.",
+    "additionalParagraphs": [
+      "¿Qué son los telómeros? Los telómeros son los capuchones protectores en los extremos de los cromosomas, formados por secuencias repetidas de ADN como TTAGGG. Piénsalos como las puntas plásticas de los cordones de los zapatos que previenen el deshilachado — sin ellos, el material genético se degradaría o se pegaría incorrectamente durante la división celular.",
+      "Funciones clave. Protegen los extremos de los cromosomas del daño, aseguran la copia completa del ADN cuando las células se dividen y evitan que los cromosomas se fusionen incorrectamente. Esto mantiene la estabilidad genómica a lo largo de los billones de células del cuerpo.",
+      "Por qué importa la longitud. Los telómeros se acortan naturalmente con cada división celular. Cuando se vuelven críticamente cortos, las células alcanzan un límite: dejan de dividirse (senescencia), mueren (apoptosis) o se descontrolan (con riesgo de cáncer si la telomerasa se reactiva). Los telómeros más cortos se correlacionan con el envejecimiento — reparación tisular más lenta, inmunidad más débil y mayor riesgo de enfermedad como problemas cardíacos o diabetes."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefitGroups": [
+      {
+        "heading": "Relación con el envejecimiento",
+        "items": [
+          "A los 60 años, muchos hombres han perdido entre un 50 % y un 70 % de la longitud telomérica del recién nacido debido al estrés oxidativo, la inflamación y los factores del estilo de vida. Esto acelera la sarcopenia (pérdida muscular), el desgaste articular, una recuperación más lenta tras los entrenamientos o lesiones, e incluso la niebla cognitiva.",
+          "Unos telómeros más largos apoyan la vitalidad, un mejor equilibrio hormonal y la resiliencia, actuando como un \"reloj biológico\" para la longevidad general."
+        ]
+      },
+      {
+        "heading": "Efectos antienvejecimiento",
+        "items": [
+          "Ha demostrado actividad geroprotectora, aumentando la esperanza de vida en ratones en un 12–25 % y mejorando la esperanza de vida máxima sin elevar el riesgo tumoral.",
+          "Los ensayos en humanos sugieren mejor sueño, estabilidad emocional y resistencia."
+        ]
+      },
+      {
+        "heading": "Apoyo inmunitario y antioxidante",
+        "items": [
+          "Modula el sistema inmunitario al potenciar la actividad de las células inmunitarias y reducir la inmunosenescencia.",
+          "Sus propiedades antioxidantes combaten el estrés oxidativo, protegen el ADN y reducen la inflamación."
+        ]
+      },
+      {
+        "heading": "Regulación del sueño y circadiana",
+        "items": [
+          "Al rejuvenecer la glándula pineal, impulsa la producción de melatonina, normaliza los ritmos circadianos y mejora la calidad del sueño, lo que favorece la función cognitiva y el estado de ánimo."
+        ]
+      },
+      {
+        "heading": "Beneficios mitocondriales y metabólicos",
+        "items": [
+          "Mejora la eficiencia mitocondrial, la producción de ATP y la estabilidad metabólica, lo que puede reducir los riesgos de obesidad, diabetes y neurodegeneración."
+        ]
+      }
+    ],
     "researchAreas": [
       {
         "area": "Investigación de la actividad de la telomerasa",
@@ -654,7 +696,43 @@
   },
   "SS-31": {
     "subtitle": "Tetrapéptido mitocondrial dirigido a la cardiolipina",
+    "leadHeading": "Para qué está diseñado el SS-31",
     "summary": "SS-31 (elamipretida) es un tetrapéptido sintético que se concentra selectivamente en la membrana mitocondrial interna, donde interactúa con la cardiolipina. Se estudia por su papel en la función de la membrana mitocondrial, la investigación de vías de energía celular y la señalización de integridad mitocondrial.",
+    "benefitsHeading": "Beneficios",
+    "benefitGroups": [
+      {
+        "heading": "Bioenergética celular y producción de energía",
+        "items": [
+          "Síntesis mejorada de ATP: al estabilizar la cardiolipina, SS-31 optimiza la disposición estructural de los supercomplejos de la cadena de transporte de electrones (CTE). Esto previene membranas \"con fugas\" y aumenta drásticamente la eficiencia de la producción de energía celular (ATP).",
+          "Reducción del estrés oxidativo en origen: a diferencia de los antioxidantes típicos (como la CoQ10 o la vitamina C) que neutralizan las especies reactivas de oxígeno (ROS) después de que se forman, SS-31 actúa en origen. Impide que el citocromo c se convierta en una peroxidasa destructiva, deteniendo la generación excesiva de ROS mitocondriales en su fuente.",
+          "Prevención de la apoptosis celular: SS-31 inhibe la apertura del poro de transición de permeabilidad mitocondrial (mPTP). Esto evita la fuga de citocromo c hacia la célula, protegiendo a las células sanas de la muerte prematura y la apoptosis."
+        ]
+      },
+      {
+        "heading": "Rendimiento físico y longevidad muscular",
+        "items": [
+          "Mayor tolerancia al ejercicio y resistencia: en modelos de músculo esquelético envejecido, SS-31 mejora rápidamente el acoplamiento mitocondrial, restaurando la utilización del oxígeno e impulsando la resistencia a la fatiga durante la actividad física.",
+          "Lucha contra la atrofia muscular (sarcopenia): la investigación sugiere que la administración a largo plazo preserva la morfología mitocondrial en los tejidos musculares, promoviendo la regeneración de las fibras musculares y mitigando la fragilidad asociada a la edad o la atrofia muscular por desuso.",
+          "Vitalidad sistémica: los usuarios reportan con frecuencia una energía física basal estable y limpia, en lugar de los picos breves y nerviosos asociados a los estimulantes del sistema nervioso central."
+        ]
+      },
+      {
+        "heading": "Neuroprotección y apoyo cognitivo",
+        "items": [
+          "Reversión de déficits cognitivos: la investigación preclínica demuestra que SS-31 puede \"rescatar\" los déficits de memoria y aprendizaje al restaurar la salud mitocondrial en el hipocampo.",
+          "Mitigación de la neuroinflamación: al controlar el estrés oxidativo, SS-31 atenúa la neuroinflamación crónica, protegiendo a las neuronas vulnerables de las vías tóxicas que impulsan el deterioro cognitivo.",
+          "Reducción de amiloide beta: los modelos animales de enfermedades neurodegenerativas (como el Alzheimer) tratados con SS-31 mostraron una acumulación significativamente reducida de placas de amiloide beta.",
+          "Defensa frente a lesiones secundarias: ayuda a proteger al cerebro del daño oxidativo subsiguiente, la inflamación tisular y la muerte neuronal tras lesiones cerebrales traumáticas (TCE) secundarias o accidentes cerebrovasculares."
+        ]
+      },
+      {
+        "heading": "Protección de órganos y vascular",
+        "items": [
+          "Cardioprotección: SS-31 ha mostrado una eficacia sustancial para revertir la disfunción diastólica asociada a la edad, reducir la lesión por isquemia-reperfusión (daño causado cuando el suministro sanguíneo vuelve al tejido tras una escasez) y prevenir la insuficiencia cardíaca impulsada por las mitocondrias.",
+          "Apoyo renal (protección de los riñones): protege las estructuras glomerulares y de los podocitos dentro de los riñones. Los estudios muestran que mejora el flujo sanguíneo renal, reduce la fibrosis tisular y ayuda a revertir la nefropatía diabética o las lesiones renales agudas."
+        ]
+      }
+    ],
     "researchAreas": [
       {
         "area": "Investigación de cardiolipina y membrana mitocondrial",
@@ -759,7 +837,41 @@
   },
   "TA1": {
     "subtitle": "Péptido inmunomodulador tímico",
-    "summary": "La timosina alfa-1 (TA1) es un péptido acetilado de 28 aminoácidos derivado de la protimosina alfa, originalmente aislado del tejido tímico. Es uno de los péptidos inmunomoduladores más estudiados, con aprobaciones farmacéuticas en más de 35 países (comercializado como Zadaxin) para aplicaciones específicas relacionadas con la respuesta inmunitaria.",
+    "leadHeading": "Para qué está diseñada la Timosina Alfa-1",
+    "summary": "La timosina alfa-1 (TA1) es una hormona peptídica de 28 aminoácidos producida de forma natural por la glándula tímica. Actúa como un potente modulador del sistema inmunitario. Ayuda a fortalecer las respuestas inmunitarias débiles y a calmar las hiperactivas.",
+    "benefitsHeading": "Beneficios",
+    "benefitGroups": [
+      {
+        "heading": "Fortalecimiento del sistema inmunitario",
+        "items": [
+          "Potencia la función de las células T: aumenta la maduración, el recuento y la actividad de las células T colaboradoras y citotóxicas (CD4 y CD8).",
+          "Eleva la actividad de las células asesinas naturales (NK): mejora la capacidad del cuerpo para destruir células infectadas por virus o anómalas.",
+          "Favorece la maduración de las células dendríticas: ayuda al sistema inmunitario a reconocer y procesar amenazas externas como bacterias o virus."
+        ]
+      },
+      {
+        "heading": "Defensa antiviral y frente a infecciones",
+        "items": [
+          "Combate virus crónicos: históricamente utilizada a nivel global (como timalfasina) para ayudar a eliminar infecciones por hepatitis B y C.",
+          "Reduce la mortalidad por sepsis: los datos clínicos indican que puede disminuir las tasas de mortalidad por fallo multiorgánico durante una sepsis grave.",
+          "Apoya la recuperación tras la enfermedad: ayuda al cuerpo a recuperarse de infecciones agudas y crónicas, toxicidad por moho y agotamiento inmunitario."
+        ]
+      },
+      {
+        "heading": "Regulación de la inflamación y autoinmunidad",
+        "items": [
+          "Equilibra las citoquinas: reduce las señales proinflamatorias destructivas (como IL-6 y TNF-alfa) a la vez que promueve las beneficiosas.",
+          "Favorece las células T reguladoras (Tregs): promueve la homeostasis inmunitaria, lo que puede ayudar a calmar la hiperactividad autoinmune observada en afecciones como la artritis reumatoide o el lupus."
+        ]
+      },
+      {
+        "heading": "Apoyo en vacunas y cáncer",
+        "items": [
+          "Mejora la eficacia de las vacunas: incrementa las respuestas de anticuerpos y celulares a las vacunas, especialmente en adultos mayores o inmunocomprometidos.",
+          "Reduce la toxicidad de la quimioterapia: apoya a pacientes oncológicos al reducir los efectos secundarios del tratamiento y potenciar la inmunidad antitumoral."
+        ]
+      }
+    ],
     "researchAreas": [
       {
         "area": "Señalización de células T y dendríticas",
@@ -937,11 +1049,78 @@
     "researchNote": "Aprobado por la FDA para indicaciones específicas de medicina reproductiva; en investigación para otras aplicaciones descritas. Consulte con un médico con licencia."
   },
   "DSIP": {
-    "summary": "El péptido inductor del sueño delta (DSIP) es un neuropéptido en investigación estudiado por su posible papel en las vías de señalización reguladoras del sueño y la investigación relacionada con el ritmo circadiano.",
+    "leadHeading": "Para qué está diseñado el DSIP",
+    "summary": "El DSIP (péptido inductor del sueño delta) es un nonapéptido somnogénico de origen natural presente en el cerebro que regula principalmente el ciclo sueño-vigilia del cuerpo y estabiliza las funciones neuroendocrinas. Atraviesa con facilidad la barrera hematoencefálica y actúa principalmente a través del sistema vestibular central y las vías GABAérgicas.",
+    "additionalParagraphs": [
+      "Aunque su nombre destaca su relación con el sueño, el DSIP actúa como un potente neuromodulador con amplios beneficios sistémicos."
+    ],
+    "benefitsHeading": "Beneficios",
+    "benefitGroups": [
+      {
+        "heading": "Optimización de la arquitectura del sueño",
+        "items": [
+          "Inducción del sueño de ondas delta: el DSIP promueve específicamente el sueño profundo de ondas lentas (NREM etapa 3). Esta es la fase crítica responsable de la reparación física, el crecimiento tisular y la renovación del sistema inmunitario.",
+          "Normalización de los ritmos circadianos: en lugar de actuar como un sedante o tranquilizante fuerte, el DSIP actúa como un regulador. Ayuda a sincronizar un reloj interno alterado, siendo eficaz para el jet lag, el ajuste al trabajo por turnos o el insomnio crónico.",
+          "Alerta diurna: a diferencia de los somníferos tradicionales con receta, el DSIP no deja efecto \"resaca\". Los usuarios suelen experimentar mayor alerta diurna, más energía y mejor recuperación matinal."
+        ]
+      },
+      {
+        "heading": "Regulación del estrés y neuroprotección",
+        "items": [
+          "Estabilización del eje HHA: el DSIP ejerce un efecto calmante sobre el eje hipotálamo-hipófisis-adrenal (HHA). Regula a la baja la hormona liberadora de corticotropina (CRH) y la ACTH, ayudando a reducir los niveles basales elevados de cortisol causados por el estrés crónico.",
+          "Apoyo antioxidante: actúa como un potente eliminador de radicales libres en el cerebro. Reduce la peroxidación lipídica, ayudando a proteger a las neuronas delicadas del estrés oxidativo y el daño metabólico.",
+          "Estabilidad emocional y del ánimo: al modular las vías de GABA y glutamato, el DSIP muestra propiedades ansiolíticas (reductoras de la ansiedad). Ayuda a amortiguar el sistema nervioso central frente a los estresores físicos y emocionales."
+        ]
+      },
+      {
+        "heading": "Manejo del dolor y recuperación de adicciones",
+        "items": [
+          "Propiedades analgésicas: el DSIP interactúa con el sistema opioide endógeno, dirigiéndose particularmente a los receptores mu-opioides. Se ha demostrado que reduce las sensaciones de dolor agudo y crónico, y a veces se utiliza como terapia de apoyo para la fibromialgia o la migraña severa.",
+          "Mitigación de los síntomas de abstinencia: la investigación indica que el DSIP puede reducir significativamente los síntomas físicos severos de abstinencia, la ansiedad y los temblores asociados a la desintoxicación de alcohol y opiáceos."
+        ]
+      },
+      {
+        "heading": "Equilibrio cardiovascular y endocrino",
+        "items": [
+          "Estabilización de la presión arterial: el DSIP ayuda a regular las funciones cardiovasculares autónomas. Contribuye a normalizar la presión arterial y reduce la incidencia de arritmias cardíacas inducidas por el estrés.",
+          "Regulación de la hormona del crecimiento: al optimizar las fases de sueño profundo, el DSIP favorece la liberación natural y pulsátil de la hormona del crecimiento (GH) y la hormona luteinizante (LH), esenciales para la recuperación celular y el equilibrio hormonal."
+        ]
+      }
+    ],
     "researchNote": "Investigación en señalización del sueño; datos clínicos limitados."
   },
   "Melatonin": {
-    "summary": "La melatonina es una hormona de origen natural producida por la glándula pineal. Se estudia por su papel en la regulación del ritmo circadiano, la señalización fotoperiódica y la investigación de actividad antioxidante.",
+    "leadHeading": "Para qué está diseñada la Melatonina",
+    "summary": "La melatonina es una hormona producida de forma natural por la glándula pineal. Ayuda a coordinar el ritmo circadiano del cuerpo, especialmente el momento del sueño y la vigilia. La melatonina es una hormona, no un péptido.",
+    "benefitsHeading": "Beneficios",
+    "benefitGroups": [
+      {
+        "heading": "Momento del sueño y ritmo circadiano",
+        "items": [
+          "Inicio del sueño: la melatonina señala la noche biológica y puede ayudar a algunas personas a conciliar el sueño antes, especialmente cuando su horario de sueño está retrasado.",
+          "Jet lag: la melatonina tomada en el momento adecuado puede reducir los síntomas del jet lag tras viajar a través de zonas horarias.",
+          "Horarios de sueño alterados: la melatonina se utiliza a veces bajo supervisión profesional para ciertos trastornos del ritmo circadiano sueño-vigilia."
+        ]
+      },
+      {
+        "heading": "Funciones biológicas en investigación",
+        "items": [
+          "Actividad antioxidante: la melatonina participa en la señalización celular y en procesos antioxidantes. Si la suplementación mejora los resultados de salud a largo plazo sigue siendo incierto.",
+          "Señalización inmunitaria e inflamatoria: los investigadores estudian las interacciones de la melatonina con las vías inmunitarias; estos hallazgos no la establecen como tratamiento para enfermedades inflamatorias."
+        ]
+      },
+      {
+        "heading": "Seguridad y consideraciones prácticas",
+        "items": [
+          "La melatonina puede causar somnolencia diurna, dolor de cabeza, mareos o sueños vívidos. El momento, la formulación y la dosis pueden afectar sus efectos.",
+          "Puede interactuar con medicamentos, incluidos anticoagulantes, sedantes y ciertos tratamientos relacionados con la inmunidad.",
+          "Consulte a un médico calificado antes de usarla, especialmente durante el embarazo, en niños o con condiciones médicas en curso."
+        ]
+      }
+    ],
+    "additionalParagraphs": [
+      "Solo información educativa. La melatonina no debe presentarse como un tratamiento antienvejecimiento probado ni como sustituto de la atención médica."
+    ],
     "researchNote": "Señalización del ritmo circadiano; ampliamente estudiada. Disponible sin receta en los Estados Unidos."
   },
   "Pinealon": {

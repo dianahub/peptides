@@ -49,6 +49,25 @@ export function TopicDetailBody({
           </ul>
         </section>
       )}
+      {!compact && detail.benefitGroups && detail.benefitGroups.length > 0 && (
+        <section className="mb-8">
+          {detail.benefitsHeading && !detail.benefits && (
+            <h3 className="text-lg font-semibold text-white mb-3">{detail.benefitsHeading}</h3>
+          )}
+          <div className="space-y-5">
+            {detail.benefitGroups.map((g) => (
+              <div key={g.heading}>
+                <h4 className="font-semibold text-white mb-2">{g.heading}</h4>
+                <ul className={`list-disc pl-5 space-y-2 ${bodyText} leading-relaxed`}>
+                  {g.items.map((item, i) => (
+                    <li key={i}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {detail.researchAreas && detail.researchAreas.length > 0 && (
         <section className={compact ? "mb-4" : "mb-8"}>

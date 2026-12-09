@@ -316,7 +316,49 @@
   },
   "Epithalon": {
     "subtitle": "Telomerase-Activating Tetrapeptide",
-    "summary": "Epithalon (Epitalon) is a synthetic tetrapeptide (Ala-Glu-Asp-Gly) developed by Dr. Vladimir Khavinson at the St. Petersburg Institute of Bioregulation and Gerontology. It is studied for its potential influence on telomerase activity and cellular aging research pathways.",
+    "leadHeading": "What Epithalon is designed to support",
+    "summary": "Epithalon offers several potential benefits, primarily linked to its role in activating telomerase to lengthen telomeres, which supports cellular health and longevity.",
+    "additionalParagraphs": [
+      "What are telomeres? Telomeres are protective caps at the ends of your chromosomes, made of repeating DNA sequences like TTAGGG. Think of them as the plastic tips on shoelaces that prevent fraying — without them, your genetic material would degrade or stick together during cell division.",
+      "Key Functions. They shield chromosome ends from damage, ensure complete DNA copying when cells divide, and stop chromosomes from fusing incorrectly. This maintains genomic stability across your body's trillions of cells.",
+      "Why Length Matters. Telomeres shorten naturally with each cell division. When they get critically short, cells hit a limit: they stop dividing (senescence), die off (apoptosis), or go haywire (risking cancer if telomerase reactivates). Shorter telomeres correlate with aging — slower tissue repair, weaker immunity, and higher disease risk like heart issues or diabetes."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefitGroups": [
+      {
+        "heading": "Link to Aging",
+        "items": [
+          "By age 60, many men have lost 50–70% of newborn telomere length due to oxidative stress, inflammation, and lifestyle factors. This accelerates sarcopenia (muscle loss), joint wear, slower recovery from workouts or injuries, and even cognitive fog.",
+          "Longer telomeres support vitality, better hormone balance, and resilience, acting as a \"biological clock\" for overall longevity."
+        ]
+      },
+      {
+        "heading": "Anti-Aging Effects",
+        "items": [
+          "Demonstrated geroprotective activity, increasing lifespan in mice by 12–25% and enhancing maximum lifespan without raising tumor risk.",
+          "Human trials suggest better sleep, emotional stability, and stamina."
+        ]
+      },
+      {
+        "heading": "Immune and Antioxidant Support",
+        "items": [
+          "Modulates the immune system by boosting immune cell activity and reducing immunosenescence.",
+          "Antioxidant properties combat oxidative stress, protect DNA, and lower inflammation."
+        ]
+      },
+      {
+        "heading": "Sleep and Circadian Regulation",
+        "items": [
+          "Rejuvenates the pineal gland, boosts melatonin production, normalizes circadian rhythms, and improves sleep quality, which aids cognitive function and mood."
+        ]
+      },
+      {
+        "heading": "Mitochondrial and Metabolic Benefits",
+        "items": [
+          "Enhances mitochondrial efficiency, ATP production, and metabolic stability, potentially lowering risks of obesity, diabetes, and neurodegeneration."
+        ]
+      }
+    ],
     "researchAreas": [
       {
         "area": "Telomerase Activity Research",
@@ -531,7 +573,43 @@
   },
   "SS-31": {
     "subtitle": "Cardiolipin-Targeting Mitochondrial Tetrapeptide",
+    "leadHeading": "What SS-31 is designed to support",
     "summary": "SS-31 (elamipretide) is a synthetic tetrapeptide that selectively concentrates in the inner mitochondrial membrane, where it interacts with cardiolipin. It is studied for its role in mitochondrial membrane function, cellular energy pathway research, and mitochondrial integrity signaling.",
+    "benefitsHeading": "Benefits",
+    "benefitGroups": [
+      {
+        "heading": "Cellular Bioenergetics and Energy Production",
+        "items": [
+          "Enhanced ATP synthesis: by stabilizing cardiolipin, SS-31 optimizes the structural arrangement of the electron transport chain (ETC) supercomplexes. This prevents \"leaky\" membranes and dramatically increases the efficiency of cellular energy (ATP) production.",
+          "Upstream reduction of oxidative stress: unlike typical antioxidants (like CoQ10 or Vitamin C) which scavenge reactive oxygen species (ROS) after they form, SS-31 works upstream. It prevents cytochrome c from converting into a destructive peroxidase, stopping the excessive generation of mitochondrial ROS at the source.",
+          "Prevention of cellular apoptosis: SS-31 inhibits the opening of the mitochondrial permeability transition pore (mPTP). This prevents the leakage of cytochrome c into the cell, which shields healthy cells from premature death and apoptosis."
+        ]
+      },
+      {
+        "heading": "Physical Performance and Muscle Longevity",
+        "items": [
+          "Increased exercise tolerance and endurance: in aged skeletal muscle models, SS-31 rapidly improves mitochondrial coupling, restoring oxygen utilization and boosting fatigue resistance during physical activity.",
+          "Combatting muscle atrophy (sarcopenia): research suggests long-term administration preserves mitochondrial morphology in muscle tissues, promoting muscle fiber regeneration and mitigating age-related frailty or disuse muscle wasting.",
+          "Systemic vitality: users frequently report a clean, sustained baseline of physical energy rather than the brief, jittery spikes associated with central nervous system stimulants."
+        ]
+      },
+      {
+        "heading": "Neuroprotection and Cognitive Support",
+        "items": [
+          "Reversal of cognitive deficits: preclinical research demonstrates that SS-31 can \"rescue\" memory and learning deficits by restoring mitochondrial health in the hippocampus.",
+          "Mitigation of neuroinflammation: by controlling oxidative stress, SS-31 dampens chronic neuroinflammation, shielding vulnerable neurons from the toxic pathways that drive cognitive decline.",
+          "Amyloid beta reduction: animal models of neurodegenerative conditions (such as Alzheimer's disease) treated with SS-31 demonstrated significantly reduced accumulation of amyloid-beta plaques.",
+          "Secondary injury defense: it helps protect the brain from downstream oxidative damage, tissue swelling, and neural death following secondary traumatic brain injuries (TBI) or strokes."
+        ]
+      },
+      {
+        "heading": "Organ and Vascular Protection",
+        "items": [
+          "Cardioprotection: SS-31 has shown substantial efficacy in reversing age-related diastolic dysfunction, reducing ischemia-reperfusion injury (damage caused when blood supply returns to tissue after a shortage), and preventing mitochondrial-driven heart failure.",
+          "Renal support (kidney protection): it protects glomerular and podocyte structures within the kidneys. Studies show it improves renal blood flow, decreases tissue fibrosis, and helps reverse diabetic nephropathy or acute kidney injuries."
+        ]
+      }
+    ],
     "researchAreas": [
       {
         "area": "Cardiolipin & Mitochondrial Membrane Research",
@@ -612,7 +690,41 @@
   },
   "TA1": {
     "subtitle": "Thymic Immunomodulatory Peptide",
-    "summary": "Thymosin Alpha-1 (TA1) is a 28-amino acid acetylated peptide derived from prothymosin alpha, originally isolated from thymic tissue. It is one of the most studied immunomodulatory peptides, with pharmaceutical approvals in over 35 countries (marketed as Zadaxin) for specific immune-related applications.",
+    "leadHeading": "What Thymosin Alpha-1 is designed to support",
+    "summary": "Thymosin alpha-1 (TA1) is a 28-amino acid peptide hormone naturally produced by the thymus gland. It acts as a powerful immune system modulator. It helps strengthen weak immune responses and calms down overactive ones.",
+    "benefitsHeading": "Benefits",
+    "benefitGroups": [
+      {
+        "heading": "Immune System Enhancement",
+        "items": [
+          "Boosts T-cell function: increases the maturation, count, and activity of helper and cytotoxic T-cells (CD4 and CD8).",
+          "Raises Natural Killer (NK) cell activity: improves the body's ability to destroy virus-infected or abnormal cells.",
+          "Promotes dendritic cell maturation: helps the immune system recognize and process external threats like bacteria or viruses."
+        ]
+      },
+      {
+        "heading": "Antiviral and Infection Defense",
+        "items": [
+          "Fights chronic viruses: historically used globally (as thymalfasin) to help clear hepatitis B and C infections.",
+          "Reduces sepsis mortality: clinical data indicates it can decrease death rates from multiple-organ failure during severe sepsis.",
+          "Supports recovery from illness: assists the body in bouncing back from acute and chronic infections, mold toxicity, and immune burnout."
+        ]
+      },
+      {
+        "heading": "Inflammation and Autoimmune Regulation",
+        "items": [
+          "Balances cytokines: lowers destructive pro-inflammatory signals (like IL-6 and TNF-alpha) while promoting helpful ones.",
+          "Encourages regulatory T-cells (Tregs): promotes immune homeostasis, which can help calm autoimmune overactivity seen in conditions like rheumatoid arthritis or lupus."
+        ]
+      },
+      {
+        "heading": "Vaccine and Cancer Support",
+        "items": [
+          "Enhances vaccine efficacy: improves antibody and cellular responses to vaccines, especially in older or immunocompromised adults.",
+          "Reduces chemotherapy toxicity: supports oncologic patients by lowering treatment side effects and boosting anti-tumor immunity."
+        ]
+      }
+    ],
     "researchAreas": [
       {
         "area": "T-Cell & Dendritic Cell Signaling",
@@ -748,11 +860,78 @@
     "researchNote": "FDA-approved for specific reproductive medicine indications; investigational for other applications described. Discuss with a licensed clinician."
   },
   "DSIP": {
-    "summary": "Delta Sleep-Inducing Peptide (DSIP) is an investigational neuropeptide studied for its potential role in sleep-regulating signaling pathways and circadian rhythm-related research.",
+    "leadHeading": "What DSIP is designed to support",
+    "summary": "DSIP (Delta Sleep-Inducing Peptide) is a naturally occurring somnogenic nonapeptide found in the brain that primarily regulates the body's sleep-wake cycle and stabilizes neuroendocrine functions. It easily crosses the blood-brain barrier and works primarily through the central vestibular system and GABAergic pathways.",
+    "additionalParagraphs": [
+      "While its name highlights its relationship to sleep, DSIP acts as a powerful neuromodulator with widespread systemic benefits."
+    ],
+    "benefitsHeading": "Benefits",
+    "benefitGroups": [
+      {
+        "heading": "Optimization of Sleep Architecture",
+        "items": [
+          "Induction of delta-wave sleep: DSIP specifically promotes deep, slow-wave Delta sleep (NREM Stage 3). This is the critical stage responsible for physical repair, tissue growth, and immune system rejuvenation.",
+          "Normalization of circadian rhythms: rather than acting as a heavy sedative or tranquilizer, DSIP works as a regulator. It helps synchronize a disrupted internal clock, making it effective for jet lag, shift-work adjustment, or chronic insomnia.",
+          "Daytime alertness: unlike traditional prescription sleep aids, DSIP does not leave a \"hangover\" effect. Users often experience improved daytime alertness, higher energy levels, and better morning recovery."
+        ]
+      },
+      {
+        "heading": "Stress Regulation and Neuroprotection",
+        "items": [
+          "HPA axis stabilization: DSIP exerts a calming effect on the Hypothalamic-Pituitary-Adrenal (HPA) axis. It downregulates Corticotropin-Releasing Hormone (CRH) and ACTH, helping to lower elevated baseline cortisol levels caused by chronic stress.",
+          "Antioxidant support: it acts as a powerful free radical scavenger in the brain. It reduces lipid peroxidation, helping to protect delicate neurons from oxidative stress and metabolic damage.",
+          "Emotional and mood stability: by modulating GABA and glutamate pathways, DSIP exhibits anxiolytic (anxiety-reducing) properties. It helps buffer the central nervous system against physical and emotional stressors."
+        ]
+      },
+      {
+        "heading": "Pain Management and Addiction Recovery",
+        "items": [
+          "Analgesic properties: DSIP interacts with the endogenous opioid system, particularly targeting mu-opioid receptors. It has been shown to reduce both acute and chronic pain sensations, sometimes used as a supportive therapy for fibromyalgia or severe migraine conditions.",
+          "Mitigation of withdrawal symptoms: research indicates that DSIP can significantly reduce the severe physical withdrawal symptoms, anxiety, and tremors associated with alcohol and opiate detoxification."
+        ]
+      },
+      {
+        "heading": "Cardiovascular and Endocrine Balance",
+        "items": [
+          "Blood pressure stabilization: DSIP aids in regulating autonomic cardiovascular functions. It helps normalize blood pressure and reduces the incidence of stress-induced cardiac arrhythmias.",
+          "Growth hormone regulation: by optimizing deep sleep stages, DSIP supports the natural, pulsatile release of Growth Hormone (GH) and Luteinizing Hormone (LH), which are essential for cellular recovery and hormonal balance."
+        ]
+      }
+    ],
     "researchNote": "Investigational sleep signaling research; limited clinical data."
   },
   "Melatonin": {
-    "summary": "Melatonin is a naturally occurring hormone produced by the pineal gland. It is studied for its role in circadian rhythm regulation, photoperiodic signaling, and antioxidant activity research.",
+    "leadHeading": "What Melatonin is designed to support",
+    "summary": "Melatonin is a hormone naturally produced by the pineal gland. It helps coordinate the body's circadian rhythm, particularly the timing of sleep and wakefulness. Melatonin is a hormone, not a peptide.",
+    "benefitsHeading": "Benefits",
+    "benefitGroups": [
+      {
+        "heading": "Sleep Timing and Circadian Rhythm",
+        "items": [
+          "Sleep onset: melatonin signals biological nighttime and may help some people fall asleep sooner, particularly when their sleep schedule is delayed.",
+          "Jet lag: appropriately timed melatonin may reduce jet-lag symptoms after travel across time zones.",
+          "Shifted sleep schedules: melatonin is sometimes used under professional guidance for certain circadian rhythm sleep-wake disorders."
+        ]
+      },
+      {
+        "heading": "Biological Roles Under Investigation",
+        "items": [
+          "Antioxidant activity: melatonin participates in cellular signaling and antioxidant processes. Whether supplementation improves long-term health outcomes remains uncertain.",
+          "Immune and inflammatory signaling: researchers are studying melatonin's interactions with immune pathways; these findings do not establish it as a treatment for inflammatory disease."
+        ]
+      },
+      {
+        "heading": "Safety and Practical Considerations",
+        "items": [
+          "Melatonin can cause daytime drowsiness, headache, dizziness, or vivid dreams. Timing, formulation, and dose can affect its effects.",
+          "It may interact with medications, including anticoagulants, sedatives, and certain immune-related treatments.",
+          "Consult a qualified clinician before use, especially during pregnancy, for children, or with ongoing medical conditions."
+        ]
+      }
+    ],
+    "additionalParagraphs": [
+      "Educational information only. Melatonin should not be presented as a proven anti-aging treatment or a substitute for medical care."
+    ],
     "researchNote": "Circadian rhythm signaling; widely studied. Available OTC in the United States."
   },
   "Pinealon": {
