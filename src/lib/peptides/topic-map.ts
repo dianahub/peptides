@@ -16,6 +16,7 @@ export interface TopicDetail {
   additionalParagraphs?: string[];
   benefitsHeading?: string;
   benefits?: string[];
+  benefitGroups?: { heading: string; items: string[] }[];
   ingredientsHeading?: string;
   researchNote?: string;
   consultationNote?: string;
@@ -80,6 +81,7 @@ function mergeDetail(en: TopicDetail, es: Partial<TopicDetail> | undefined): Top
     additionalParagraphs: es.additionalParagraphs ?? en.additionalParagraphs,
     benefitsHeading: es.benefitsHeading ?? en.benefitsHeading,
     benefits: es.benefits ?? en.benefits,
+    benefitGroups: es.benefitGroups ?? en.benefitGroups,
     ingredientsHeading: es.ingredientsHeading ?? en.ingredientsHeading,
     researchNote: es.researchNote ?? en.researchNote,
     consultationNote: es.consultationNote ?? en.consultationNote,
