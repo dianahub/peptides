@@ -162,6 +162,15 @@ export function PeptideCard({ card }: { card: CardData }) {
             <p className="text-sm text-[color:var(--color-lavender)]">{t("noPapers")}</p>
           )}
         </div>
+
+        <div className="mt-4 border-t border-white/10 pt-4">
+          <Link
+            href="/sourcing"
+            className="text-sm font-semibold text-[color:var(--color-gold-brand)] hover:text-[color:var(--color-gold-brand-light)] hover:underline"
+          >
+            {t("whereToBuyLink")}
+          </Link>
+        </div>
       </div>
 
       {papersOpen && hasPapers && (

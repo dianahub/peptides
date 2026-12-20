@@ -105,6 +105,15 @@ export function Nav() {
               {ctaLabel}
             </Link>
           </li>
+          <li className="ml-2">
+            <Link
+              href="/sourcing"
+              aria-current={pathname === "/sourcing" ? "page" : undefined}
+              className="inline-block px-4 py-2 rounded-full bg-gold text-navy text-sm font-semibold whitespace-nowrap hover:bg-amber-300 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            >
+              {t("whereToBuy")}
+            </Link>
+          </li>
         </ul>
 
         {/* Below xl (≈1280px): everything collapses into the hamburger. */}
@@ -166,7 +175,7 @@ export function Nav() {
                 </Link>
               </li>
             ))}
-            <li className="pt-2">
+            <li className="pt-2 flex flex-wrap gap-2">
               <Link
                 href={ctaHref}
                 aria-current={pathname === ctaHref ? "page" : undefined}
@@ -174,6 +183,14 @@ export function Nav() {
                 className="inline-block px-4 py-2 rounded-full bg-gold text-navy text-sm font-semibold whitespace-nowrap hover:bg-amber-300 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
                 {ctaLabel}
+              </Link>
+              <Link
+                href="/sourcing"
+                aria-current={pathname === "/sourcing" ? "page" : undefined}
+                onClick={() => setOpen(false)}
+                className="inline-block px-4 py-2 rounded-full bg-gold text-navy text-sm font-semibold whitespace-nowrap hover:bg-amber-300 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+              >
+                {t("whereToBuy")}
               </Link>
             </li>
           </ul>

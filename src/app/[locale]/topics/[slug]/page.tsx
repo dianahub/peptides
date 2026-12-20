@@ -171,6 +171,15 @@ export default async function TopicPage({
         </p>
       )}
 
+      <p className="mb-8">
+        <Link
+          href="/sourcing"
+          className="text-sm font-semibold text-[color:var(--color-gold-brand)] hover:text-[color:var(--color-gold-brand-light)] hover:underline"
+        >
+          {t("whereToBuyLink")}
+        </Link>
+      </p>
+
       {/* Our videos (external YouTube link lives in the header, top-right) */}
       {ourVideos.length > 0 && (
         <div className="mb-8 border-t border-white/10 pt-6">
