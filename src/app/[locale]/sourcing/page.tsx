@@ -64,7 +64,7 @@ export default async function SourcingPage({
         </div>
 
         <a
-          href="https://miamibiotides.com"
+          href="https://miamibiotides.com/ref/dianahelene/"
           rel="sponsored noopener"
           target="_blank"
           className="btn-base btn-primary"
